@@ -1,0 +1,3 @@
+102 40 40 True B= False size 4821 status 0 min 34452 bound 1000000000 pass False time 0.988
+102 40 40 False B= False size 13628 status 0 min 33761 bound 1000000000 pass False time 1.094
+102 40 39 False B= False size 13240 status 2 min - bound 1000000000 pass True time 0.734

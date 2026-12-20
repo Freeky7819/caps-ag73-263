@@ -1,0 +1,29 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(105, 100, 57) D None all mrež 1554519 maksimum -4788161
+(105, 99, 58) M B0 None mrež 1469981 maksimum -517789
+(105, 99, 58) D 4 all mrež 1652711 maksimum -9014606
+(105, 99, 58) D 0 all mrež 678284 maksimum -6145821
+(105, 99, 58) D 1 all mrež 562319 maksimum -9246310
+(105, 99, 58) D 2 all mrež 552390 maksimum -8647671
+(105, 99, 58) D 3 all mrež 553114 maksimum -9718295
+(105, 99, 58) D -1 all mrež 231132 maksimum -5842727
+(104, 100, 58) M D None mrež 1951580 maksimum -8123648
+(104, 100, 58) M B0 None mrež 1619573 maksimum -624865
+(105, 98, 59) M M None mrež 2654056 maksimum -4277986
+(105, 98, 59) D 0 all mrež 705519 maksimum -4461242
+(105, 98, 59) D 1 all mrež 572208 maksimum -4130827
+(105, 98, 59) D 3 all mrež 572501 maksimum -6369217
+(105, 98, 59) D -1 all mrež 235292 maksimum -3323283
+(105, 98, 59) D 4 all mrež 1709924 maksimum -6166597
+(105, 98, 59) D 2 all mrež 570011 maksimum -4823649
+(105, 97, 60) A 0 all mrež 739776 maksimum -5747502
+(105, 97, 60) A -1 all mrež 247651 maksimum -3961704
+(105, 97, 60) A 4 all mrež 1786243 maksimum -1719876
+(105, 97, 60) A 1 all mrež 597476 maksimum -5150194
+(105, 97, 60) A 2 all mrež 596783 maksimum -7478212
+(105, 97, 60) A 3 all mrež 598068 maksimum -1142649
+Vrh 105 in dodatna (104, 100, 58) vej 23 mrež 22411111 maksimum -517789
+Ob MESANI101 še 18 možnosti za prvo smer
+[(104, 99, 59), (104, 98, 60), (104, 97, 61), (103, 100, 59), (103, 99, 60), (103, 98, 61), (103, 97, 62), (102, 100, 60), (102, 99, 61), (102, 98, 62), (101, 101, 60), (101, 100, 61), (101, 99, 62), (101, 98, 63), (100, 100, 62), (100, 99, 63), (100, 98, 64), (99, 99, 64)]
+Največji prvi člen na seznamu 104

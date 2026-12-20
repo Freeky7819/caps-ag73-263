@@ -1,0 +1,3 @@
+initial 92 maksimum -9290000 najmanj 25
+cases 128856 maksimum -4817000 najmanj 4
+Ob obeh vhodih pri 101 je največja oddaljena kapa v šestih razsežnostih velika največ 102

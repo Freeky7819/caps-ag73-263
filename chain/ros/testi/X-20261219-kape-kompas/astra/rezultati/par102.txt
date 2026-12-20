@@ -1,0 +1,3 @@
+3936 okvirjev, masa 30023136
+Counter({'malo': 1904722, 'robovi': 280, 'zrcalo': 22})
+Za nezrcalni par in 0 <= e <= 6 največ 11+e lukenj.

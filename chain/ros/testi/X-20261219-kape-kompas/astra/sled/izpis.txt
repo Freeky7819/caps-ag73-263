@@ -1,0 +1,30 @@
+Priča brez_variance mrež 20 enačb 7 neenakosti 59
+Priča en_pogled mrež 35 enačb 7 neenakosti 60
+Priča brez_X mrež 29 enačb 7 neenakosti 59
+Priča sirse mrež 11 enačb 7 neenakosti 3
+Priča 0 mrež 10 enačb 6 neenakosti 3
+Priča 1 mrež 9 enačb 6 neenakosti 3
+Priča 2 mrež 9 enačb 6 neenakosti 3
+Priča 3 mrež 9 enačb 6 neenakosti 3
+Priča 4 mrež 9 enačb 6 neenakosti 3
+Priča 5 mrež 10 enačb 6 neenakosti 3
+Priča 6 mrež 8 enačb 6 neenakosti 3
+Priča 7 mrež 10 enačb 7 neenakosti 2
+Priča 8 mrež 10 enačb 7 neenakosti 2
+Različnih mrež v ožjih pričah 137 v širši 11
+Mreže U 1498660 po številu pogledov [1485390, 13257, 13, 0]
+polni nenegativnih 0 maksimum -4680741
+brez variance nenegativnih 113 maksimum 173148734
+le izbrani pogled nenegativnih 70 maksimum 164509670
+brez točk nenegativnih 10 maksimum 29903039
+brez forme nenegativnih 10 maksimum 5251302
+deset nenegativnih 0 maksimum -19010453
+U brez T ob vhodih MAJHNI odpade. Vseh deset izbranih členov je potrebnih znotraj te izbire.
+Širše mreže U 1777266 po številu pogledov [1762883, 14370, 13, 0]
+Stara deseterica nenegativnih 24 nova enajsterica maksimum -4460394
+265 profilov 456 kritičnih 109 z b ≥ 104 odpade 45
+(112, 102, 51) z odbojem največ -467427504 brez odboja primer (45, 45, 22) (45, 42, 15) (22, 15, 14) 1587264772
+(112, 101, 52) z odbojem največ -8013375 brez odboja primer (45, 45, 22) (45, 41, 15) (22, 15, 15) 4476557
+(112, 100, 53) z odbojem največ -9548423 brez odboja primer (45, 45, 22) (45, 40, 15) (21, 17, 15) 33210293
+(112, 99, 54) z odbojem največ -9447604 brez odboja primer (45, 45, 22) (45, 40, 14) (21, 17, 16) 13037404
+(112, 98, 55) z odbojem največ -239950 brez odboja primer (45, 45, 22) (45, 39, 14) (21, 18, 16) 47737070

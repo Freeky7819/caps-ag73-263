@@ -1,0 +1,13 @@
+Preseki treh premikov [(0, 85372), (1, 18480), (4, 138600), (5, 22176)]
+Pokritih form 3219981336
+Pregledanih 4147200
+Pregledanih 8294400
+Pregledanih 12441600
+Pregledanih 16588800
+Pregledanih 20736000
+Pregledanih 24883200
+Vseh parov 27314496 pri pragu 11 in e <= 14 manjka največ 15 cenejših vsot.
+Izbrisi 11 dražjih največ 0 skupaj največ 15 velikost kape največ 228
+Izbrisi 12 dražjih največ 5 skupaj največ 20 velikost kape največ 232
+Izbrisi 13 dražjih največ 6 skupaj največ 21 velikost kape največ 232
+Izbrisi 14 dražjih največ 9 skupaj največ 24 velikost kape največ 234

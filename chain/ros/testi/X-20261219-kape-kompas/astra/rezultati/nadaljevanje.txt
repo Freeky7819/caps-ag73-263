@@ -1,0 +1,19 @@
+Pregledanih profilov 25
+Pregledanih profilov 50
+Pregledanih profilov 75
+Pregledanih profilov 100
+Pregledanih profilov 125
+Pregledanih profilov 150
+Pregledanih profilov 175
+Brez H3 je pri velikosti 272 izključenih 198 profilov.
+Vsi rezi so med 62 in 105
+Pregledanih profilov 200
+Število profilov 204 vej 244
+Zunanje matrike 118054356 notranje matrike 1887850
+Največja zunanja leva stran -11812
+Pri velikosti 272 je kritičnih smeri vsaj 15
+Najmanj 8 različnih smeri vsebuje pričo proti H3.
+Če ni takega 105-reza, je potrebnih vsaj 17 smeri.
+Različnih 104-kap, ki kršijo H3, je vsaj 17
+Pri samostojnem klicu je H3 vhod. Izpeljava je v spomin.py in LICE.md.
+Ob vhodnih izrekih v MEJA.md in predhodnih geometrijskih pregledih je a(7) <= 271

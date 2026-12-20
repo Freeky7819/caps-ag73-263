@@ -1,0 +1,6 @@
+Vej 44 matrik 33099555 maksimum -163668 preostane 313 profilov
+Ob P103 je a(7) <= 268
+Pri 269 je vsaj ena oddaljena 103-podkapa.
+Pri 270 je oddaljenih 103-podkap vsaj 2
+Če obstaja oddaljen 104-rez, je oddaljenih 103-podkap vsaj 104
+Sicer sta dva oddaljena 103-reza vzporedna ali pa so v vsaj treh smereh.

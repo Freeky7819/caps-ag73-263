@@ -1,0 +1,26 @@
+(101, 100, 62) M D 103 mrež 3432191 maksimum -1120168
+(101, 100, 62) M B0 103 mrež 2696418 maksimum -3617908
+(101, 100, 62) M M 103 mrež 4231122 maksimum -6129266
+(101, 100, 62) D M 103 mrež 3927319 maksimum -6123413
+(101, 101, 61) M D 103 mrež 3300316 maksimum -2523324
+(101, 101, 61) M B0 103 mrež 2400734 maksimum -1252427
+(101, 101, 61) M M 103 mrež 3674323 maksimum -2907687
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Skupni histogram, število in najnižja vsota 36253 308
+(101, 100, 62) B D 103 mrež 3385705 maksimum -6157171
+  Skupni histogram, število in najnižja vsota 36253 356
+(101, 100, 62) B B0 103 mrež 2668557 maksimum -7329462
+  Skupni histogram, število in najnižja vsota 36253 328
+(101, 100, 62) B M 103 mrež 4183944 maksimum -5455403
+  Skupni histogram, število in najnižja vsota 36253 338
+(101, 101, 61) B D 103 mrež 3248176 maksimum -5569654
+  Skupni histogram, število in najnižja vsota 36253 283
+(101, 101, 61) B B0 103 mrež 2372098 maksimum -6069352
+Vej 12 mrež 39520903 maksimum -1120168
+Pri prvi E sta obe 101 oddaljeni. Pri prvi F je 101 oddaljena, 100 ni vsebovana.

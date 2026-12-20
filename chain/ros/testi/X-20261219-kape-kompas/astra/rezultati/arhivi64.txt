@@ -1,0 +1,24 @@
+PP 16 {'blokov': 2244, 'parov': 273743115, 'po_filtru': 117777659, 'vozlišč': 1975002132, 'prič': 15643635, 'mrež': 3}
+PP 17 {'blokov': 2002, 'parov': 1836132655, 'po_filtru': 453841478, 'vozlišč': 5069221488, 'prič': 3060, 'mrež': 14}
+PP 18 {'blokov': 320, 'parov': 490521351, 'po_filtru': 22424808, 'vozlišč': 275908726, 'prič': 0, 'mrež': 16}
+PP 19 {'blokov': 5, 'parov': 31050576, 'po_filtru': 143767, 'vozlišč': 1828461, 'prič': 0, 'mrež': 5}
+PQ 17 {'blokov': 858, 'parov': 119190143, 'po_filtru': 920337, 'vozlišč': 13987419, 'prič': 0, 'mrež': 6}
+PQ 18 {'blokov': 200, 'parov': 259947037, 'po_filtru': 382685, 'vozlišč': 2735777, 'prič': 0, 'mrež': 10}
+PQ 19 {'blokov': 5, 'parov': 9912214, 'po_filtru': 63820, 'vozlišč': 146152, 'prič': 0, 'mrež': 5}
+QQ 17 {'blokov': 143, 'parov': 19435368, 'po_filtru': 5, 'vozlišč': 5, 'prič': 0, 'mrež': 1}
+QQ 18 {'blokov': 40, 'parov': 90748392, 'po_filtru': 3378, 'vozlišč': 159692, 'prič': 0, 'mrež': 2}
+QQ 19 {'blokov': 2, 'parov': 4128600, 'po_filtru': 31994, 'vozlišč': 160302, 'prič': 0, 'mrež': 2}
+Skupaj {'blokov': 5819, 'parov': 3134809451, 'po_filtru': 595589931, 'vozlišč': 7339150154, 'prič': 15646695, 'mrež': 64}
+Arhivi pokrivajo vseh 64 zahtevanih mrež. Nujnost seznama in ponovitev geometrije sta ločena koraka.
+PP 16 {'blokov': 3740, 'parov': 465309871, 'po_filtru': 188024981, 'vozlišč': 2456855322, 'prič': 15643635, 'mrež': 5}
+PP 17 {'blokov': 1859, 'parov': 1353801428, 'po_filtru': 210697667, 'vozlišč': 2345971623, 'prič': 0, 'mrež': 13}
+PP 18 {'blokov': 380, 'parov': 625710745, 'po_filtru': 22905104, 'vozlišč': 284714348, 'prič': 0, 'mrež': 19}
+PP 19 {'blokov': 5, 'parov': 31050576, 'po_filtru': 143767, 'vozlišč': 1828461, 'prič': 0, 'mrež': 5}
+PQ 17 {'blokov': 858, 'parov': 119190143, 'po_filtru': 920337, 'vozlišč': 13987419, 'prič': 0, 'mrež': 6}
+PQ 18 {'blokov': 260, 'parov': 369542204, 'po_filtru': 4811841, 'vozlišč': 13979241, 'prič': 0, 'mrež': 13}
+PQ 19 {'blokov': 7, 'parov': 44512054, 'po_filtru': 229343, 'vozlišč': 358773, 'prič': 0, 'mrež': 7}
+QQ 17 {'blokov': 143, 'parov': 19435368, 'po_filtru': 5, 'vozlišč': 5, 'prič': 0, 'mrež': 1}
+QQ 18 {'blokov': 100, 'parov': 221035198, 'po_filtru': 1186736, 'vozlišč': 17594714, 'prič': 0, 'mrež': 5}
+QQ 19 {'blokov': 2, 'parov': 4128600, 'po_filtru': 31994, 'vozlišč': 160302, 'prič': 0, 'mrež': 2}
+Skupaj {'blokov': 7354, 'parov': 3253716187, 'po_filtru': 428951775, 'vozlišč': 5135450208, 'prič': 15643635, 'mrež': 76}
+Arhivi pokrivajo vseh 76 zahtevanih mrež. Nujnost seznama in ponovitev geometrije sta ločena koraka.

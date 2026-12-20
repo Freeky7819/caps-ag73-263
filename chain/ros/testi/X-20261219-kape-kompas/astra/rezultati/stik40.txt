@@ -1,0 +1,11 @@
+Število smeri P ali Q po osnovnih momentih vsaj 12 maksimum -889346000
+(40, 40, 22) all 39808 maksimumi {'wide': -756958000, 'hit': -941687000, 'contact': -627916000}
+{'P+Q': 28, 'stiki 16+ na smer': 29, 'šopi 16+ skozi vsako P': 9}
+(40, 39, 23) all 40526 maksimumi {'wide': -995201000, 'hit': -46829000, 'high': -103244000, 'contact': -580016000}
+{'P+Q': 68, 'stiki 16+ na smer': 1, 'šopi 16+': 318, 'šopi 17+': 106}
+(40, 40, 22) zero 12956 maksimumi {'wide': -627744000, 'hit': -605716000, 'contact': -413242000}
+{'P+Q': 29, 'stiki 16+ na smer': 33, 'šopi 16+ skozi vsako P': 12}
+(40, 40, 22) rank1 4526 maksimumi {'wide': -653956000, 'hit': -630706000, 'high': -297110000, 'contact': -467311000, 'izbor': -99957883}
+{'P+Q': 39, 'stiki 16+ na smer': 66, 'šopi 16+ skozi vsako P': 19, 'šopi 17+': 16, 'izbor': 33, 'izven izbora': 4389}
+Mrež 97816 P ali Q skupaj vsaj 28
+Nujen je stik dveh 40-kap v vsaj 16 točkah.

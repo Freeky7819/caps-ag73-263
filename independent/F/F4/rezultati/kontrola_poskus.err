@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "D:\Projekti\vmes-lab\ros\testi\X-20261220-neodvisno-f123\F4\kontrola.py", line 134, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\Projekti\vmes-lab\ros\testi\X-20261220-neodvisno-f123\F4\kontrola.py", line 131, in main
+    for j in jobs:check_log(j,pairs)
+                  ^^^^^^^^^^^^^^^^^^
+  File "D:\Projekti\vmes-lab\ros\testi\X-20261220-neodvisno-f123\F4\kontrola.py", line 110, in check_log
+    k,c,one,swap=map(int,a[1::2]);assert k not in hist
+    ^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'added'

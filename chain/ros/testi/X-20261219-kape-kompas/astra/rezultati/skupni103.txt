@@ -1,0 +1,22 @@
+Vej 44 matrik 33099555 maksimum -163668 preostane 313 profilov
+Ob P103 je a(7) <= 268
+Pri 269 je vsaj ena oddaljena 103-podkapa.
+Pri 270 je oddaljenih 103-podkap vsaj 2
+Če obstaja oddaljen 104-rez, je oddaljenih 103-podkap vsaj 104
+Sicer sta dva oddaljena 103-reza vzporedna ali pa so v vsaj treh smereh.
+Vej 53 matrik 39647353 maksimum -75851
+Brez oddaljenega 104-reza je pri 269 vsaj 52 smeri z oddaljenim 103-rezom.
+Ob P103 je a(7) <= 268
+269 oddaljenih 103-podkap vsaj 52
+270 oddaljenih 103-podkap vsaj 85
+269 oddaljenih 102-podkap vsaj 5356
+270 oddaljenih 102-podkap vsaj 8608
+269 oddaljenih 99-podkap vsaj 91962520
+270 oddaljenih 99-podkap vsaj 145203979
+Neničelnih projekcij 0 matrik 2039719 maksimum -2402290 dodatnih smeri vsaj 8
+Neničelnih projekcij 243 matrik 2039719 maksimum -2916120 dodatnih smeri vsaj 4
+Najmanjši presek z nevzporednim rezom 20
+Pari spodnjih mej za število dejanskih rezov (104,103) [(0, 85), (1, 64), (2, 50), (2, 4), (3, 0)]
+Pri 270 je oddaljenih 103-podkap vsaj 85 po vejah [85, 168, 258, 212, 312]
+Pri 270 je oddaljenih 102-podkap vsaj 8755 po vejah [8755, 11948, 15862, 11124, 16068]
+Pri 270 je oddaljenih 99-podkap vsaj 201610140 po vejah [375808375, 374924120, 404988790, 201610140, 275887560]

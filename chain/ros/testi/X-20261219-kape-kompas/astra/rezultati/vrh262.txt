@@ -1,0 +1,48 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(112, 101, 49) A None cena 0 mrež 67753 maksimum -3541608
+(112, 100, 50) A None cena 0 mrež 72024 maksimum -673020
+(112, 99, 51) A None cena 0 mrež 77351 maksimum -9614763
+(112, 98, 52) A None cena 0 mrež 81300 maksimum -9621648
+(112, 97, 53) A None cena 0 mrež 86251 maksimum -7483209
+(112, 96, 54) A None cena 0 mrež 92190 maksimum -9517888
+(111, 101, 50) A None cena 0 mrež 137119 maksimum -7612106
+(111, 100, 51) A None cena 0 mrež 145565 maksimum -4058127
+(111, 99, 52) A None cena 0 mrež 156056 maksimum -8592182
+(111, 98, 53) A None cena 0 mrež 163747 maksimum -380142426
+(111, 97, 54) A None cena 0 mrež 173360 maksimum -4072740
+(111, 96, 55) A None cena 0 mrež 184831 maksimum -2226403
+(110, 101, 51) D None cena 0 mrež 269480 maksimum -8445527
+(110, 100, 52) A None cena 0 mrež 290945 maksimum -1140190
+(110, 99, 53) A None cena 0 mrež 311570 maksimum -7882294
+(110, 98, 54) A None cena 0 mrež 326475 maksimum -7975564
+(110, 97, 55) A None cena 0 mrež 345025 maksimum -4683135
+(110, 96, 56) A None cena 0 mrež 367098 maksimum -6316983
+(109, 101, 52) D None cena 0 mrež 406270 maksimum -4319659
+(109, 100, 53) A None cena 0 mrež 438301 maksimum -1588321
+(109, 99, 54) A None cena 0 mrež 468541 maksimum -3811307
+(109, 98, 55) A None cena 0 mrež 490020 maksimum -7529909
+(109, 97, 56) A None cena 0 mrež 516675 maksimum -671301
+(109, 96, 57) A None cena 0 mrež 548296 maksimum -8736861
+(108, 101, 53) D None cena 0 mrež 627785 maksimum -9319270
+(108, 100, 54) D None cena 0 mrež 672772 maksimum -9106806
+(108, 99, 55) D None cena 0 mrež 720230 maksimum -5696469
+(108, 98, 56) D None cena 0 mrež 753861 maksimum -9713630
+(108, 97, 57) A -1 cena 0 mrež 124632 maksimum -8514653
+(108, 97, 57) A 0 cena 0 mrež 372174 maksimum -7825181
+(108, 97, 57) A 1 cena 0 mrež 266174 maksimum -6203607
+  Pokritih histogramov 1 doslej skupaj 1 od 36
+(108, 97, 57) A 1 cena 1 mrež 266174 maksimum -3637169
+  Pokritih histogramov 1 doslej skupaj 2 od 36
+(108, 97, 57) A 1 cena 2 mrež 266174 maksimum -8038760
+  Pokritih histogramov 35 doslej skupaj 36 od 36
+(108, 97, 57) A 2 cena 0 mrež 265845 maksimum -4146274
+  Pokritih histogramov 3 doslej skupaj 3 od 36
+(108, 97, 57) A 2 cena 1 mrež 265845 maksimum -5485734
+  Pokritih histogramov 32 doslej skupaj 35 od 36
+(108, 97, 57) A 2 cena 2 mrež 265845 maksimum -5360341
+  Pokritih histogramov 2 doslej skupaj 36 od 36
+(108, 97, 57) A 3 cena 0 mrež 266376 maksimum -5285833
+(108, 97, 57) A 4 cena 0 mrež 796673 maksimum -4357820
+Izločenih prvih profilov 74 vej 34 cen 38 mrež po vejah 11082765 ocen 12146803 maksimum -671301
+Največji sloj v smeri z novega seznama ima največ 107

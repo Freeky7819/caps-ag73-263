@@ -1,0 +1,3 @@
+Oznaka 1 mrež 31 utež 52501912366491224 pogojev 295 neceli števec (0, 38, 35, 35) 3872212244424350/72118011492433
+Oznaka 2 mrež 30 utež 18255117446180517316960 pogojev 289 neceli števec (0, 38, 35, 35) 65916344478911309440/1253785538886024541
+Obe racionalni mešanici prestaneta vse navedene linearne pogoje.

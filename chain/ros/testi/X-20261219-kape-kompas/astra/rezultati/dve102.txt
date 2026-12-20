@@ -1,0 +1,13 @@
+  Velikost 103 histogramov 18 najmanjša vsota 372
+  Velikost 103 histogramov 18 najmanjša vsota 314
+(103, 103, 56) B B mrež 1674118 maksimum -663644
+  Velikost 103 histogramov 18 najmanjša vsota 288
+  Velikost 102 histogramov 816 najmanjša vsota 344
+(103, 102, 57) B B mrež 2068728 maksimum -3880311
+  Velikost 102 histogramov 816 najmanjša vsota 388
+(102, 102, 58) M B mrež 2608633 maksimum -5025545
+  Velikost 102 histogramov 816 najmanjša vsota 303
+  Velikost 102 histogramov 816 najmanjša vsota 346
+(102, 102, 58) B B mrež 2549451 maksimum -267564070
+Profilov 66 vej s cenami 4 mrež 8900930 maksimum -663644
+Pri vsaj 262 točkah je v vsaki smeri drugi največji nivo velik največ 101

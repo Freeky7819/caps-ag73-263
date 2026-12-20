@@ -1,0 +1,7 @@
+264 profilov 469 kritičnih 119 z b ≥ 104 odpade 45
+(102, 99, 63) near 2024129 3348208 3308845 -4994734
+(102, 99, 63) D 1948510 3220772 -1687190
+(102, 99, 63) B 1712043 2845383 -6987673
+(102, 99, 63) M 1715744 2853678 -8766893
+Vej 4 mrež 7400426 dvigov 12228678 maksimum -1687190
+Ob TRI264 so tudi pri W in zato v vseh kritičnih smereh pri 264 vsi sloji velikosti 102 oddaljeni.

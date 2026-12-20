@@ -1,0 +1,4 @@
+nonzero [(305, 0.25), (556, 0.02), (619, 0.02), (732, 0.11), (828, 0.49), (1044, 0.11)]
+102 40 40 True B= True size 4821 status 0 min 45217 bound 1000000000 pass False time 1.025
+nonzero [(112, 0.08), (255, 0.12), (305, 0.32), (541, 0.0), (828, 0.47), (4466, 0.01)]
+102 40 40 False B= True size 13628 status 0 min 45066 bound 1000000000 pass False time 1.343

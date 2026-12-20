@@ -1,0 +1,3 @@
+S=0 mrež 4984 največja cena -9927197
+S≠0 mrež 15324 največja cena -2944248
+Pod pogoji v POLNI40.md se v smeri P do 45 dopolni največ 1 od dveh slojev velikosti 40.

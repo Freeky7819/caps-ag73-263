@@ -1,0 +1,15 @@
+Resolucij 63659
+Največja stopnja 0 preverjenih členov 2454
+Resolucij 118610
+Največja stopnja 1 preverjenih členov 4975
+Resolucij 1578156
+Največja stopnja 2 preverjenih členov 26769
+Resolucij 60217364
+Največja stopnja 3 preverjenih členov 1270566
+Resolucij 24706651
+Največja stopnja 4 preverjenih členov 488617
+Skupaj 1793381 členov. Na 15 ogliščih je mogoče izbrati vsaj 5 smeri.
+Pri 103 točkah je v vsakem središču sekant do 43 ali vsaj 46
+Oddaljena kapa 103 največ sekant 43 fazna vsota vsaj 4131
+Oddaljena kapa 104 največ sekant 43 fazna vsota vsaj 4374
+Obstoj oddaljene 103-kape ostaja odprt.

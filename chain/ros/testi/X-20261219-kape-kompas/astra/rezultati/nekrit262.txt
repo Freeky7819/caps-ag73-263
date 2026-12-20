@@ -1,0 +1,16 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(112, 95, 55) M A None mrež 93907 maksimum -9663031
+(111, 95, 56) M A None mrež 187626 maksimum -778394941
+(110, 95, 57) M A None mrež 370981 maksimum -281885309
+(109, 95, 58) M A None mrež 552134 maksimum -3877164
+(108, 96, 58) M A None mrež 818465 maksimum -2113761
+(108, 95, 59) M A None mrež 845138 maksimum -1506755
+(107, 96, 59) M A None mrež 1095841 maksimum -3953576
+(107, 95, 60) M A None mrež 1128888 maksimum -168546
+(106, 96, 60) M A None mrež 1472220 maksimum -2470812
+(106, 95, 61) M A None mrež 1513195 maksimum -8626748
+(105, 96, 61) M A None mrež 1831164 maksimum -753582
+Dodatnih izločitev 11 mrež 9909559 maksimum -168546
+Pri prvem nivoju vsaj 105 je v poljubni smeri drugi velik do 95
+Pri prvem nivoju vsaj 106 je v poljubni smeri drugi velik do 94

@@ -1,0 +1,14 @@
+a=19 maps=168480
+b=19 tests=168480 hits=280 classes=9 t=0.18307
+b=18 tests=3369600 hits=342 classes=84 t=0.297263
+b=17 tests=24092640 hits=171 classes=165 t=0.756338
+b=16 tests=126023040 hits=717 classes=260 t=3.2625
+b=15 tests=295850880 hits=336 classes=394 t=7.97305
+a=20 maps=8424
+b=20 tests=8424 hits=8424 classes=411 t=8.68194
+b=19 tests=8424 hits=379 classes=418 t=8.71526
+b=18 tests=168480 hits=579 classes=497 t=8.77218
+b=17 tests=1204632 hits=149 classes=538 t=8.81178
+b=16 tests=6301152 hits=246 classes=612 t=8.94344
+b=15 tests=14792544 hits=51 classes=636 t=9.16524
+end 9.16626

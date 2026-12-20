@@ -1,0 +1,14 @@
+Konec 158 profilov in 30 vej kvadratne forme
+Pregledanih vej 25
+Pregledanih vej 50
+Pregledanih vej 75
+Pregledanih vej 100
+Pregledanih vej 125
+Pregledanih vej 150
+Pregledanih vej 175
+Pregledanih vej 200
+Pregledanih vej 225
+Izključenih profilov 227 vej 249 od tega z notranjo ceno 11
+Zunanje matrike 116659083 maksimum -56
+Notranje matrike 160649 maksimum -217004858
+Ob vhodih v ZID.md je a(7) <= 270

@@ -1,0 +1,7 @@
+103 razredov 18 različnih histogramov smeri 18 velikosti skupin [(1, 18)]
+secants 18 skupin, velikosti [(1, 18)]
+local 18 skupin, velikosti [(1, 18)]
+102 razredov 853 različnih histogramov smeri 816 velikosti skupin [(1, 779), (2, 37)]
+secants 848 skupin, velikosti [(1, 843), (2, 5)]
+local 853 skupin, velikosti [(1, 853)]
+Paralelogrami ločijo vseh 871 razredov.

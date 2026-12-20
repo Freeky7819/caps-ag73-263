@@ -1,0 +1,24 @@
+Dvojnih 103 enojnih manj kot 23 možnosti 10692 maksimum -9661608
+Dvojnih 102 enojnih manj kot 30 možnosti 17208 maksimum -1089873
+Dvojnih 101 enojnih manj kot 38 možnosti 25180 maksimum -498126
+Dvojnih 100 enojnih manj kot 42 možnosti 30820 maksimum -645348
+Dvojnih 99 enojnih manj kot 47 možnosti 37452 maksimum -790863
+Dvojnih 98 enojnih manj kot 53 možnosti 43544 maksimum -656208
+Dvojnih 97 enojnih manj kot 60 možnosti 48458 maksimum -9668328
+Dvojnih 96 enojnih manj kot 68 možnosti 50884 maksimum -585378
+Dvojnih 95 enojnih manj kot 73 možnosti 52601 maksimum -5935053
+Dvojnih 94 enojnih manj kot 78 možnosti 54285 maksimum -39140661
+Dvojnih 93 enojnih manj kot 82 možnosti 56968 maksimum -8503527
+Dvojnih 92 enojnih manj kot 86 možnosti 59214 maksimum -835650
+Pri velikosti vsaj 229 je v F3^7 dvojnih premic v vsaki smeri največ 102
+Pri velikosti vsaj 234 je v F3^7 dvojnih premic v vsaki smeri največ 101
+Pri velikosti vsaj 240 je v F3^7 dvojnih premic v vsaki smeri največ 100
+Pri velikosti vsaj 242 je v F3^7 dvojnih premic v vsaki smeri največ 99
+Pri velikosti vsaj 245 je v F3^7 dvojnih premic v vsaki smeri največ 98
+Pri velikosti vsaj 249 je v F3^7 dvojnih premic v vsaki smeri največ 97
+Pri velikosti vsaj 254 je v F3^7 dvojnih premic v vsaki smeri največ 96
+Pri velikosti vsaj 260 je v F3^7 dvojnih premic v vsaki smeri največ 95
+Pri velikosti vsaj 263 je v F3^7 dvojnih premic v vsaki smeri največ 94
+Pri velikosti vsaj 266 je v F3^7 dvojnih premic v vsaki smeri največ 93
+Pri velikosti vsaj 268 je v F3^7 dvojnih premic v vsaki smeri največ 92
+Pri velikosti vsaj 270 je v F3^7 dvojnih premic v vsaki smeri največ 91

@@ -1,0 +1,20 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+  Skupni histogram, število in najnižja vsota 18 363
+(103, 101, 58) B D None mrež 2138208 maksimum -6863734
+(103, 101, 58) M D None mrež 2223901 maksimum -2952097
+  Skupni histogram, število in najnižja vsota 816 331
+(102, 101, 59) B D None mrež 2635022 maksimum -2921016
+(102, 101, 59) M D None mrež 2674649 maksimum -5967066
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Skupni histogram, število in najnižja vsota 36253 3
+(101, 101, 60) B D None mrež 3101076 maksimum -3736138
+(101, 101, 60) M D None mrež 3106735 maksimum -6861881
+Vej 6 mrež 15879591 maksimum -2921016
+Ob VRH106 in BLIZU101 je pri prisotnem profilu s seznama in b=101 mogoč le (101, 101, 60) z dvema oddaljenima rezoma.

@@ -1,0 +1,4 @@
+Baza [294, 9, 81] prvi profil (38, 33, 30) spremenjen v (38, 30, 33)
+Priče vseh šopov po vrstnem redu normal [1, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Vlakno (1, 0, 0) prej 5 zdaj bi moralo veljati 9 n = 446 - 404 = 42
+Skupne celoštevilske realizacije ni.

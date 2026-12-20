@@ -1,0 +1,55 @@
+90 sloji [0, 45, 45] največ 10 polna True energija 29745
+  histogram [(1, 45), (5, 396), (10, 198)]
+90 sloji [0, 45, 45] največ 45 polna False energija 29745
+  histogram [(5, 396), (9, 220), (45, 1)]
+94 sloji [4, 45, 45] največ 23 polna True energija 33211
+  histogram [(4, 4), (5, 102), (6, 312), (7, 78), (8, 42), (9, 12), (10, 26), (11, 36), (12, 12), (13, 4), (16, 4), (21, 1), (23, 2)]
+  Pri velikosti 90 je presek s poljubno 112-kapo največ 66
+  Pri velikosti 94 je presek s poljubno 112-kapo največ 79
+  Središča v pasu 15..34 pri 94 [23, 23, 21, 16, 16, 16, 16]
+Enaki trije momenti po slojih pri obeh 90-kapah, različna maksimuma 10 45
+  Velikost 22 število kandidatov in pogostost [(1, 1)] enolični nivoji in pogostost [(121, 1)]
+  Velikost 21 število kandidatov in pogostost [(1, 22)] enolični nivoji in pogostost [(121, 22)]
+  Velikost 20 število kandidatov in pogostost [(1, 231)] enolični nivoji in pogostost [(91, 11), (109, 220)]
+  Velikost 19 število kandidatov in pogostost [(1, 1540)] enolični nivoji in pogostost [(50, 1320), (55, 220)]
+  Velikost 18 število kandidatov in pogostost [(1, 7315)] enolični nivoji in pogostost [(8, 1980), (9, 3300), (19, 1980), (37, 55)]
+  Velikost 17 število kandidatov in pogostost [(1, 20790), (2, 5412), (6, 132)] enolični nivoji in pogostost [(0, 6864), (1, 7920), (5, 7920), (6, 2640), (11, 990)]
+  Pari, izenačenja pri 4 in 10, c, h [((8, 7, 43, 3, 25), 1320), ((9, 0, 30, 0, 30), 220)]
+  Pri vsaj 8 parih ter slojih 45 39 je H vsaj 30
+  Pri vsaj 8 parih ter slojih 44 40 je H vsaj 29
+  Pri vsaj 8 parih ter slojih 43 41 je H vsaj 28
+  Pri vsaj 8 parih ter slojih 42 42 je H vsaj 28
+  Pri vsaj 9 parih ter slojih 45 39 je H vsaj 39
+  Pri vsaj 9 parih ter slojih 44 40 je H vsaj 38
+  Pri vsaj 9 parih ter slojih 43 41 je H vsaj 37
+  Pri vsaj 9 parih ter slojih 42 42 je H vsaj 36
+103 sloji [13, 45, 45] največ 47 polna False energija 46979
+  histogram [(5, 9), (6, 18), (7, 90), (8, 180), (9, 207), (10, 112), (47, 1)]
+  Vsoti R,H in momenti R²,H²,RH [78, 2025, 80, 19845, 774]
+  Pri vsaj 2 parih in t=21 dobimo 81 H >= -4482 torej H >= 0
+  Filter za pare 243 kandidatov, neposredno iz projekcij None
+  Dejanski maksimum 47 minimum v sprostitvi za eno smer 11 z dodatno utežjo 47
+103 sloji [19, 44, 40] največ 47 polna False energija 46897
+  histogram [(5, 5), (6, 16), (7, 88), (8, 197), (9, 207), (10, 103), (47, 1)]
+  Vsoti R,H in momenti R²,H²,RH [171, 1760, 227, 15170, 1589]
+  Pri vsaj 8 parih in t=21 dobimo 81 H >= 2695 torej H >= 34
+  Filter za pare 1 kandidatov, neposredno iz projekcij 47
+  Dejanski maksimum 47 minimum v sprostitvi za eno smer 17 z dodatno utežjo 47
+103 sloji [20, 43, 40] največ 47 polna False energija 46901
+  histogram [(4, 1), (5, 4), (6, 14), (7, 88), (8, 206), (9, 196), (10, 107), (47, 1)]
+  Vsoti R,H in momenti R²,H²,RH [190, 1720, 262, 14516, 1727]
+  Pri vsaj 9 parih in t=21 dobimo 81 H >= 3078 torej H >= 38
+  Filter za pare 1 kandidatov, neposredno iz projekcij 47
+  Dejanski maksimum 47 minimum v sprostitvi za eno smer 25 z dodatno utežjo 47
+103 sloji [20, 42, 41] največ 47 polna False energija 46897
+  histogram [(3, 1), (5, 3), (6, 12), (7, 89), (8, 217), (9, 183), (10, 111), (47, 1)]
+  Vsoti R,H in momenti R²,H²,RH [190, 1722, 262, 14548, 1728]
+  Pri vsaj 9 parih in t=21 dobimo 81 H >= 3078 torej H >= 38
+  Filter za pare 1 kandidatov, neposredno iz projekcij 47
+  Dejanski maksimum 47 minimum v sprostitvi za eno smer 25 z dodatno utežjo 47
+103 sloji [21, 42, 40] največ 47 polna False energija 46919
+  histogram [(3, 1), (5, 7), (6, 11), (7, 84), (8, 209), (9, 198), (10, 106), (47, 1)]
+  Vsoti R,H in momenti R²,H²,RH [210, 1680, 300, 13880, 1865]
+  Pri vsaj 10 parih in t=21 dobimo 81 H >= 2997 torej H >= 37
+  Filter za pare 1 kandidatov, neposredno iz projekcij 47
+  Dejanski maksimum 47 minimum v sprostitvi za eno smer 34 z dodatno utežjo 47

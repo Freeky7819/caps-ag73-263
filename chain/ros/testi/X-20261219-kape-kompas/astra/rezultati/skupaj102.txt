@@ -1,0 +1,8 @@
+Število smeri P ali Q po osnovnih momentih vsaj 12 maksimum -889346000
+(40, 40, 22) mrež 39808 z izbranim stikom 230 maksimum ostalih -9932672
+(40, 39, 23) mrež 40526 z izbranim stikom 39 maksimum ostalih -3084869
+Mrež 80334 zunaj izbora 80065 največja cena -3084869
+PP {16: 5, 17: 16, 18: 15, 19: 5}
+PQ {17: 8, 18: 13, 19: 8}
+QQ {17: 5, 18: 8, 19: 3}
+Pod pogoji v SKUPAJ102.md je nujna ena od 86 navedenih mrež.

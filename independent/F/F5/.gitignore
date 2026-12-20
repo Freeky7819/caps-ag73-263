@@ -1,0 +1,7 @@
+/tmp/
+/build/
+/zagon/
+/__pycache__/
+/lema16/build/
+/lema16/__pycache__/
+/*.zip

@@ -1,0 +1,16 @@
+Velikosti prvih rezov 43 43 vsota drugih največ 80
+Velikosti prvih rezov 43 44 vsota drugih največ 80
+Velikosti prvih rezov 43 45 vsota drugih največ 75
+Velikosti prvih rezov 44 44 vsota drugih največ 80
+Velikosti prvih rezov 44 45 vsota drugih največ 74
+Velikosti prvih rezov 45 45 vsota drugih največ 73
+Notranje sekante pri P in S preverjene.
+Pri (20,20,1) 198 postavitev. Skupaj histogramov 44
+Pri 41 število smeri z vsaj 18 točkami doseže najmanj 1
+izjema103 rezultat 6 smeri (45,40,18) 6
+stik103 rezultat 108 smeri (45,40,18) 0
+energija103 rezultat 6 smeri (45,40,18) 0
+energija103_44_40 rezultat 72 smeri (45,40,18) 0
+energija103_43_40 rezultat 55 smeri (45,40,18) 1
+energija103_42_41 rezultat 73 smeri (45,40,18) 1
+energija103_42_40 rezultat 43 smeri (45,40,18) 1

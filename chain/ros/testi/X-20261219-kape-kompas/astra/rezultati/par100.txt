@@ -1,0 +1,2 @@
+Counter({'malo': 1904968, 'robovi': 24, 'zrcalo': 22, 'malo2': 10})
+Za nezrcalni par in 0 <= e <= 2 največ 9+e lukenj.

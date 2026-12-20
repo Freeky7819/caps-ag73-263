@@ -1,0 +1,4 @@
+Zavrnjeni okrnjeni in podvojeni seznam ter ničelne uteži za (112, 105, 56)
+Vseh 729 večkratnosti se na 32 kontrolnih legah ujema z neposrednim štetjem.
+Mali grafi brez lažnih izključitev 1008
+Pokritja vseh 32768 grafov na šestih ogliščih se ujemajo.

@@ -1,0 +1,18 @@
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+Različnih histogramov 36253 navadnih in označenih rubrik 59 71
+59 rubrik, izvedljivih parov 1705 nezdružljivih trojic z vsemi pari 277
+Število histogramov po parih [394, 881, 719]
+71 rubrik, izvedljivih parov 2479 nezdružljivih trojic z vsemi pari 495
+Sredina, majhne smeri 56 vsota minimumov 1120 smeri z vsaj 42 26
+Vsaka trojica natančnih frekvenc dosežena 357760 od 357760
+Nedosežena četverica [[35, 34, 32, 30], [36, 34, 31, 35], [36, 33, 32, 45], [38, 33, 30, 11]] minimum vsote kvadratov 1
+Število prič za vsake tri od štirih [6, 9, 5, 9]
+Razcep x<=34 ali x+z>=36. Konca in sredina (36, 0) (34, 0) (35, 0)
+Nosilca 41 in 45, postavitev 512 različnih histogramov 140
+Najkrajša ovira med pozitivnimi frekvencami v tej legi [((34, 34, 33), 23), ((38, 32, 31), 21)]

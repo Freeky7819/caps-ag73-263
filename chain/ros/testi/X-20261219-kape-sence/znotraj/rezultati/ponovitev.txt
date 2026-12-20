@@ -1,0 +1,8 @@
+Razvrstitev 17 19532 143
+Vhod 143 tipov 4077216 vložitev
+Celoten ponovljeni pregled se ujema z arhivom. PASS
+143 tipov, 376272675 leg
+d prag prejsnji vozlisca blizu odprto
+0 3824 319 435299 322 0
+1 809050 154843 12894462 13442 0
+2 159351719 0 383602530 256481 0

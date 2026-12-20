@@ -1,0 +1,4 @@
+D mrež 3643718 največja cena -1420864
+N mrež 3290154 največja cena -4630119
+Mrež 6933872 največja cena -1420864
+Pod pogoji v G263.md, če je prva kritična (101, 99, 63) je sloj 101 blizu.

@@ -1,0 +1,1238 @@
+N 40 6326
+N 41 258
+N 42 30
+N 43 4
+N 44 1
+N 45 1
+FLAG 0 0 span_checked 0
+FLAG 1 3 span_checked 0
+FLAG 2 0 span_checked 0
+FLAG 3 0 span_checked 0
+FLAG 4 0 span_checked 0
+FLAG 5 29 span_checked 0
+FLAG 6 348 span_checked 0
+FLAG 7 2330 span_checked 0
+FLAG 8 6694 span_checked 0
+FLAG 9 6424 span_checked 0
+FLAG 10 219 span_checked 219
+FLAG 11 717 span_checked 717
+FLAG 12 5027 span_checked 5027
+FLAG 13 16955 span_checked 16955
+FLAG 14 24346 span_checked 24346
+FLAG 15 16094 span_checked 16094
+FLAG 16 11518 span_checked 11518
+FLAG 17 11646 span_checked 11646
+FLAG 18 4355 span_checked 4355
+FLAG 19 5 span_checked 5
+FLAG 20 12 span_checked 12
+cores 1198 aligned 4.63437
+id=0 d=14 aut=4 raw=1275 reps=1179 all=4629 pairs=2711908 n41=1050 n42=120 n43=8 n44=1 t=4.70538
+id=1 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.70641
+id=2 d=18 aut=2 raw=18 reps=17 all=33 pairs=300 n41=17 t=4.70683
+id=3 d=17 aut=8 raw=13 reps=10 all=17 pairs=104 n41=10 t=4.7074
+id=4 d=10 aut=8 raw=2 reps=2 all=6 pairs=10 n41=2 t=4.70763
+id=5 d=17 aut=32 raw=23 reps=17 all=122 pairs=1198 n41=16 n42=1 t=4.71177
+id=6 d=14 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.71183
+id=7 d=18 aut=16 raw=2 reps=2 all=3 pairs=5 n41=2 t=4.71201
+id=8 d=13 aut=4 raw=2 reps=2 all=3 pairs=5 n41=2 t=4.71211
+id=9 d=14 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.71214
+id=10 d=14 aut=4 raw=3 reps=3 all=5 pairs=10 n41=3 t=4.71225
+id=11 d=18 aut=4 raw=3 reps=3 all=4 pairs=9 n41=3 t=4.71235
+id=12 d=14 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.71238
+id=13 d=14 aut=4 raw=2 reps=2 all=3 pairs=4 n41=2 t=4.71245
+id=14 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.7125
+id=15 d=14 aut=4 raw=3 reps=3 all=5 pairs=10 n41=3 t=4.71261
+id=16 d=15 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.71265
+id=17 d=17 aut=4 raw=4 reps=4 all=5 pairs=12 n41=4 t=4.71278
+id=18 d=17 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=4.71283
+id=19 d=16 aut=384 raw=6 reps=6 all=180 pairs=592 n41=5 n42=1 t=4.72744
+id=20 d=18 aut=16 raw=17 reps=13 all=44 pairs=258 n41=12 n42=1 t=4.72886
+id=21 d=15 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.72892
+id=22 d=13 aut=4 raw=2 reps=2 all=3 pairs=5 n41=2 t=4.72902
+id=23 d=18 aut=16 raw=5 reps=5 all=10 pairs=30 n41=5 t=4.7295
+id=24 d=16 aut=16 raw=6 reps=5 all=11 pairs=37 n41=5 t=4.73005
+id=25 d=13 aut=12 raw=4 reps=3 all=10 pairs=18 n41=3 t=4.73038
+id=26 d=12 aut=4 raw=2 reps=2 all=3 pairs=5 n41=2 t=4.73046
+id=27 d=16 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.73049
+id=28 d=13 aut=16 raw=2 reps=2 all=3 pairs=5 n41=2 t=4.73063
+id=29 d=12 aut=48 raw=5 reps=5 all=25 pairs=68 n41=4 n42=1 t=4.73181
+id=30 d=16 aut=8 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.73191
+id=31 d=19 aut=144 raw=5 reps=4 all=66 pairs=156 n41=4 t=4.73501
+id=32 d=16 aut=2 raw=407 reps=390 all=779 pairs=152128 n41=362 n42=27 n43=1 t=4.74563
+id=33 d=10 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.74579
+id=34 d=15 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.74585
+id=35 d=16 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=4.74591
+id=36 d=12 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.74595
+id=37 d=13 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.74601
+id=38 d=14 aut=2 raw=3 reps=2 all=3 pairs=4 n41=2 t=4.74609
+id=39 d=15 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.74614
+id=40 d=12 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=4.7462
+id=41 d=17 aut=2 raw=3566 reps=3379 all=6756 pairs=11415031 n41=3000 n42=351 n43=27 n44=1 t=4.83685
+id=42 d=14 aut=2 raw=3 reps=3 all=4 pairs=7 n41=3 t=4.8383
+id=43 d=13 aut=2 raw=3 reps=3 all=3 pairs=6 n41=3 t=4.83839
+id=44 d=14 aut=4 raw=2 reps=2 all=4 pairs=6 n41=2 t=4.83849
+id=45 d=13 aut=8 raw=4 reps=4 all=4 pairs=10 n41=4 t=4.8387
+id=46 d=15 aut=8 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.8388
+id=47 d=14 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.83886
+id=48 d=15 aut=2 raw=33 reps=32 all=62 pairs=995 n41=31 n42=1 t=4.8398
+id=49 d=12 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.83984
+id=50 d=15 aut=4 raw=2 reps=2 all=3 pairs=4 n41=2 t=4.83991
+id=51 d=15 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.83996
+id=52 d=11 aut=4 raw=2 reps=2 all=4 pairs=6 n41=2 t=4.84006
+id=53 d=17 aut=2 raw=3614 reps=3378 all=6754 pairs=11409125 n41=2999 n42=351 n43=27 n44=1 t=4.93733
+id=54 d=16 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.93859
+id=55 d=13 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=4.93866
+id=56 d=14 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.93871
+id=57 d=14 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.93876
+id=58 d=13 aut=4 raw=10 reps=8 all=16 pairs=67 n41=8 t=4.93932
+id=59 d=16 aut=2 raw=19 reps=18 all=34 pairs=319 n41=18 t=4.93984
+id=60 d=12 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.93987
+id=61 d=17 aut=16 raw=3 reps=3 all=14 pairs=30 n41=3 t=4.94026
+id=62 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.94029
+id=63 d=14 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.94035
+id=64 d=16 aut=2 raw=3 reps=3 all=3 pairs=6 n41=3 t=4.94042
+id=65 d=14 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.94045
+id=66 d=16 aut=4 raw=225 reps=206 all=782 pairs=80324 n41=190 n42=15 n43=1 t=4.95292
+id=67 d=13 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.95312
+id=68 d=13 aut=4 raw=2 reps=2 all=3 pairs=4 n41=2 t=4.95323
+id=69 d=11 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.95336
+id=70 d=15 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.95341
+id=71 d=15 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.95347
+id=72 d=14 aut=8 raw=4 reps=4 all=4 pairs=10 n41=4 t=4.95365
+id=73 d=14 aut=8 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.95373
+id=74 d=13 aut=8 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.95386
+id=75 d=12 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.9539
+id=76 d=15 aut=2 raw=4 reps=4 all=4 pairs=10 n41=4 t=4.954
+id=77 d=14 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.95405
+id=78 d=16 aut=2 raw=7 reps=6 all=10 pairs=31 n41=6 t=4.95424
+id=79 d=13 aut=6 raw=12 reps=8 all=23 pairs=84 n41=8 t=4.95485
+id=80 d=12 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.95489
+id=81 d=14 aut=16 raw=9 reps=7 all=31 pairs=115 n41=6 n42=1 t=4.95565
+id=82 d=15 aut=48 raw=5 reps=4 all=28 pairs=49 n41=3 n42=1 t=4.95669
+id=83 d=11 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.95675
+id=84 d=16 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.95681
+id=85 d=12 aut=8 raw=13 reps=9 all=31 pairs=141 n41=8 n42=1 t=4.9575
+id=86 d=16 aut=8 raw=11 reps=9 all=27 pairs=131 n41=8 n42=1 t=4.95814
+id=87 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.95822
+id=88 d=15 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.95826
+id=89 d=14 aut=8 raw=13 reps=11 all=35 pairs=199 n41=10 n42=1 t=4.95908
+id=90 d=11 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.95914
+id=91 d=16 aut=12 raw=12 reps=8 all=27 pairs=114 n41=7 n42=1 t=4.95976
+id=92 d=14 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.9598
+id=93 d=11 aut=12 raw=13 reps=10 all=38 pairs=179 n41=9 n42=1 t=4.96094
+id=94 d=18 aut=288 raw=8 reps=5 all=198 pairs=624 n41=4 n42=1 t=4.96913
+id=95 d=12 aut=24 raw=8 reps=5 all=31 pairs=89 n41=4 n42=1 t=4.96999
+id=96 d=11 aut=4 raw=2 reps=2 all=3 pairs=5 n41=2 t=4.97009
+id=97 d=18 aut=72 raw=6 reps=5 all=50 pairs=154 n41=4 n42=1 t=4.97226
+id=98 d=17 aut=4 raw=2 reps=2 all=2 pairs=3 n41=2 t=4.97234
+id=99 d=15 aut=12 raw=13 reps=10 all=28 pairs=148 n41=9 n42=1 t=4.97349
+id=100 d=15 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.97354
+id=101 d=14 aut=16 raw=1 reps=1 all=1 pairs=1 n41=1 t=4.97362
+id=102 d=20 aut=2880 raw=11 reps=6 all=888 pairs=3750 n41=5 n42=1 t=5.07821
+id=103 d=13 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.07841
+id=104 d=13 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.07846
+id=105 d=14 aut=8 raw=11 reps=8 all=31 pairs=130 n41=7 n42=1 t=5.07916
+id=106 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.0792
+id=107 d=14 aut=12 raw=16 reps=7 all=29 pairs=109 n41=6 n42=1 t=5.07983
+id=108 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.07987
+id=109 d=13 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.07995
+id=110 d=10 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08
+id=111 d=15 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08004
+id=112 d=15 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08008
+id=113 d=11 aut=4 raw=3 reps=3 all=7 pairs=17 n41=3 t=5.08025
+id=114 d=14 aut=48 raw=4 reps=3 all=15 pairs=25 n41=2 n42=1 t=5.08102
+id=115 d=16 aut=32 raw=1 reps=1 all=2 pairs=2 n41=1 t=5.08122
+id=116 d=13 aut=6 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08128
+id=117 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08132
+id=118 d=10 aut=12 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08139
+id=119 d=15 aut=6 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08144
+id=120 d=11 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08148
+id=121 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08151
+id=122 d=17 aut=2 raw=14 reps=9 all=17 pairs=88 n41=9 t=5.08186
+id=123 d=14 aut=8 raw=1 reps=1 all=2 pairs=2 n41=1 t=5.08194
+id=124 d=10 aut=2 raw=3 reps=3 all=3 pairs=6 n41=3 t=5.08202
+id=125 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08205
+id=126 d=15 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08208
+id=127 d=14 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08212
+id=128 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08216
+id=129 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.0822
+id=130 d=11 aut=2 raw=2 reps=2 all=3 pairs=5 n41=2 t=5.08227
+id=131 d=15 aut=24 raw=1 reps=1 all=4 pairs=4 n41=1 t=5.08249
+id=132 d=15 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08253
+id=133 d=14 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08257
+id=134 d=11 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08261
+id=135 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08265
+id=136 d=10 aut=12 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08273
+id=137 d=15 aut=6 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08278
+id=138 d=17 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08282
+id=139 d=15 aut=4 raw=2 reps=1 all=2 pairs=2 n41=1 t=5.08288
+id=140 d=11 aut=8 raw=4 reps=2 all=4 pairs=6 n41=2 t=5.08307
+id=141 d=12 aut=4 raw=4 reps=2 all=4 pairs=6 n41=2 t=5.08322
+id=142 d=17 aut=4 raw=2 reps=2 all=2 pairs=3 n41=2 t=5.08331
+id=143 d=17 aut=4 raw=2 reps=1 all=2 pairs=2 n41=1 t=5.08337
+id=144 d=16 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.0834
+id=145 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08345
+id=146 d=14 aut=4 raw=4 reps=2 all=4 pairs=6 n41=2 t=5.08354
+id=147 d=14 aut=4 raw=6 reps=4 all=10 pairs=22 n41=4 t=5.08375
+id=148 d=14 aut=4 raw=3 reps=2 all=3 pairs=4 n41=2 t=5.08384
+id=149 d=13 aut=8 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08393
+id=150 d=15 aut=8 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08399
+id=151 d=11 aut=16 raw=7 reps=5 all=11 pairs=37 n41=5 t=5.08476
+id=152 d=17 aut=8 raw=3 reps=3 all=3 pairs=6 n41=3 t=5.08494
+id=153 d=12 aut=8 raw=3 reps=2 all=3 pairs=5 n41=2 t=5.08508
+id=154 d=15 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08516
+id=155 d=17 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.0852
+id=156 d=16 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08524
+id=157 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08528
+id=158 d=13 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08534
+id=159 d=16 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08539
+id=160 d=17 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08544
+id=161 d=15 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08548
+id=162 d=15 aut=4 raw=6 reps=4 all=6 pairs=13 n41=4 t=5.08566
+id=163 d=16 aut=16 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.08574
+id=164 d=15 aut=8 raw=4623 reps=4170 all=32432 pairs=67301166 n41=3574 n42=525 n43=65 n44=5 n45=1 t=5.57195
+id=165 d=13 aut=4 raw=268 reps=251 all=961 pairs=122593 n41=234 n42=16 n43=1 t=5.59297
+id=166 d=18 aut=288 raw=3 reps=2 all=72 pairs=108 n41=2 t=5.59686
+id=167 d=15 aut=4 raw=2 reps=2 all=2 pairs=3 n41=2 t=5.59696
+id=168 d=10 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.597
+id=169 d=14 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.59705
+id=170 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=5.5971
+id=171 d=18 aut=16 raw=3209 reps=2807 all=42722 pairs=59417542 n41=2349 n42=396 n43=55 n44=6 n45=1 t=6.12936
+id=172 d=14 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=6.13805
+id=173 d=14 aut=4 raw=4 reps=3 all=4 pairs=9 n41=3 t=6.13818
+id=174 d=16 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=6.13822
+id=175 d=14 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=6.13827
+id=176 d=11 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=6.13833
+id=177 d=13 aut=16 raw=1 reps=1 all=2 pairs=2 n41=1 t=6.13847
+id=178 d=12 aut=16 raw=1 reps=1 all=2 pairs=2 n41=1 t=6.13858
+id=179 d=14 aut=1 raw=4620 reps=4620 all=4620 pairs=10674510 n41=4154 n42=435 n43=30 n44=1 t=6.21068
+id=180 d=13 aut=4 raw=138 reps=132 all=478 pairs=31187 n41=123 n42=8 n43=1 t=6.219
+id=181 d=15 aut=1 raw=57 reps=57 all=57 pairs=1653 n41=55 n42=2 t=6.21992
+id=182 d=15 aut=2 raw=36 reps=35 all=62 pairs=1151 n41=33 n42=2 t=6.2209
+id=183 d=13 aut=2 raw=269 reps=250 all=476 pairs=60006 n41=232 n42=17 n43=1 t=6.229
+id=184 d=15 aut=20 raw=1898 reps=1667 all=32445 pairs=26977702 n41=1428 n42=210 n43=26 n44=2 n45=1 t=6.72512
+id=185 d=13 aut=2 raw=264 reps=254 all=484 pairs=61832 n41=236 n42=17 n43=1 t=6.73999
+id=186 d=15 aut=2 raw=34 reps=34 all=60 pairs=1013 n41=32 n42=2 t=6.7407
+id=187 d=17 aut=4 raw=1881 reps=1718 all=6756 pairs=5777214 n41=1519 n42=183 n43=15 n44=1 t=6.82171
+id=188 d=13 aut=1 raw=477 reps=477 all=477 pairs=114003 n41=446 n42=30 n43=1 t=6.83005
+id=189 d=14 aut=2 raw=2442 reps=2315 all=4614 pairs=5325792 n41=2074 n42=225 n43=15 n44=1 t=6.90196
+id=190 d=16 aut=1 raw=774 reps=774 all=774 pairs=299925 n41=718 n42=54 n43=2 t=6.91572
+id=191 d=16 aut=1 raw=777 reps=777 all=777 pairs=302253 n41=721 n42=54 n43=2 t=6.92872
+id=192 d=13 aut=2 raw=254 reps=250 all=476 pairs=59893 n41=232 n42=17 n43=1 t=6.93718
+id=193 d=13 aut=2 raw=266 reps=256 all=487 pairs=62776 n41=238 n42=17 n43=1 t=6.94581
+id=194 d=16 aut=1 raw=772 reps=772 all=772 pairs=298378 n41=716 n42=54 n43=2 t=6.9589
+id=195 d=13 aut=2 raw=267 reps=257 all=488 pairs=63018 n41=239 n42=17 n43=1 t=6.96702
+id=196 d=15 aut=10 raw=3760 reps=3371 all=32445 pairs=54599537 n41=2878 n42=434 n43=53 n44=5 n45=1 t=7.51933
+id=197 d=16 aut=16 raw=70 reps=63 all=774 pairs=23848 n41=56 n42=6 n43=1 t=7.54118
+id=198 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=7.5418
+id=199 d=14 aut=1 raw=4620 reps=4620 all=4620 pairs=10674510 n41=4154 n42=435 n43=30 n44=1 t=7.62059
+id=200 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=7.6219
+id=201 d=16 aut=2 raw=433 reps=411 all=783 pairs=159605 n41=379 n42=30 n43=2 t=7.63348
+id=202 d=14 aut=8 raw=1 reps=1 all=2 pairs=2 n41=1 t=7.63371
+id=203 d=14 aut=2 raw=2457 reps=2331 all=4613 pairs=5366397 n41=2089 n42=225 n43=16 n44=1 t=7.7091
+id=204 d=14 aut=2 raw=2447 reps=2344 all=4604 pairs=5391982 n41=2099 n42=227 n43=17 n44=1 t=7.78159
+id=205 d=12 aut=2 raw=18 reps=18 all=31 pairs=286 n41=17 n42=1 t=7.78302
+id=206 d=18 aut=72 raw=730 reps=641 all=42680 pairs=13411900 n41=531 n42=93 n43=14 n44=2 n45=1 t=8.49315
+id=207 d=13 aut=2 raw=263 reps=253 all=480 pairs=61037 n41=235 n42=17 n43=1 t=8.51012
+id=208 d=13 aut=2 raw=255 reps=244 all=472 pairs=57142 n41=228 n42=15 n43=1 t=8.51853
+id=209 d=14 aut=4 raw=1257 reps=1167 all=4618 pairs=2687768 n41=1045 n42=113 n43=8 n44=1 t=8.58757
+id=210 d=13 aut=1 raw=480 reps=480 all=480 pairs=115440 n41=449 n42=30 n43=1 t=8.5976
+id=211 d=16 aut=4 raw=224 reps=209 all=782 pairs=81656 n41=192 n42=16 n43=1 t=8.60987
+id=212 d=16 aut=4 raw=224 reps=204 all=774 pairs=78420 n41=188 n42=15 n43=1 t=8.62127
+id=213 d=13 aut=8 raw=73 reps=72 all=474 pairs=17279 n41=66 n42=5 n43=1 t=8.62907
+id=214 d=14 aut=8 raw=666 reps=609 all=4614 pairs=1389597 n41=538 n42=65 n43=5 n44=1 t=8.69987
+id=215 d=13 aut=4 raw=142 reps=134 all=486 pairs=32239 n41=125 n42=8 n43=1 t=8.70943
+id=216 d=13 aut=1 raw=478 reps=478 all=478 pairs=114481 n41=447 n42=30 n43=1 t=8.71891
+id=217 d=16 aut=1 raw=779 reps=779 all=779 pairs=303810 n41=723 n42=54 n43=2 t=8.73738
+id=218 d=16 aut=2 raw=407 reps=389 all=778 pairs=151710 n41=361 n42=27 n43=1 t=8.75082
+id=219 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=8.75152
+id=220 d=13 aut=2 raw=272 reps=257 all=488 pairs=63612 n41=239 n42=17 n43=1 t=8.76231
+id=221 d=13 aut=1 raw=478 reps=478 all=478 pairs=114481 n41=447 n42=30 n43=1 t=8.77079
+id=222 d=16 aut=4 raw=222 reps=208 all=778 pairs=80972 n41=191 n42=16 n43=1 t=8.783
+id=223 d=16 aut=4 raw=224 reps=207 all=770 pairs=79778 n41=190 n42=16 n43=1 t=8.79447
+id=224 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=8.7952
+id=225 d=12 aut=4 raw=17 reps=17 all=62 pairs=544 n41=16 n42=1 t=8.79668
+id=226 d=17 aut=8 raw=977 reps=889 all=6756 pairs=2981518 n41=780 n42=99 n43=9 n44=1 t=8.89932
+id=227 d=13 aut=1 raw=481 reps=481 all=481 pairs=115921 n41=450 n42=30 n43=1 t=8.9091
+id=228 d=13 aut=1 raw=482 reps=482 all=482 pairs=116403 n41=451 n42=30 n43=1 t=8.91728
+id=229 d=13 aut=1 raw=480 reps=480 all=480 pairs=115440 n41=449 n42=30 n43=1 t=8.92612
+id=230 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=8.92673
+id=231 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=8.92997
+id=232 d=16 aut=1 raw=774 reps=774 all=774 pairs=299925 n41=718 n42=54 n43=2 t=8.94259
+id=233 d=15 aut=2 raw=28 reps=28 all=56 pairs=812 n41=27 n42=1 t=8.94357
+id=234 d=13 aut=1 raw=479 reps=479 all=479 pairs=114960 n41=448 n42=30 n43=1 t=8.95217
+id=235 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=8.95226
+id=236 d=12 aut=1 raw=34 reps=34 all=34 pairs=595 n41=33 n42=1 t=8.95288
+id=237 d=12 aut=1 raw=35 reps=35 all=35 pairs=630 n41=34 n42=1 t=8.95348
+id=238 d=13 aut=2 raw=265 reps=256 all=486 pairs=62919 n41=238 n42=17 n43=1 t=8.96178
+id=239 d=13 aut=1 raw=478 reps=478 all=478 pairs=114481 n41=447 n42=30 n43=1 t=8.96976
+id=240 d=13 aut=2 raw=256 reps=247 all=478 pairs=58466 n41=231 n42=15 n43=1 t=8.97831
+id=241 d=12 aut=1 raw=35 reps=35 all=35 pairs=630 n41=34 n42=1 t=8.97891
+id=242 d=15 aut=1 raw=60 reps=60 all=60 pairs=1830 n41=58 n42=2 t=8.97986
+id=243 d=13 aut=1 raw=481 reps=481 all=481 pairs=115921 n41=450 n42=30 n43=1 t=8.98752
+id=244 d=13 aut=1 raw=475 reps=475 all=475 pairs=113050 n41=444 n42=30 n43=1 t=8.99483
+id=245 d=12 aut=1 raw=68 reps=68 all=68 pairs=2346 n41=66 n42=2 t=8.99586
+id=246 d=13 aut=1 raw=485 reps=485 all=485 pairs=117855 n41=454 n42=30 n43=1 t=9.00486
+id=247 d=15 aut=1 raw=61 reps=61 all=61 pairs=1891 n41=59 n42=2 t=9.00634
+id=248 d=13 aut=1 raw=474 reps=474 all=474 pairs=112575 n41=443 n42=30 n43=1 t=9.01518
+id=249 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=9.01626
+id=250 d=12 aut=2 raw=42 reps=39 all=66 pairs=1317 n41=37 n42=2 t=9.01749
+id=251 d=16 aut=2 raw=439 reps=412 all=784 pairs=160672 n41=380 n42=30 n43=2 t=9.0296
+id=252 d=16 aut=4 raw=222 reps=207 all=782 pairs=81158 n41=191 n42=15 n43=1 t=9.04195
+id=253 d=15 aut=1 raw=59 reps=59 all=59 pairs=1770 n41=57 n42=2 t=9.04297
+id=254 d=12 aut=2 raw=22 reps=21 all=35 pairs=382 n41=20 n42=1 t=9.04357
+id=255 d=16 aut=4 raw=225 reps=212 all=786 pairs=83142 n41=195 n42=16 n43=1 t=9.05503
+id=256 d=13 aut=1 raw=477 reps=477 all=477 pairs=114003 n41=446 n42=30 n43=1 t=9.06183
+id=257 d=13 aut=2 raw=271 reps=255 all=490 pairs=63089 n41=238 n42=16 n43=1 t=9.07029
+id=258 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.0709
+id=259 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.07145
+id=260 d=13 aut=2 raw=265 reps=257 all=488 pairs=63540 n41=239 n42=17 n43=1 t=9.08003
+id=261 d=13 aut=2 raw=260 reps=252 all=485 pairs=61945 n41=235 n42=16 n43=1 t=9.08913
+id=262 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.08922
+id=263 d=15 aut=2 raw=30 reps=28 all=56 pairs=812 n41=27 n42=1 t=9.09017
+id=264 d=15 aut=1 raw=57 reps=57 all=57 pairs=1653 n41=55 n42=2 t=9.09119
+id=265 d=16 aut=2 raw=429 reps=411 all=779 pairs=158856 n41=379 n42=30 n43=2 t=9.10292
+id=266 d=13 aut=2 raw=257 reps=253 all=485 pairs=62150 n41=236 n42=16 n43=1 t=9.11079
+id=267 d=15 aut=2 raw=29 reps=28 all=56 pairs=812 n41=27 n42=1 t=9.11176
+id=268 d=13 aut=2 raw=263 reps=248 all=478 pairs=60144 n41=231 n42=16 n43=1 t=9.11941
+id=269 d=16 aut=2 raw=413 reps=387 all=774 pairs=150156 n41=359 n42=27 n43=1 t=9.13136
+id=270 d=12 aut=2 raw=17 reps=16 all=31 pairs=256 n41=15 n42=1 t=9.13202
+id=271 d=15 aut=1 raw=56 reps=56 all=56 pairs=1596 n41=54 n42=2 t=9.13298
+id=272 d=12 aut=1 raw=68 reps=68 all=68 pairs=2346 n41=66 n42=2 t=9.13416
+id=273 d=12 aut=2 raw=17 reps=16 all=31 pairs=256 n41=15 n42=1 t=9.1347
+id=274 d=13 aut=2 raw=259 reps=246 all=476 pairs=57978 n41=230 n42=15 n43=1 t=9.14298
+id=275 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.1431
+id=276 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.14368
+id=277 d=15 aut=2 raw=29 reps=29 all=58 pairs=870 n41=28 n42=1 t=9.14479
+id=278 d=12 aut=1 raw=65 reps=65 all=65 pairs=2145 n41=63 n42=2 t=9.146
+id=279 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.14661
+id=280 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.14665
+id=281 d=12 aut=4 raw=20 reps=20 all=70 pairs=706 n41=19 n42=1 t=9.14784
+id=282 d=12 aut=2 raw=17 reps=16 all=31 pairs=256 n41=15 n42=1 t=9.14838
+id=283 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.14893
+id=284 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.14946
+id=285 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.14951
+id=286 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=9.15049
+id=287 d=15 aut=2 raw=37 reps=33 all=58 pairs=1010 n41=31 n42=2 t=9.15151
+id=288 d=15 aut=1 raw=61 reps=61 all=61 pairs=1891 n41=59 n42=2 t=9.15264
+id=289 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.1527
+id=290 d=13 aut=1 raw=482 reps=482 all=482 pairs=116403 n41=451 n42=30 n43=1 t=9.16134
+id=291 d=15 aut=1 raw=59 reps=59 all=59 pairs=1770 n41=57 n42=2 t=9.16238
+id=292 d=12 aut=1 raw=35 reps=35 all=35 pairs=630 n41=34 n42=1 t=9.163
+id=293 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.16358
+id=294 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.16413
+id=295 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.16419
+id=296 d=15 aut=1 raw=56 reps=56 all=56 pairs=1596 n41=54 n42=2 t=9.16513
+id=297 d=12 aut=2 raw=19 reps=19 all=37 pairs=361 n41=18 n42=1 t=9.16574
+id=298 d=15 aut=1 raw=59 reps=59 all=59 pairs=1770 n41=57 n42=2 t=9.16672
+id=299 d=12 aut=4 raw=12 reps=11 all=39 pairs=229 n41=10 n42=1 t=9.16742
+id=300 d=16 aut=1 raw=777 reps=777 all=777 pairs=302253 n41=721 n42=54 n43=2 t=9.17961
+id=301 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.18017
+id=302 d=15 aut=1 raw=57 reps=57 all=57 pairs=1653 n41=55 n42=2 t=9.18104
+id=303 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=9.18192
+id=304 d=15 aut=1 raw=60 reps=60 all=60 pairs=1830 n41=58 n42=2 t=9.18282
+id=305 d=15 aut=1 raw=56 reps=56 all=56 pairs=1596 n41=54 n42=2 t=9.18372
+id=306 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.18425
+id=307 d=13 aut=1 raw=483 reps=483 all=483 pairs=116886 n41=452 n42=30 n43=1 t=9.19228
+id=308 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.19238
+id=309 d=12 aut=2 raw=19 reps=18 all=35 pairs=324 n41=17 n42=1 t=9.19298
+id=310 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.19354
+id=311 d=13 aut=1 raw=480 reps=480 all=480 pairs=115440 n41=449 n42=30 n43=1 t=9.20202
+id=312 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.20261
+id=313 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.20267
+id=314 d=15 aut=1 raw=57 reps=57 all=57 pairs=1653 n41=55 n42=2 t=9.20363
+id=315 d=15 aut=2 raw=29 reps=28 all=56 pairs=812 n41=27 n42=1 t=9.20457
+id=316 d=15 aut=1 raw=57 reps=57 all=57 pairs=1653 n41=55 n42=2 t=9.20553
+id=317 d=15 aut=2 raw=30 reps=30 all=60 pairs=930 n41=29 n42=1 t=9.20656
+id=318 d=16 aut=2 raw=404 reps=388 all=776 pairs=150932 n41=360 n42=27 n43=1 t=9.2187
+id=319 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.21932
+id=320 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.21938
+id=321 d=12 aut=2 raw=34 reps=33 all=66 pairs=1122 n41=32 n42=1 t=9.22049
+id=322 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=9.22146
+id=323 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.22201
+id=324 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.22255
+id=325 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=9.22358
+id=326 d=16 aut=8 raw=107 reps=101 all=758 pairs=37926 n41=92 n42=8 n43=1 t=9.23577
+id=327 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.23638
+id=328 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.23642
+id=329 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.23694
+id=330 d=15 aut=1 raw=57 reps=57 all=57 pairs=1653 n41=55 n42=2 t=9.23799
+id=331 d=15 aut=1 raw=56 reps=56 all=56 pairs=1596 n41=54 n42=2 t=9.23852
+id=332 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.23857
+id=333 d=15 aut=1 raw=56 reps=56 all=56 pairs=1596 n41=54 n42=2 t=9.23932
+id=334 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.23981
+id=335 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.24027
+id=336 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.24032
+id=337 d=15 aut=2 raw=29 reps=28 all=56 pairs=812 n41=27 n42=1 t=9.24108
+id=338 d=15 aut=1 raw=59 reps=59 all=59 pairs=1770 n41=57 n42=2 t=9.24201
+id=339 d=15 aut=2 raw=28 reps=28 all=56 pairs=812 n41=27 n42=1 t=9.24288
+id=340 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.24292
+id=341 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.24341
+id=342 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.24346
+id=343 d=13 aut=1 raw=476 reps=476 all=476 pairs=113526 n41=445 n42=30 n43=1 t=9.25148
+id=344 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.25203
+id=345 d=13 aut=2 raw=251 reps=246 all=476 pairs=58026 n41=230 n42=15 n43=1 t=9.25986
+id=346 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.2605
+id=347 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=9.26166
+id=348 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.26222
+id=349 d=13 aut=2 raw=262 reps=248 all=480 pairs=59082 n41=232 n42=15 n43=1 t=9.26994
+id=350 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.27003
+id=351 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.27009
+id=352 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.27016
+id=353 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.27069
+id=354 d=15 aut=1 raw=56 reps=56 all=56 pairs=1596 n41=54 n42=2 t=9.27122
+id=355 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.27127
+id=356 d=12 aut=1 raw=65 reps=65 all=65 pairs=2145 n41=63 n42=2 t=9.2721
+id=357 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.27264
+id=358 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.27269
+id=359 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=9.27366
+id=360 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.27415
+id=361 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.27419
+id=362 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.27424
+id=363 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.27472
+id=364 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=9.27538
+id=365 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.27573
+id=366 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.27604
+id=367 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.27633
+id=368 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.27671
+id=369 d=15 aut=1 raw=59 reps=59 all=59 pairs=1770 n41=57 n42=2 t=9.27728
+id=370 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.2776
+id=371 d=12 aut=1 raw=64 reps=64 all=64 pairs=2080 n41=62 n42=2 t=9.27816
+id=372 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.27848
+id=373 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.27879
+id=374 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.27885
+id=375 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.27916
+id=376 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.27948
+id=377 d=15 aut=2 raw=29 reps=28 all=56 pairs=812 n41=27 n42=1 t=9.27999
+id=378 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=9.28051
+id=379 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.28057
+id=380 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=9.28109
+id=381 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.28139
+id=382 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.28144
+id=383 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.28148
+id=384 d=13 aut=2 raw=263 reps=255 all=486 pairs=62699 n41=237 n42=17 n43=1 t=9.28899
+id=385 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.28911
+id=386 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.28916
+id=387 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.28972
+id=388 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.29027
+id=389 d=12 aut=8 raw=17 reps=17 all=124 pairs=1052 n41=16 n42=1 t=9.29248
+id=390 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.29305
+id=391 d=12 aut=2 raw=20 reps=20 all=35 pairs=353 n41=19 n42=1 t=9.29373
+id=392 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.29428
+id=393 d=12 aut=2 raw=16 reps=16 all=31 pairs=256 n41=15 n42=1 t=9.29483
+id=394 d=12 aut=2 raw=33 reps=31 all=62 pairs=992 n41=30 n42=1 t=9.29586
+id=395 d=15 aut=1 raw=60 reps=60 all=60 pairs=1830 n41=58 n42=2 t=9.2969
+id=396 d=15 aut=2 raw=35 reps=35 all=60 pairs=1104 n41=33 n42=2 t=9.29767
+id=397 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.29801
+id=398 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.29834
+id=399 d=15 aut=2 raw=31 reps=30 all=60 pairs=930 n41=29 n42=1 t=9.29887
+id=400 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.29946
+id=401 d=15 aut=2 raw=30 reps=28 all=56 pairs=812 n41=27 n42=1 t=9.3004
+id=402 d=15 aut=1 raw=59 reps=59 all=59 pairs=1770 n41=57 n42=2 t=9.3012
+id=403 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.30151
+id=404 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.30157
+id=405 d=16 aut=4 raw=212 reps=202 all=768 pairs=77016 n41=186 n42=15 n43=1 t=9.31257
+id=406 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.31318
+id=407 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.31368
+id=408 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.31372
+id=409 d=15 aut=1 raw=56 reps=56 all=56 pairs=1596 n41=54 n42=2 t=9.31458
+id=410 d=12 aut=1 raw=66 reps=66 all=66 pairs=2211 n41=64 n42=2 t=9.31579
+id=411 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.31585
+id=412 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.31638
+id=413 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=9.31729
+id=414 d=12 aut=4 raw=23 reps=21 all=72 pairs=778 n41=20 n42=1 t=9.31854
+id=415 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.31858
+id=416 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.31911
+id=417 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.31963
+id=418 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.31969
+id=419 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.32021
+id=420 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.32073
+id=421 d=15 aut=1 raw=56 reps=56 all=56 pairs=1596 n41=54 n42=2 t=9.32161
+id=422 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.32166
+id=423 d=15 aut=6 raw=17 reps=15 all=59 pairs=419 n41=13 n42=2 t=9.32275
+id=424 d=12 aut=8 raw=6 reps=6 all=31 pairs=92 n41=5 n42=1 t=9.32339
+id=425 d=13 aut=4 raw=140 reps=126 all=482 pairs=30591 n41=117 n42=8 n43=1 t=9.33182
+id=426 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.33202
+id=427 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=9.33294
+id=428 d=14 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.33302
+id=429 d=12 aut=4 raw=12 reps=9 all=31 pairs=137 n41=8 n42=1 t=9.33355
+id=430 d=12 aut=4 raw=16 reps=16 all=62 pairs=512 n41=15 n42=1 t=9.33444
+id=431 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.33449
+id=432 d=15 aut=2 raw=32 reps=32 all=56 pairs=953 n41=30 n42=2 t=9.33534
+id=433 d=15 aut=1 raw=61 reps=61 all=61 pairs=1891 n41=59 n42=2 t=9.33627
+id=434 d=12 aut=4 raw=9 reps=9 all=31 pairs=139 n41=8 n42=1 t=9.33675
+id=435 d=11 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.33684
+id=436 d=14 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.33691
+id=437 d=15 aut=1 raw=59 reps=59 all=59 pairs=1770 n41=57 n42=2 t=9.3378
+id=438 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.33787
+id=439 d=15 aut=2 raw=28 reps=28 all=56 pairs=812 n41=27 n42=1 t=9.33871
+id=440 d=15 aut=1 raw=62 reps=62 all=62 pairs=1953 n41=60 n42=2 t=9.33966
+id=441 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.33974
+id=442 d=12 aut=1 raw=35 reps=35 all=35 pairs=630 n41=34 n42=1 t=9.34031
+id=443 d=12 aut=1 raw=35 reps=35 all=35 pairs=630 n41=34 n42=1 t=9.34084
+id=444 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.34136
+id=445 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.34143
+id=446 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.34146
+id=447 d=12 aut=1 raw=34 reps=34 all=34 pairs=595 n41=33 n42=1 t=9.34199
+id=448 d=15 aut=2 raw=29 reps=29 all=58 pairs=870 n41=28 n42=1 t=9.34288
+id=449 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.34294
+id=450 d=12 aut=1 raw=34 reps=34 all=34 pairs=595 n41=33 n42=1 t=9.34353
+id=451 d=15 aut=2 raw=30 reps=29 all=58 pairs=870 n41=28 n42=1 t=9.3444
+id=452 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.34444
+id=453 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.3445
+id=454 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.34455
+id=455 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.34507
+id=456 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.34511
+id=457 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.34515
+id=458 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.3452
+id=459 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.34524
+id=460 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.3453
+id=461 d=10 aut=4 raw=118 reps=95 all=356 pairs=17368 n41=95 t=9.3518
+id=462 d=17 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.35214
+id=463 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.35225
+id=464 d=16 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.35243
+id=465 d=15 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.35272
+id=466 d=17 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.35299
+id=467 d=16 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.35313
+id=468 d=14 aut=1 raw=10 reps=10 all=10 pairs=55 n41=10 t=9.35332
+id=469 d=17 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.35354
+id=470 d=15 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.35378
+id=471 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.35391
+id=472 d=15 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.35418
+id=473 d=16 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.35432
+id=474 d=16 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.35446
+id=475 d=14 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.35471
+id=476 d=15 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.35498
+id=477 d=11 aut=4 raw=2 reps=2 all=6 pairs=10 n41=2 t=9.35512
+id=478 d=17 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.35535
+id=479 d=14 aut=2 raw=4 reps=4 all=8 pairs=20 n41=4 t=9.35547
+id=480 d=15 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.35573
+id=481 d=16 aut=2 raw=5 reps=4 all=8 pairs=20 n41=4 t=9.35587
+id=482 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.35594
+id=483 d=15 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.35617
+id=484 d=11 aut=2 raw=5 reps=5 all=9 pairs=26 n41=5 t=9.35635
+id=485 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.35642
+id=486 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.35665
+id=487 d=16 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.35677
+id=488 d=11 aut=2 raw=4 reps=4 all=6 pairs=16 n41=4 t=9.35691
+id=489 d=11 aut=1 raw=5 reps=5 all=5 pairs=15 n41=5 t=9.35701
+id=490 d=16 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.35713
+id=491 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.35729
+id=492 d=14 aut=2 raw=3 reps=3 all=4 pairs=8 n41=3 t=9.3574
+id=493 d=16 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.35756
+id=494 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.35764
+id=495 d=11 aut=2 raw=2 reps=2 all=3 pairs=4 n41=2 t=9.3577
+id=496 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.35782
+id=497 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.3579
+id=498 d=14 aut=2 raw=4 reps=4 all=8 pairs=20 n41=4 t=9.35803
+id=499 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.35815
+id=500 d=16 aut=2 raw=4 reps=4 all=8 pairs=20 n41=4 t=9.35837
+id=501 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.35843
+id=502 d=16 aut=2 raw=4 reps=4 all=8 pairs=20 n41=4 t=9.35853
+id=503 d=14 aut=2 raw=4 reps=4 all=8 pairs=20 n41=4 t=9.35863
+id=504 d=11 aut=2 raw=2 reps=2 all=3 pairs=5 n41=2 t=9.35869
+id=505 d=14 aut=2 raw=4 reps=4 all=8 pairs=20 n41=4 t=9.35878
+id=506 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.35884
+id=507 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.35889
+id=508 d=16 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.35902
+id=509 d=15 aut=1 raw=59 reps=59 all=59 pairs=1770 n41=57 n42=2 t=9.35995
+id=510 d=16 aut=2 raw=5 reps=5 all=9 pairs=25 n41=5 t=9.36011
+id=511 d=12 aut=1 raw=35 reps=35 all=35 pairs=630 n41=34 n42=1 t=9.36065
+id=512 d=16 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.36078
+id=513 d=12 aut=1 raw=35 reps=35 all=35 pairs=630 n41=34 n42=1 t=9.36136
+id=514 d=10 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.3614
+id=515 d=16 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.36154
+id=516 d=12 aut=1 raw=35 reps=35 all=35 pairs=630 n41=34 n42=1 t=9.36209
+id=517 d=13 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.36214
+id=518 d=13 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.36217
+id=519 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.36225
+id=520 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.36229
+id=521 d=15 aut=2 raw=30 reps=29 all=58 pairs=870 n41=28 n42=1 t=9.36321
+id=522 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.36369
+id=523 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.36378
+id=524 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.36382
+id=525 d=15 aut=1 raw=56 reps=56 all=56 pairs=1596 n41=54 n42=2 t=9.3643
+id=526 d=15 aut=1 raw=56 reps=56 all=56 pairs=1596 n41=54 n42=2 t=9.36479
+id=527 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36484
+id=528 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.36512
+id=529 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36517
+id=530 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.3652
+id=531 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36523
+id=532 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36528
+id=533 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.36533
+id=534 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.3654
+id=535 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.36546
+id=536 d=11 aut=1 raw=5 reps=5 all=5 pairs=15 n41=5 t=9.36557
+id=537 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.36564
+id=538 d=14 aut=2 raw=3 reps=3 all=4 pairs=8 n41=3 t=9.36572
+id=539 d=14 aut=2 raw=4 reps=4 all=5 pairs=12 n41=4 t=9.36584
+id=540 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.36591
+id=541 d=14 aut=4 raw=3 reps=3 all=6 pairs=15 n41=3 t=9.36611
+id=542 d=11 aut=2 raw=3 reps=3 all=5 pairs=10 n41=3 t=9.36625
+id=543 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.36632
+id=544 d=12 aut=2 raw=17 reps=16 all=31 pairs=256 n41=15 n42=1 t=9.36682
+id=545 d=12 aut=2 raw=17 reps=17 all=31 pairs=277 n41=16 n42=1 t=9.36723
+id=546 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36727
+id=547 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.3676
+id=548 d=15 aut=1 raw=59 reps=59 all=59 pairs=1770 n41=57 n42=2 t=9.36811
+id=549 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.36814
+id=550 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36818
+id=551 d=12 aut=2 raw=50 reps=48 all=93 pairs=2252 n41=46 n42=2 t=9.36902
+id=552 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.36907
+id=553 d=11 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36915
+id=554 d=11 aut=2 raw=3 reps=2 all=4 pairs=6 n41=2 t=9.36924
+id=555 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36928
+id=556 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.36932
+id=557 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.36936
+id=558 d=14 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.36941
+id=559 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36945
+id=560 d=11 aut=2 raw=4 reps=4 all=6 pairs=17 n41=4 t=9.36959
+id=561 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.36963
+id=562 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36966
+id=563 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.36969
+id=564 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36972
+id=565 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36976
+id=566 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.3698
+id=567 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36984
+id=568 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36987
+id=569 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.36991
+id=570 d=12 aut=1 raw=35 reps=35 all=35 pairs=630 n41=34 n42=1 t=9.37037
+id=571 d=12 aut=1 raw=35 reps=35 all=35 pairs=630 n41=34 n42=1 t=9.37084
+id=572 d=15 aut=2 raw=32 reps=30 all=60 pairs=930 n41=29 n42=1 t=9.3714
+id=573 d=12 aut=2 raw=18 reps=18 all=32 pairs=305 n41=17 n42=1 t=9.37168
+id=574 d=12 aut=2 raw=20 reps=20 all=33 pairs=346 n41=19 n42=1 t=9.37212
+id=575 d=15 aut=2 raw=35 reps=34 all=58 pairs=1003 n41=32 n42=2 t=9.37305
+id=576 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.37309
+id=577 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.37312
+id=578 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.37317
+id=579 d=12 aut=2 raw=16 reps=16 all=31 pairs=256 n41=15 n42=1 t=9.37365
+id=580 d=15 aut=2 raw=37 reps=35 all=61 pairs=1068 n41=33 n42=2 t=9.37459
+id=581 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.37462
+id=582 d=14 aut=1 raw=10 reps=10 all=10 pairs=55 n41=10 t=9.37478
+id=583 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.37483
+id=584 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.37489
+id=585 d=12 aut=1 raw=34 reps=34 all=34 pairs=595 n41=33 n42=1 t=9.37543
+id=586 d=12 aut=1 raw=35 reps=35 all=35 pairs=630 n41=34 n42=1 t=9.37598
+id=587 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.37603
+id=588 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.37606
+id=589 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.37657
+id=590 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.37662
+id=591 d=12 aut=2 raw=37 reps=34 all=68 pairs=1190 n41=33 n42=1 t=9.37769
+id=592 d=11 aut=2 raw=3 reps=3 all=4 pairs=9 n41=3 t=9.37781
+id=593 d=15 aut=2 raw=29 reps=28 all=56 pairs=812 n41=27 n42=1 t=9.37873
+id=594 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.37924
+id=595 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.37929
+id=596 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.37934
+id=597 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.37941
+id=598 d=11 aut=4 raw=2 reps=1 all=2 pairs=2 n41=1 t=9.37949
+id=599 d=11 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.37955
+id=600 d=11 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.37961
+id=601 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.37967
+id=602 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.37972
+id=603 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.37975
+id=604 d=12 aut=4 raw=9 reps=9 all=31 pairs=145 n41=8 n42=1 t=9.38026
+id=605 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38031
+id=606 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.38036
+id=607 d=11 aut=2 raw=3 reps=3 all=5 pairs=10 n41=3 t=9.38049
+id=608 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38054
+id=609 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.3806
+id=610 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38065
+id=611 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.38068
+id=612 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38073
+id=613 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38078
+id=614 d=14 aut=1 raw=5 reps=5 all=5 pairs=15 n41=5 t=9.38089
+id=615 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38094
+id=616 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38098
+id=617 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38103
+id=618 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38108
+id=619 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38112
+id=620 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38118
+id=621 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38122
+id=622 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.38125
+id=623 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.38129
+id=624 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.38136
+id=625 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.3814
+id=626 d=11 aut=1 raw=5 reps=5 all=5 pairs=15 n41=5 t=9.3815
+id=627 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38155
+id=628 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.3816
+id=629 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.38208
+id=630 d=11 aut=1 raw=5 reps=5 all=5 pairs=15 n41=5 t=9.38221
+id=631 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.38226
+id=632 d=12 aut=4 raw=37 reps=35 all=132 pairs=2356 n41=33 n42=2 t=9.38434
+id=633 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.3844
+id=634 d=15 aut=4 raw=16 reps=16 all=56 pairs=468 n41=15 n42=1 t=9.38534
+id=635 d=11 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.38544
+id=636 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.38547
+id=637 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38552
+id=638 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.38559
+id=639 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.38566
+id=640 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.3857
+id=641 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38575
+id=642 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.3858
+id=643 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.38585
+id=644 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.38588
+id=645 d=14 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38594
+id=646 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38599
+id=647 d=11 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.38606
+id=648 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38612
+id=649 d=14 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38617
+id=650 d=14 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.38623
+id=651 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.38627
+id=652 d=11 aut=1 raw=7 reps=7 all=7 pairs=28 n41=7 t=9.38643
+id=653 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.38652
+id=654 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38657
+id=655 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38663
+id=656 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.38716
+id=657 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38727
+id=658 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.38777
+id=659 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38782
+id=660 d=15 aut=2 raw=32 reps=29 all=58 pairs=870 n41=28 n42=1 t=9.3887
+id=661 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.38945
+id=662 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38951
+id=663 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38956
+id=664 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.38961
+id=665 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38966
+id=666 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.38971
+id=667 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.39022
+id=668 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39028
+id=669 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39033
+id=670 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.39037
+id=671 d=14 aut=4 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.39047
+id=672 d=14 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39053
+id=673 d=14 aut=2 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.39063
+id=674 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39069
+id=675 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.39073
+id=676 d=12 aut=2 raw=18 reps=18 all=31 pairs=291 n41=17 n42=1 t=9.39134
+id=677 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39139
+id=678 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.39143
+id=679 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39147
+id=680 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.3915
+id=681 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39155
+id=682 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39168
+id=683 d=11 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.39177
+id=684 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39182
+id=685 d=14 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.39193
+id=686 d=14 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.39201
+id=687 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39207
+id=688 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.3921
+id=689 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.39213
+id=690 d=11 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.39222
+id=691 d=11 aut=2 raw=3 reps=3 all=6 pairs=12 n41=3 t=9.39234
+id=692 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.39241
+id=693 d=14 aut=8 raw=2 reps=2 all=6 pairs=8 n41=2 t=9.39255
+id=694 d=14 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.39261
+id=695 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.39265
+id=696 d=14 aut=4 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.39278
+id=697 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.39282
+id=698 d=11 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39289
+id=699 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.39293
+id=700 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.39297
+id=701 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39302
+id=702 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39307
+id=703 d=14 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39313
+id=704 d=11 aut=4 raw=3 reps=3 all=6 pairs=12 n41=3 t=9.39331
+id=705 d=14 aut=2 raw=9 reps=8 all=10 pairs=48 n41=8 t=9.39348
+id=706 d=14 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.39354
+id=707 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39359
+id=708 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39363
+id=709 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39368
+id=710 d=12 aut=6 raw=24 reps=21 all=108 pairs=1239 n41=20 n42=1 t=9.39566
+id=711 d=12 aut=2 raw=19 reps=18 all=32 pairs=299 n41=17 n42=1 t=9.39628
+id=712 d=11 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.39638
+id=713 d=15 aut=12 raw=15 reps=15 all=118 pairs=832 n41=13 n42=2 t=9.39877
+id=714 d=12 aut=2 raw=19 reps=18 all=35 pairs=324 n41=17 n42=1 t=9.39938
+id=715 d=14 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.39944
+id=716 d=11 aut=1 raw=5 reps=5 all=5 pairs=15 n41=5 t=9.39957
+id=717 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.39963
+id=718 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.39967
+id=719 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.39973
+id=720 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39979
+id=721 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.39983
+id=722 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.39987
+id=723 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39993
+id=724 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.39999
+id=725 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.40004
+id=726 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.40008
+id=727 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.40014
+id=728 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.40018
+id=729 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.40025
+id=730 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.4003
+id=731 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.40037
+id=732 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.40041
+id=733 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.40044
+id=734 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.40049
+id=735 d=11 aut=4 raw=2 reps=2 all=6 pairs=10 n41=2 t=9.40065
+id=736 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.40072
+id=737 d=11 aut=2 raw=5 reps=5 all=7 pairs=22 n41=5 t=9.40089
+id=738 d=11 aut=2 raw=4 reps=4 all=6 pairs=17 n41=4 t=9.40105
+id=739 d=14 aut=4 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.40116
+id=740 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.40121
+id=741 d=14 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.40129
+id=742 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.40133
+id=743 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.40138
+id=744 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.40143
+id=745 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.40146
+id=746 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.4015
+id=747 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.40154
+id=748 d=11 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.40158
+id=749 d=14 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.40163
+id=750 d=14 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.40168
+id=751 d=14 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.40173
+id=752 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.40178
+id=753 d=15 aut=1 raw=58 reps=58 all=58 pairs=1711 n41=56 n42=2 t=9.40237
+id=754 d=12 aut=1 raw=31 reps=31 all=31 pairs=496 n41=30 n42=1 t=9.40288
+id=755 d=12 aut=1 raw=33 reps=33 all=33 pairs=561 n41=32 n42=1 t=9.40345
+id=756 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.404
+id=757 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.40454
+id=758 d=15 aut=2 raw=28 reps=28 all=56 pairs=812 n41=27 n42=1 t=9.40555
+id=759 d=12 aut=2 raw=18 reps=17 all=31 pairs=273 n41=16 n42=1 t=9.40609
+id=760 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.40614
+id=761 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.40619
+id=762 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.40623
+id=763 d=15 aut=2 raw=30 reps=30 all=60 pairs=930 n41=29 n42=1 t=9.4072
+id=764 d=15 aut=2 raw=29 reps=29 all=57 pairs=842 n41=28 n42=1 t=9.40823
+id=765 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.40866
+id=766 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4087
+id=767 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.40875
+id=768 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.4088
+id=769 d=15 aut=2 raw=30 reps=30 all=60 pairs=930 n41=29 n42=1 t=9.40977
+id=770 d=12 aut=1 raw=32 reps=32 all=32 pairs=528 n41=31 n42=1 t=9.41026
+id=771 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.41032
+id=772 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.41063
+id=773 d=14 aut=1 raw=5 reps=5 all=5 pairs=15 n41=5 t=9.41075
+id=774 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.4108
+id=775 d=12 aut=2 raw=17 reps=16 all=31 pairs=256 n41=15 n42=1 t=9.41131
+id=776 d=12 aut=2 raw=19 reps=17 all=31 pairs=278 n41=16 n42=1 t=9.41184
+id=777 d=12 aut=4 raw=19 reps=18 all=62 pairs=592 n41=17 n42=1 t=9.41293
+id=778 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.413
+id=779 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.41303
+id=780 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.41306
+id=781 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.41312
+id=782 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41317
+id=783 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4132
+id=784 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41327
+id=785 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41331
+id=786 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.41336
+id=787 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.4134
+id=788 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41345
+id=789 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.41349
+id=790 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41354
+id=791 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.41358
+id=792 d=14 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.41364
+id=793 d=15 aut=4 raw=17 reps=17 all=58 pairs=514 n41=16 n42=1 t=9.41458
+id=794 d=12 aut=2 raw=22 reps=21 all=36 pairs=404 n41=20 n42=1 t=9.41517
+id=795 d=12 aut=2 raw=19 reps=18 all=35 pairs=324 n41=17 n42=1 t=9.4156
+id=796 d=12 aut=4 raw=20 reps=19 all=70 pairs=688 n41=18 n42=1 t=9.41629
+id=797 d=11 aut=2 raw=3 reps=3 all=4 pairs=7 n41=3 t=9.41638
+id=798 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41643
+id=799 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.41648
+id=800 d=11 aut=4 raw=1 reps=1 all=4 pairs=4 n41=1 t=9.41657
+id=801 d=11 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41662
+id=802 d=14 aut=2 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.41669
+id=803 d=11 aut=12 raw=1 reps=1 all=6 pairs=6 n41=1 t=9.41685
+id=804 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.41689
+id=805 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41693
+id=806 d=14 aut=1 raw=10 reps=10 all=10 pairs=55 n41=10 t=9.41705
+id=807 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.41709
+id=808 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.41713
+id=809 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.41717
+id=810 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41722
+id=811 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41727
+id=812 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41731
+id=813 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.41735
+id=814 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41739
+id=815 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.41745
+id=816 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.4175
+id=817 d=15 aut=2 raw=28 reps=28 all=56 pairs=812 n41=27 n42=1 t=9.41841
+id=818 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.41847
+id=819 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.41859
+id=820 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41864
+id=821 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41869
+id=822 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41874
+id=823 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.41877
+id=824 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41882
+id=825 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41887
+id=826 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4189
+id=827 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.41893
+id=828 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.419
+id=829 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41905
+id=830 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.4191
+id=831 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.41914
+id=832 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.41917
+id=833 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41921
+id=834 d=11 aut=16 raw=1 reps=1 all=4 pairs=4 n41=1 t=9.4194
+id=835 d=14 aut=2 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.4195
+id=836 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.41953
+id=837 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41958
+id=838 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41962
+id=839 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.4197
+id=840 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41974
+id=841 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.4198
+id=842 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.41987
+id=843 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.41991
+id=844 d=11 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.42
+id=845 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42005
+id=846 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.4201
+id=847 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42015
+id=848 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.42021
+id=849 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.42027
+id=850 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42031
+id=851 d=14 aut=4 raw=12 reps=9 all=24 pairs=122 n41=9 t=9.42078
+id=852 d=14 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42084
+id=853 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42088
+id=854 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42093
+id=855 d=14 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42099
+id=856 d=11 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42106
+id=857 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.4211
+id=858 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42115
+id=859 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.4212
+id=860 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42124
+id=861 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.42131
+id=862 d=14 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.42139
+id=863 d=11 aut=1 raw=6 reps=6 all=6 pairs=21 n41=6 t=9.42151
+id=864 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42156
+id=865 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42163
+id=866 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42166
+id=867 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4217
+id=868 d=14 aut=4 raw=2 reps=1 all=2 pairs=2 n41=1 t=9.42175
+id=869 d=11 aut=4 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42186
+id=870 d=14 aut=8 raw=4 reps=4 all=10 pairs=26 n41=4 t=9.42215
+id=871 d=11 aut=4 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.42228
+id=872 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42231
+id=873 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42236
+id=874 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.4224
+id=875 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42243
+id=876 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42248
+id=877 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42252
+id=878 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42257
+id=879 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4226
+id=880 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42265
+id=881 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.42271
+id=882 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42274
+id=883 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42282
+id=884 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42286
+id=885 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.42292
+id=886 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42295
+id=887 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42298
+id=888 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42303
+id=889 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42306
+id=890 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.4231
+id=891 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42314
+id=892 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42318
+id=893 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42323
+id=894 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42326
+id=895 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42332
+id=896 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42336
+id=897 d=11 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42342
+id=898 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.42349
+id=899 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42354
+id=900 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42358
+id=901 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42361
+id=902 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42366
+id=903 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.4237
+id=904 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42377
+id=905 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42381
+id=906 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42386
+id=907 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42389
+id=908 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42394
+id=909 d=11 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.42403
+id=910 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42406
+id=911 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.42412
+id=912 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42417
+id=913 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42421
+id=914 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42424
+id=915 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42429
+id=916 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42433
+id=917 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42438
+id=918 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42442
+id=919 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42447
+id=920 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42451
+id=921 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42456
+id=922 d=11 aut=2 raw=2 reps=2 all=3 pairs=5 n41=2 t=9.42463
+id=923 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42469
+id=924 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42474
+id=925 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42478
+id=926 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42482
+id=927 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42486
+id=928 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42491
+id=929 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42494
+id=930 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42498
+id=931 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42503
+id=932 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42507
+id=933 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42511
+id=934 d=14 aut=2 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.42519
+id=935 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42523
+id=936 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42527
+id=937 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4253
+id=938 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42534
+id=939 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42538
+id=940 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42541
+id=941 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42544
+id=942 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42549
+id=943 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42553
+id=944 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42558
+id=945 d=11 aut=2 raw=2 reps=2 all=3 pairs=5 n41=2 t=9.42568
+id=946 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42573
+id=947 d=14 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.42578
+id=948 d=11 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.42585
+id=949 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42588
+id=950 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42593
+id=951 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.426
+id=952 d=11 aut=2 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.42608
+id=953 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42612
+id=954 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42616
+id=955 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.4262
+id=956 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42624
+id=957 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42628
+id=958 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42631
+id=959 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42635
+id=960 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.4264
+id=961 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42643
+id=962 d=12 aut=2 raw=18 reps=17 all=33 pairs=289 n41=16 n42=1 t=9.42688
+id=963 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42694
+id=964 d=11 aut=2 raw=2 reps=2 all=3 pairs=5 n41=2 t=9.42701
+id=965 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42704
+id=966 d=11 aut=1 raw=5 reps=5 all=5 pairs=15 n41=5 t=9.42715
+id=967 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.4272
+id=968 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42727
+id=969 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4273
+id=970 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42734
+id=971 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42737
+id=972 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42742
+id=973 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42746
+id=974 d=14 aut=2 raw=2 reps=2 all=3 pairs=4 n41=2 t=9.42753
+id=975 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42757
+id=976 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42762
+id=977 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42765
+id=978 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42768
+id=979 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42773
+id=980 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42777
+id=981 d=11 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42784
+id=982 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42788
+id=983 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42793
+id=984 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42797
+id=985 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42802
+id=986 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42807
+id=987 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4281
+id=988 d=11 aut=1 raw=6 reps=6 all=6 pairs=21 n41=6 t=9.42824
+id=989 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42829
+id=990 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42833
+id=991 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42836
+id=992 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.4284
+id=993 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42844
+id=994 d=14 aut=4 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.42853
+id=995 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42857
+id=996 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42861
+id=997 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42864
+id=998 d=14 aut=4 raw=1 reps=1 all=4 pairs=4 n41=1 t=9.42872
+id=999 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42875
+id=1000 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.42882
+id=1001 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.42889
+id=1002 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42893
+id=1003 d=11 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.42901
+id=1004 d=11 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42907
+id=1005 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42912
+id=1006 d=11 aut=2 raw=3 reps=2 all=3 pairs=4 n41=2 t=9.42921
+id=1007 d=11 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42927
+id=1008 d=11 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42932
+id=1009 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42935
+id=1010 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42937
+id=1011 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42941
+id=1012 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42945
+id=1013 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42948
+id=1014 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42952
+id=1015 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42957
+id=1016 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4296
+id=1017 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42964
+id=1018 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42968
+id=1019 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42972
+id=1020 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.42977
+id=1021 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4298
+id=1022 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42985
+id=1023 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42989
+id=1024 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.42992
+id=1025 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.42997
+id=1026 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.43004
+id=1027 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43009
+id=1028 d=11 aut=2 raw=4 reps=4 all=7 pairs=18 n41=4 t=9.43027
+id=1029 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43033
+id=1030 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.43037
+id=1031 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43042
+id=1032 d=11 aut=4 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.43054
+id=1033 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.43059
+id=1034 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43065
+id=1035 d=11 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.43072
+id=1036 d=14 aut=1 raw=3 reps=3 all=3 pairs=6 n41=3 t=9.43079
+id=1037 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.43082
+id=1038 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43087
+id=1039 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43092
+id=1040 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.43096
+id=1041 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.431
+id=1042 d=14 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43106
+id=1043 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43112
+id=1044 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.43115
+id=1045 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43121
+id=1046 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43128
+id=1047 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.43131
+id=1048 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.43145
+id=1049 d=16 aut=2 raw=15 reps=10 all=18 pairs=97 n41=10 t=9.43177
+id=1050 d=18 aut=4 raw=17 reps=10 all=32 pairs=178 n41=10 t=9.4323
+id=1051 d=13 aut=2 raw=4 reps=3 all=4 pairs=7 n41=3 t=9.43241
+id=1052 d=17 aut=4 raw=9 reps=6 all=16 pairs=56 n41=6 t=9.43271
+id=1053 d=14 aut=1 raw=9 reps=9 all=9 pairs=45 n41=9 t=9.43287
+id=1054 d=16 aut=2 raw=8 reps=4 all=8 pairs=20 n41=4 t=9.43301
+id=1055 d=15 aut=1 raw=17 reps=17 all=17 pairs=153 n41=17 t=9.43331
+id=1056 d=13 aut=2 raw=5 reps=4 all=5 pairs=12 n41=4 t=9.43344
+id=1057 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.43348
+id=1058 d=15 aut=1 raw=17 reps=17 all=17 pairs=153 n41=17 t=9.43376
+id=1059 d=16 aut=4 raw=15 reps=10 all=32 pairs=188 n41=10 t=9.43431
+id=1060 d=10 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.43436
+id=1061 d=16 aut=1 raw=9 reps=9 all=9 pairs=45 n41=9 t=9.43452
+id=1062 d=15 aut=2 raw=12 reps=10 all=16 pairs=78 n41=10 t=9.4348
+id=1063 d=15 aut=2 raw=14 reps=11 all=17 pairs=95 n41=11 t=9.43514
+id=1064 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.43518
+id=1065 d=16 aut=2 raw=5 reps=4 all=8 pairs=20 n41=4 t=9.43532
+id=1066 d=14 aut=2 raw=6 reps=6 all=8 pairs=30 n41=6 t=9.43548
+id=1067 d=14 aut=2 raw=7 reps=6 all=8 pairs=30 n41=6 t=9.43563
+id=1068 d=17 aut=4 raw=10 reps=7 all=18 pairs=76 n41=7 t=9.43599
+id=1069 d=13 aut=1 raw=5 reps=5 all=5 pairs=15 n41=5 t=9.4361
+id=1070 d=16 aut=2 raw=6 reps=4 all=8 pairs=20 n41=4 t=9.43624
+id=1071 d=11 aut=120 raw=1 reps=1 all=12 pairs=12 n41=1 t=9.43738
+id=1072 d=11 aut=8 raw=1 reps=1 all=4 pairs=4 n41=1 t=9.43751
+id=1073 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.43757
+id=1074 d=14 aut=2 raw=2 reps=1 all=2 pairs=2 n41=1 t=9.43762
+id=1075 d=11 aut=4 raw=2 reps=2 all=3 pairs=5 n41=2 t=9.43773
+id=1076 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.43777
+id=1077 d=14 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43783
+id=1078 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43788
+id=1079 d=11 aut=8 raw=2 reps=2 all=6 pairs=10 n41=2 t=9.43812
+id=1080 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.43817
+id=1081 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43823
+id=1082 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.43828
+id=1083 d=11 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.43831
+id=1084 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.43836
+id=1085 d=11 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43842
+id=1086 d=11 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.43848
+id=1087 d=14 aut=4 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.43858
+id=1088 d=11 aut=2 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.43866
+id=1089 d=11 aut=4 raw=2 reps=2 all=3 pairs=5 n41=2 t=9.43877
+id=1090 d=14 aut=16 raw=2 reps=2 all=12 pairs=20 n41=2 t=9.43911
+id=1091 d=11 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.43917
+id=1092 d=14 aut=8 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.43925
+id=1093 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.43941
+id=1094 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.43957
+id=1095 d=17 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.44002
+id=1096 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.44017
+id=1097 d=17 aut=2 raw=9 reps=8 all=16 pairs=72 n41=8 t=9.44045
+id=1098 d=15 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.44075
+id=1099 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.44084
+id=1100 d=16 aut=2 raw=20 reps=20 all=32 pairs=351 n41=20 t=9.44137
+id=1101 d=15 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.44164
+id=1102 d=16 aut=2 raw=17 reps=16 all=32 pairs=272 n41=16 t=9.44212
+id=1103 d=15 aut=2 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.44221
+id=1104 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.4423
+id=1105 d=17 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.44256
+id=1106 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.4427
+id=1107 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.44284
+id=1108 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.44292
+id=1109 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.44302
+id=1110 d=15 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.44329
+id=1111 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.44343
+id=1112 d=15 aut=2 raw=10 reps=10 all=16 pairs=80 n41=10 t=9.44372
+id=1113 d=15 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.44401
+id=1114 d=15 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.44428
+id=1115 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.44436
+id=1116 d=17 aut=1 raw=16 reps=16 all=16 pairs=136 n41=16 t=9.44463
+id=1117 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.44473
+id=1118 d=12 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.44478
+id=1119 d=17 aut=2 raw=8 reps=8 all=16 pairs=72 n41=8 t=9.44504
+id=1120 d=13 aut=2 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.44512
+id=1121 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.44526
+id=1122 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.4454
+id=1123 d=15 aut=2 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.44548
+id=1124 d=14 aut=1 raw=8 reps=8 all=8 pairs=36 n41=8 t=9.44563
+id=1125 d=13 aut=2 raw=3 reps=3 all=4 pairs=7 n41=3 t=9.44573
+id=1126 d=14 aut=1 raw=2 reps=2 all=2 pairs=3 n41=2 t=9.44578
+id=1127 d=15 aut=4 raw=5 reps=5 all=16 pairs=50 n41=5 t=9.44607
+id=1128 d=13 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4461
+id=1129 d=15 aut=2 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.44618
+id=1130 d=12 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.44623
+id=1131 d=13 aut=2 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.44631
+id=1132 d=13 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44634
+id=1133 d=14 aut=2 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.44639
+id=1134 d=10 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44643
+id=1135 d=10 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.44649
+id=1136 d=13 aut=1 raw=4 reps=4 all=4 pairs=10 n41=4 t=9.44659
+id=1137 d=15 aut=4 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.4467
+id=1138 d=10 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44674
+id=1139 d=13 aut=2 raw=3 reps=3 all=4 pairs=7 n41=3 t=9.44683
+id=1140 d=12 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.44689
+id=1141 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44693
+id=1142 d=14 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.44699
+id=1143 d=11 aut=8 raw=1 reps=1 all=4 pairs=4 n41=1 t=9.44712
+id=1144 d=15 aut=4 raw=2 reps=2 all=4 pairs=6 n41=2 t=9.44722
+id=1145 d=12 aut=16 raw=1 reps=1 all=8 pairs=8 n41=1 t=9.4474
+id=1146 d=11 aut=5 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44747
+id=1147 d=16 aut=12 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.44757
+id=1148 d=14 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4476
+id=1149 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44764
+id=1150 d=10 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44768
+id=1151 d=10 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44772
+id=1152 d=15 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44776
+id=1153 d=16 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44781
+id=1154 d=17 aut=12 raw=7 reps=2 all=12 pairs=18 n41=2 t=9.44808
+id=1155 d=16 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44812
+id=1156 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44816
+id=1157 d=14 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44819
+id=1158 d=15 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44823
+id=1159 d=16 aut=6 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44829
+id=1160 d=18 aut=12 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.44838
+id=1161 d=17 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44842
+id=1162 d=16 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44846
+id=1163 d=12 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4485
+id=1164 d=16 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44853
+id=1165 d=12 aut=8 raw=2 reps=1 all=2 pairs=2 n41=1 t=9.44861
+id=1166 d=12 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44866
+id=1167 d=14 aut=6 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4487
+id=1168 d=14 aut=6 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44875
+id=1169 d=12 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4488
+id=1170 d=17 aut=8 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.44888
+id=1171 d=14 aut=6 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44893
+id=1172 d=14 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44896
+id=1173 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.449
+id=1174 d=15 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44904
+id=1175 d=16 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.44909
+id=1176 d=16 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44913
+id=1177 d=18 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.44921
+id=1178 d=14 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.44926
+id=1179 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4493
+id=1180 d=17 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44934
+id=1181 d=16 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44938
+id=1182 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44943
+id=1183 d=15 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44947
+id=1184 d=13 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.44952
+id=1185 d=15 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44956
+id=1186 d=16 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44959
+id=1187 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44963
+id=1188 d=12 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44966
+id=1189 d=13 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4497
+id=1190 d=15 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44973
+id=1191 d=13 aut=4 raw=1 reps=1 all=2 pairs=2 n41=1 t=9.44979
+id=1192 d=13 aut=8 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44986
+id=1193 d=17 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.4499
+id=1194 d=12 aut=1 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44994
+id=1195 d=14 aut=2 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.44997
+id=1196 d=13 aut=12 raw=1 reps=1 all=3 pairs=3 n41=1 t=9.4501
+id=1197 d=15 aut=4 raw=1 reps=1 all=1 pairs=1 n41=1 t=9.45014
+d=10 sum=17399
+d=11 sum=1253
+d=12 sum=85806
+d=13 sum=3464982
+d=14 sum=44225327
+d=15 sum=148989803
+d=16 sum=3597562
+d=17 sum=31585590
+d=18 sum=72831112
+d=19 sum=156
+d=20 sum=3750
+done 9.45035

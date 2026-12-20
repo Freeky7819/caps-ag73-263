@@ -1,0 +1,35 @@
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+d 17 k 3 prag 3 obiskov 418 repov 0
+d 18 k 4 prag 4 obiskov 406 repov 0
+d 19 k 5 prag 6 obiskov 523 repov 0
+d 20 k 6 prag 5 obiskov 1116 repov 0
+d 21 k 7 prag 6 obiskov 2090 repov 0
+d 22 k 8 prag 6 obiskov 3662 repov 0
+d 23 k 9 prag 6 obiskov 5024 repov 0
+d 24 k 10 prag 5 obiskov 9778 repov 0
+d 25 k 11 prag 5 obiskov 18080 repov 0
+d 26 k 12 prag 4 obiskov 53959 repov 0
+d 27 k 13 prag 3 obiskov 267307 repov 0
+Baza 0 obiskov 241766 repov 8
+Baza 1 obiskov 245480 repov 0
+Baza 2 obiskov 248765 repov 0
+Baza 3 obiskov 222601 repov 0
+Baza 4 obiskov 259635 repov 0
+Baza 5 obiskov 219367 repov 0
+Baza 6 obiskov 230767 repov 0
+Baza 7 obiskov 240663 repov 0
+Baza 8 obiskov 261481 repov 0
+Baza 9 obiskov 252820 repov 0
+Baza 10 obiskov 192919 repov 0
+Baza 11 obiskov 139933 repov 0
+Baza 12 obiskov 242902 repov 0
+Baza 13 obiskov 241156 repov 0
+Baza 14 obiskov 282302 repov 70
+Baza 15 obiskov 195483 repov 0
+Baza 16 obiskov 159924 repov 0
+Baza 17 obiskov 94283 repov 156
+d 28 k 14 prag 1 obiskov 3972247 repov 234
+Popolni mali nivoji 56
+Pri preseku vsaj 84 ima 98-kapa zunaj največ 2
+V vsaj 56 smereh je najmanjši nivo velik največ 23

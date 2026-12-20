@@ -1,0 +1,7 @@
+Mrež 40526 izbor 13 izven izbora 40513 maksimum -9828766
+Če P ni, je ob vhodih v PETQQ.md nujna ena od 5 mrež QQ.
+(17, 17, 17, 11)
+(18, 17, 16, 12)
+(18, 18, 15, 12)
+(19, 18, 13, 13)
+(19, 18, 14, 13)

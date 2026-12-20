@@ -1,0 +1,38 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(106, 101, 55) D 4 all mrež 1157516 maksimum -1264673
+(106, 101, 55) D 0 all mrež 511617 maksimum -3775026
+(106, 101, 55) D 1 all mrež 385861 maksimum -3872799
+(106, 101, 55) D 2 all mrež 385825 maksimum -1658000
+(106, 101, 55) D 3 all mrež 385839 maksimum -4637292
+(106, 101, 55) D -1 all mrež 170542 maksimum -51563158
+(106, 100, 56) D 4 all mrež 1236680 maksimum -3034946
+(106, 100, 56) D 0 all mrež 546948 maksimum -7714402
+(106, 100, 56) D 1 all mrež 412350 maksimum -3824309
+(106, 100, 56) D 2 all mrež 412236 maksimum -7594571
+(106, 100, 56) D 3 all mrež 412238 maksimum -8259588
+(106, 100, 56) D -1 all mrež 182364 maksimum -9399374
+(106, 99, 57) D 4 all mrež 1319134 maksimum -8010916
+(106, 99, 57) D 0 all mrež 583810 maksimum -6474049
+(106, 99, 57) D 1 all mrež 448757 maksimum -7894313
+(106, 99, 57) D 2 all mrež 441325 maksimum -2423670
+(106, 99, 57) D 3 all mrež 441603 maksimum -6136635
+(106, 99, 57) D -1 all mrež 198787 maksimum -8072781
+(105, 101, 56) M D None mrež 1462271 maksimum -2111139
+(104, 101, 57) M D None mrež 1848920 maksimum -5808358
+(106, 98, 58) D 0 all mrež 608913 maksimum -7303385
+(106, 98, 58) D 1 all mrež 458358 maksimum -6502314
+(106, 98, 58) D 2 all mrež 458338 maksimum -6575957
+(106, 98, 58) D 3 all mrež 458338 maksimum -8278877
+(106, 98, 58) D -1 all mrež 202980 maksimum -358441863
+(106, 97, 59) A -1 all mrež 213512 maksimum -31608288
+(106, 98, 58) D 4 all mrež 1371757 maksimum -4360501
+(106, 97, 59) A 4 all mrež 1440861 maksimum -3138169
+(106, 97, 59) A 0 all mrež 638453 maksimum -3169674
+(106, 97, 59) A 1 all mrež 480392 maksimum -923543
+(106, 97, 59) A 2 all mrež 480287 maksimum -3706584
+(106, 97, 59) A 3 all mrež 480285 maksimum -5960891
+Vrh 106, profilov 10 pomožnih 2 vej 32 mrež 20237097 maksimum -923543
+Ob VRH107 in DVE102 je še možnih 25 prvih profilov
+[(105, 100, 57), (105, 99, 58), (105, 98, 59), (105, 97, 60), (104, 100, 58), (104, 99, 59), (104, 98, 60), (104, 97, 61), (103, 101, 58), (103, 100, 59), (103, 99, 60), (103, 98, 61), (103, 97, 62), (102, 101, 59), (102, 100, 60), (102, 99, 61), (102, 98, 62), (101, 101, 60), (101, 100, 61), (101, 99, 62), (101, 98, 63), (100, 100, 62), (100, 99, 63), (100, 98, 64), (99, 99, 64)]
+Največji prvi člen na seznamu 105

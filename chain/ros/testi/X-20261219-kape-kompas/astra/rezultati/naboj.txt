@@ -1,0 +1,9 @@
+Vej 53 matrik 39647353 maksimum -75851
+Brez oddaljenega 104-reza je pri 269 vsaj 52 smeri z oddaljenim 103-rezom.
+Ob P103 je a(7) <= 268
+269 oddaljenih 103-podkap vsaj 52
+270 oddaljenih 103-podkap vsaj 85
+269 oddaljenih 102-podkap vsaj 5356
+270 oddaljenih 102-podkap vsaj 8608
+269 oddaljenih 99-podkap vsaj 91962520
+270 oddaljenih 99-podkap vsaj 145203979

@@ -1,0 +1,25 @@
+Ostrina pri 98 točkah, točk zunaj 2
+Predstavnik 1 dopustni trikotniki v okolici 20
+Predstavnik 13 dopustni trikotniki v okolici 0
+Zunanji pari s petimi skupnimi krajišči 22176
+Velikost 99 preostali (izbrisi, dodatki) [(14, 1)]
+Velikost 100 preostali (izbrisi, dodatki) [(13, 1)]
+Velikost 101 preostali (izbrisi, dodatki) [(12, 1)]
+Velikost 102 preostali (izbrisi, dodatki) [(11, 1)]
+Velikost 103 preostali (izbrisi, dodatki) [(10, 1)]
+Velikost 104 preostali (izbrisi, dodatki) []
+Velikost 105 preostali (izbrisi, dodatki) []
+Velikost 106 preostali (izbrisi, dodatki) []
+Velikost 107 preostali (izbrisi, dodatki) []
+Velikost 108 preostali (izbrisi, dodatki) []
+Velikost 109 preostali (izbrisi, dodatki) []
+Velikost 110 preostali (izbrisi, dodatki) []
+Velikost 111 preostali (izbrisi, dodatki) []
+Velikost 112 preostali (izbrisi, dodatki) []
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})

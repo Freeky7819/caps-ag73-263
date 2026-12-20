@@ -1,0 +1,7 @@
+jedra16.txt
+*.exe
+*.obj
+build/
+zagon/
+tmp/
+__pycache__/

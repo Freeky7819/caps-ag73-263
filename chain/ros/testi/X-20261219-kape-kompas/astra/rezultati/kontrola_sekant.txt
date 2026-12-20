@@ -1,0 +1,5 @@
+Primerjave po afinih spremembah stolpcev 1944
+Vseh 1023 nepraznih izbir iz desetih smernih vektorjev in devet mej za maske parov se ujema.
+Neposrednih primerjav z jpair vključno z nedopustnimi podmnožicami 24576
+r 35 lokalnih profilov 1305 maksimum 0
+Zavrnjena ničelni vektor in napačen predznak.

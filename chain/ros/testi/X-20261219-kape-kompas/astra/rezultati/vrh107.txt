@@ -1,0 +1,29 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+Samodejno odstranjeni nekritični pari 12
+  Skupni histogram, število in najnižja vsota 18 317
+(103, 103, 56) B B0 None mrež 1187075 maksimum -9465236
+(107, 101, 54) D None all mrež 850988 maksimum -1898702
+(107, 100, 55) D None all mrež 910769 maksimum -8638843
+(107, 99, 56) D 4 all mrež 973357 maksimum -3967501
+(107, 99, 56) D 0 all mrež 410880 maksimum -8372883
+(107, 99, 56) D 1 all mrež 331003 maksimum -3828406
+(107, 99, 56) D 2 all mrež 325560 maksimum -6771494
+(107, 99, 56) D 3 all mrež 325416 maksimum -6968115
+(107, 99, 56) D -1 all mrež 139834 maksimum -8323286
+(107, 98, 57) D 4 all mrež 1017008 maksimum -5752933
+(107, 98, 57) D 0 all mrež 429726 maksimum -6270410
+(107, 98, 57) D 1 all mrež 339580 maksimum -5183178
+(107, 98, 57) D 2 all mrež 339266 maksimum -6396745
+(107, 98, 57) D 3 all mrež 339122 maksimum -8339355
+(107, 97, 58) A 1 all mrež 357428 maksimum -4201238
+(107, 97, 58) A 2 all mrež 357420 maksimum -1811938
+(107, 97, 58) A 3 all mrež 357441 maksimum -8410535
+(107, 97, 58) A -1 all mrež 151221 maksimum -8209476
+(107, 98, 57) D -1 far mrež 143562 maksimum -5370355
+(107, 98, 57) D -1 near mrež 142155 maksimum -8539905
+(107, 97, 58) A 0 all mrež 453247 maksimum -5079327
+(107, 97, 58) A 4 all mrež 1071425 maksimum -6356097
+Pri vrhu 107 profilov 11 cen 21 mrež 9766408 maksimum -1811938
+Skupaj s pomožno vejo 22 mrež 10953483 maksimum -1811938
+Ob VRH262 ostane možnosti za prvo smer 47 največji še možni prvi člen 106

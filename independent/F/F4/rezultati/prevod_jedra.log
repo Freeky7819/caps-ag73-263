@@ -1,0 +1,2 @@
+jedra.cpp
+jedra.cpp(13): warning C4804: '<=': unsafe use of type 'bool' in operation

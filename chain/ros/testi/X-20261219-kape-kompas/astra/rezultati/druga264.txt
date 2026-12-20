@@ -1,0 +1,6 @@
+264 profilov 469 kritičnih 119 z b ≥ 104 odpade 45
+(101, 102, 61) M 1759005 2903527 -5354457
+101 z izjemo, izbrisov, histogramov, oznak 86153 36253 71
+(101, 102, 61) B 1780611 3326497 2925133 -6015012
+Mrež 3539616 dvigov 5828660 maksimum -5354457
+Ob TRI264 sta v vsaki smeri (102,101,61) oddaljena oba velika sloja.

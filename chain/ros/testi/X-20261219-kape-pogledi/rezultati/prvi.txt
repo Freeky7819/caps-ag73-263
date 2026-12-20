@@ -1,0 +1,15 @@
+Pri (20,20,1) 198 postavitev. Skupaj histogramov 44
+controls: 44 + 4 histograms, 364 = 363 + 1, missing (32, 31, 0)
+control: zero separator rejected
+single (42, 41, 21) full matrices 11912 scores 1692654 left 120 / 132 bounds [41, 42]
+control: zero separator rejected
+single (42, 41, 21) delta matrices 11446 scores 323552 left 5 / 44 bounds [46, 53]
+delta surviving H [(0, 2), (0, 11), (0, 12), (0, 13), (0, 15)]
+delta + H 13 local support 27 A 43 signed minimum 13969540283 / 100000000
+delta + H 15 local support 25 A 192866377/5883635 signed minimum -13955892908 / 100000000
+same integer score would require >=140 and <=139
+single (42, 40, 22) full matrices 12242 scores 24484 left 1 / 1 bounds [59, 61]
+single (42, 40, 22) delta matrices 11938 scores 23876 left 1 / 1 bounds [53, 55]
+single (41, 41, 22)  matrices 27297 scores 54594 left 1 / 1 bounds [59, 74]
+single (41, 40, 23)  matrices 27946 scores 27946 left 0 / 1 bounds None
+OK

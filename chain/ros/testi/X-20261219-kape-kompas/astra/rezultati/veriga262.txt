@@ -1,0 +1,297 @@
+Pri 263 točkah je kritičnih 123 profilov.
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+d 17 k 3 prag 3 obiskov 418 repov 0
+d 18 k 4 prag 4 obiskov 406 repov 0
+d 19 k 5 prag 6 obiskov 523 repov 0
+d 20 k 6 prag 5 obiskov 1116 repov 0
+d 21 k 7 prag 6 obiskov 2090 repov 0
+d 22 k 8 prag 6 obiskov 3662 repov 0
+d 23 k 9 prag 6 obiskov 5024 repov 0
+d 24 k 10 prag 5 obiskov 9778 repov 0
+d 25 k 11 prag 5 obiskov 18080 repov 0
+d 26 k 12 prag 4 obiskov 53959 repov 0
+d 27 k 13 prag 3 obiskov 267307 repov 0
+Baza 0 obiskov 241766 repov 8
+Baza 1 obiskov 245480 repov 0
+Baza 2 obiskov 248765 repov 0
+Baza 3 obiskov 222601 repov 0
+Baza 4 obiskov 259635 repov 0
+Baza 5 obiskov 219367 repov 0
+Baza 6 obiskov 230767 repov 0
+Baza 7 obiskov 240663 repov 0
+Baza 8 obiskov 261481 repov 0
+Baza 9 obiskov 252820 repov 0
+Baza 10 obiskov 192919 repov 0
+Baza 11 obiskov 139933 repov 0
+Baza 12 obiskov 242902 repov 0
+Baza 13 obiskov 241156 repov 0
+Baza 14 obiskov 282302 repov 70
+Baza 15 obiskov 195483 repov 0
+Baza 16 obiskov 159924 repov 0
+Baza 17 obiskov 94283 repov 156
+d 28 k 14 prag 1 obiskov 3972247 repov 234
+Popolni mali nivoji 56
+Pri preseku vsaj 84 ima 98-kapa zunaj največ 2
+V vsaj 56 smereh je najmanjši nivo velik največ 23
+Kritičnih 123 od tega s parom bližnjih neposredno izločenih 64 za pregled 54 profilov 103 vej
+(112, 101, 50) M A None mrež 77994 maksimum -8624380
+(112, 100, 51) M A None mrež 81736 maksimum -9132328
+(112, 99, 52) M A None mrež 86457 maksimum -9766912
+(112, 98, 53) M A None mrež 89729 maksimum -8877204
+(112, 97, 54) M A None mrež 93918 maksimum -9668840
+(111, 101, 51) M A None mrež 152151 maksimum -8390793
+(111, 100, 52) M A None mrež 159645 maksimum -9337465
+(111, 99, 53) M A None mrež 169019 maksimum -5570402
+(111, 98, 54) M A None mrež 175488 maksimum -3279628
+(111, 97, 55) M A None mrež 183684 maksimum -5158820
+(110, 101, 52) M A None mrež 298809 maksimum -3698607
+(110, 100, 53) M A None mrež 313634 maksimum -2639961
+(110, 99, 54) M A None mrež 332097 maksimum -2301938
+(110, 98, 55) M A None mrež 344603 maksimum -4320385
+(110, 97, 56) M A None mrež 360423 maksimum -6537330
+(109, 101, 53) M A None mrež 440805 maksimum -212464933
+(109, 100, 54) M A None mrež 462750 maksimum -261837646
+(109, 99, 55) M A None mrež 489868 maksimum -3158325
+(109, 98, 56) M A None mrež 507945 maksimum -5490149
+(109, 97, 57) M A None mrež 530742 maksimum -2720745
+(108, 101, 54) M A None mrež 671270 maksimum -5757301
+(108, 100, 55) M A None mrež 705619 maksimum -3733543
+(108, 99, 56) M A None mrež 747621 maksimum -7654844
+(108, 98, 57) M A None mrež 775606 maksimum -7725003
+(108, 97, 58) M A None mrež 810456 maksimum -4799411
+(107, 101, 55) M D None mrež 867427 maksimum -6799974
+(103, 101, 59) M D None mrež 2188740 maksimum -6139511
+(103, 101, 59) M B0 None mrež 1681422 maksimum -6620194
+(103, 100, 60) M M None mrež 2981985 maksimum -5414338
+(103, 99, 61) M M None mrež 3408536 maksimum -4332365
+(102, 101, 60) M D None mrež 2606061 maksimum -997191169
+(102, 101, 60) M B0 None mrež 1995053 maksimum -1103060
+(102, 101, 60) M M None mrež 3069273 maksimum -3309494
+(102, 100, 61) M D None mrež 2738745 maksimum -3551194
+(102, 100, 61) M B0 None mrež 2246553 maksimum -1587220
+(102, 100, 61) M M None mrež 3547712 maksimum -7248325
+(102, 99, 62) M D None mrež 2868207 maksimum -517762
+(102, 99, 62) M B0 None mrež 2519680 maksimum -3239226
+(102, 99, 62) M M None mrež 4042881 maksimum -19174309
+(102, 98, 63) M M None mrež 4553476 maksimum -7640247
+(107, 100, 56) M D None mrež 870762 maksimum -5981734
+(107, 99, 57) M D None mrež 931170 maksimum -4560808
+(107, 98, 58) M D None mrež 972571 maksimum -3064664
+(106, 101, 56) M D None mrež 1106529 maksimum -6377905
+(106, 100, 57) M D None mrež 1181313 maksimum -8102694
+(106, 99, 58) M D None mrež 1260595 maksimum -4908151
+(105, 101, 57) M D None mrež 1393488 maksimum -7151699
+(105, 100, 58) M D None mrež 1483036 maksimum -7867412
+(105, 99, 59) M D None mrež 1577285 maksimum -8465223
+(105, 99, 59) M B0 None mrež 1413459 maksimum -2463250
+(105, 98, 60) M M None mrež 2569361 maksimum -9489858
+(104, 101, 58) M D None mrež 1749213 maksimum -3928736
+(104, 100, 59) M B0 None mrež 1554267 maksimum -6971164
+(104, 99, 60) M B0 None mrež 1756825 maksimum -7131151
+(104, 99, 60) M M None mrež 2809788 maksimum -7754965
+(107, 97, 59) M A None mrež 1024556 maksimum -8863211
+(104, 100, 59) M D None mrež 1854597 maksimum -8813998
+(103, 100, 60) M D None mrež 2204933 maksimum -8252651
+(103, 100, 60) M B0 None mrež 1842150 maksimum -2337695
+(103, 99, 61) M B0 None mrež 2073979 maksimum -8672044
+(103, 98, 62) M M None mrež 3766749 maksimum -9343818
+(102, 102, 59) M B0 None mrež 1712592 maksimum -164372110
+(103, 99, 61) M D None mrež 2326465 maksimum -4998415
+(102, 98, 63) M D None mrež 2808192 maksimum -8077679
+  Skupni histogram, število in najnižja vsota 18 339
+(103, 102, 58) B B0 None mrež 1387238 maksimum -84847
+  Skupni histogram, število in najnižja vsota 18 292
+(103, 101, 59) B D None mrež 2019059 maksimum -2785456
+  Skupni histogram, število in najnižja vsota 18 310
+(103, 101, 59) B B0 None mrež 1574033 maksimum -5438589
+  Skupni histogram, število in najnižja vsota 18 300
+(103, 101, 59) B M None mrež 2410684 maksimum -7339927
+  Skupni histogram, število in najnižja vsota 18 330
+(103, 100, 60) B D None mrež 2136820 maksimum -107425561
+  Skupni histogram, število in najnižja vsota 18 335
+(103, 100, 60) B B0 None mrež 1781978 maksimum -4383707
+  Skupni histogram, število in najnižja vsota 18 351
+(103, 100, 60) B M None mrež 2806581 maksimum -3193306
+  Skupni histogram, število in najnižja vsota 18 13
+(103, 99, 61) B D None mrež 2258590 maksimum -4306675
+  Skupni histogram, število in najnižja vsota 18 318
+(103, 99, 61) B B0 None mrež 2011625 maksimum -4115615
+  Skupni histogram, število in najnižja vsota 18 310
+(103, 99, 61) B M None mrež 3221032 maksimum -3554235
+  Skupni histogram, število in najnižja vsota 18 354
+(103, 98, 62) B D None mrež 2330226 maksimum -5515504
+  Skupni histogram, število in najnižja vsota 18 332
+(103, 98, 62) B M None mrež 3653363 maksimum -515486568
+  Skupni histogram, število in najnižja vsota 816 300
+(102, 102, 59) B B0 None mrež 1681159 maksimum -2706461
+  Skupni histogram, število in najnižja vsota 816 323
+(102, 102, 59) B M None mrež 2476326 maksimum -5527169
+  Skupni histogram, število in najnižja vsota 816 21
+(102, 101, 60) B D None mrež 2448374 maksimum -3022254
+  Skupni histogram, število in najnižja vsota 816 348
+(102, 101, 60) B B0 None mrež 1898311 maksimum -5181615
+  Skupni histogram, število in najnižja vsota 816 313
+(102, 101, 60) B M None mrež 2918172 maksimum -6123158
+  Skupni histogram, število in najnižja vsota 816 303
+(102, 100, 61) B D None mrež 2575435 maksimum -6022137
+  Skupni histogram, število in najnižja vsota 816 329
+(102, 100, 61) B B0 None mrež 2137523 maksimum -556262
+  Skupni histogram, število in najnižja vsota 816 32
+(102, 100, 61) B M None mrež 3382572 maksimum -609486499
+  Skupni histogram, število in najnižja vsota 816 290
+(102, 99, 62) B D None mrež 2707701 maksimum -5128717
+  Skupni histogram, število in najnižja vsota 816 338
+(102, 99, 62) B B0 None mrež 2400825 maksimum -4927883
+  Skupni histogram, število in najnižja vsota 816 319
+(102, 99, 62) B M None mrež 3864331 maksimum -5160438
+  Skupni histogram, število in najnižja vsota 816 314
+(102, 98, 63) B D None mrež 2778501 maksimum -3360160
+  Skupni histogram, število in najnižja vsota 816 331
+(102, 98, 63) B M None mrež 4361927 maksimum -4980137
+(106, 98, 59) M D None mrež 1313556 maksimum -4274131
+(105, 98, 60) M D None mrež 1637732 maksimum -9637991
+(104, 98, 61) M M None mrež 3191907 maksimum -1452269
+(106, 97, 60) M A None mrež 1379951 maksimum -7533754
+(103, 98, 62) M D None mrež 2395456 maksimum -3039746
+(104, 99, 60) M D None mrež 1965112 maksimum -5520873
+(105, 97, 61) M A 4 mrež 1714019 maksimum -7480311
+(105, 97, 61) M A 2 mrež 571458 maksimum -4516142
+(105, 97, 61) M A 3 mrež 571377 maksimum -7578557
+(105, 97, 61) M A 0 mrež 707511 maksimum -493776
+(105, 97, 61) M A 1 mrež 571334 maksimum -8564366
+(105, 97, 61) M A -1 mrež 235887 maksimum -5469575
+(104, 98, 61) M D far98 mrež 2032240 maksimum -8875556
+(104, 98, 61) M D near98 mrež 2032240 maksimum -7576566
+Vej 103 mrež 176163861 maksimum -84847
+Ob vhodih VRH263 ostanejo možne prve kritične smeri pri 263 [(101, 101, 61), (101, 100, 62), (101, 99, 63), (100, 100, 63), (100, 99, 64)]
+Največji sloj v kritični smeri ima največ 101
+(101, 101, 61) M D 103 mrež 3300316 maksimum -2523324
+(101, 101, 61) M B0 103 mrež 2400734 maksimum -1252427
+(101, 101, 61) M M 103 mrež 3674323 maksimum -2907687
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Skupni histogram, število in najnižja vsota 36253 338
+(101, 101, 61) B D 103 mrež 3248176 maksimum -5569654
+  Skupni histogram, število in najnižja vsota 36253 283
+(101, 101, 61) B B0 103 mrež 2372098 maksimum -6069352
+Bližnje veje E 5 mrež 14995647 maksimum -1252427
+(101, 100, 62) M D 103 mrež 3446994 maksimum -8028857
+(101, 100, 62) M B0 103 mrež 2706754 maksimum -7504156
+(101, 100, 62) M M 103 mrež 4244506 maksimum -3824873
+  Skupni histogram, število in najnižja vsota 36253 329
+(101, 100, 62) B D 103 mrež 3399137 maksimum -291972891
+  Skupni histogram, število in najnižja vsota 36253 325
+(101, 100, 62) B B0 103 mrež 2678020 maksimum -4302886
+  Skupni histogram, število in najnižja vsota 36253 341
+(101, 100, 62) B M 103 mrež 4196047 maksimum -5885045
+(101, 99, 63) M D 103 mrež 3592057 maksimum -7373574
+(101, 99, 63) M M 103 mrež 4840768 maksimum -3169448
+  Skupni histogram, število in najnižja vsota 36253 341
+(101, 99, 63) B D 103 mrež 3547434 maksimum -4830870
+  Skupni histogram, število in najnižja vsota 36253 9
+(101, 99, 63) B B0 103 mrež 3012788 maksimum -4743293
+  Skupni histogram, število in najnižja vsota 36253 308
+(101, 99, 63) B M 103 mrež 4789856 maksimum -1601466
+(101, 99, 63) M B0 103 mrež 3042052 maksimum -7474354
+(101, 100, 62) D M 103 mrež 3943460 maksimum -7423073
+(99, 101, 63) M D 103 mrež 4262650 maksimum -9496514
+Vej 14 mrež 51702523 maksimum -1601466
+Ob prvi E v F in G ni bližnje 101. Niti 100 v F niti 99 v G ni vsebovana.
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+(100, 101, 62) mrež 3773487 dvigov 10209424 maksimum -3082297
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+(99, 101, 63) mrež 3940624 dvigov 10844208 maksimum -5783485
+Mrež 7714111 dvigov 21053632 maksimum -3082297
+Ob OBE263 pri prvi E ostane v F in G samo D/D.
+(112, 96, 55) M A None mrež 85381 maksimum -9194424
+(112, 95, 56) M A None mrež 88774 maksimum -8797516
+(112, 94, 57) M A None mrež 92901 maksimum -9462922
+(112, 93, 58) M A None mrež 97703 maksimum -281243104
+(112, 92, 59) M A None mrež 100799 maksimum -8848892
+(111, 96, 56) M A None mrež 170532 maksimum -1464388
+(111, 95, 57) M A None mrež 176850 maksimum -181986546
+(111, 94, 58) M A None mrež 184598 maksimum -2719536
+(111, 93, 59) M A None mrež 193683 maksimum -1974351
+(111, 92, 60) M A None mrež 199426 maksimum -1972049
+(110, 96, 57) M A None mrež 336715 maksimum -1529198
+(110, 95, 58) M A None mrež 348362 maksimum -559700
+(110, 94, 59) M A None mrež 362810 maksimum -4277438
+(110, 93, 60) M A None mrež 379905 maksimum -3360639
+(110, 92, 61) M A None mrež 390393 maksimum -452560
+(109, 96, 58) M A None mrež 500738 maksimum -412851
+(109, 95, 59) M A None mrež 516907 maksimum -4656296
+(109, 94, 60) M A None mrež 537209 maksimum -4445261
+(109, 93, 61) M A None mrež 561403 maksimum -5685791
+(109, 92, 62) M A None mrež 575914 maksimum -6763003
+(108, 96, 59) M A None mrež 767226 maksimum -3001506
+(108, 95, 60) M A None mrež 791159 maksimum -205858
+(108, 94, 61) M A None mrež 821406 maksimum -2763068
+(108, 93, 62) M A None mrež 857649 maksimum -331990
+(108, 92, 63) M A None mrež 879277 maksimum -6129370
+(107, 96, 60) M A None mrež 1026588 maksimum -2433104
+(107, 95, 61) M A None mrež 1057081 maksimum -4476215
+(107, 94, 62) M A None mrež 1096018 maksimum -2001223
+(107, 93, 63) M A None mrež 1142920 maksimum -5033174
+(107, 92, 64) M A None mrež 1170516 maksimum -6968871
+(106, 96, 61) M A None mrež 1380530 maksimum -472473
+(106, 95, 62) M A None mrež 1420140 maksimum -428223996
+(105, 96, 62) M A None mrež 1720828 maksimum -3908126
+(105, 95, 63) M A None mrež 1768093 maksimum -7364422
+(104, 97, 62) M A None mrež 2050197 maksimum -5779610
+(104, 96, 63) M A None mrež 2146894 maksimum -3768037
+(104, 95, 64) M A None mrež 2203612 maksimum -3891831
+Nujni nekritični profili 37 mrež 28201137 maksimum -205858
+Vsaj ena med E,F,G. Števec E sme biti tudi nič.
+Sloji skozi središče in drugi dve velikosti [((22, 45, 45), 56), ((40, 36, 36), 308)]
+Vseh parov smer in zunanja točka 224588
+22 [(1, 12320), (11, 56)]
+36 [(1, 20160), (2, 25200), (3, 40320), (4, 20160), (5, 16128), (6, 5040), (10, 504)]
+40 [(1, 1120), (2, 5040), (3, 20160), (4, 20160), (5, 13104), (6, 2520), (10, 112), (20, 308)]
+45 [(5, 22176)]
+OK
+Predhodno izključeni nekritični 37 [(104, 95), (104, 96), (104, 97), (105, 95), (105, 96), (106, 95), (106, 96), (107, 92), (107, 93), (107, 94), (107, 95), (107, 96), (108, 92), (108, 93), (108, 94), (108, 95), (108, 96), (109, 92), (109, 93), (109, 94), (109, 95), (109, 96), (110, 92), (110, 93), (110, 94), (110, 95), (110, 96), (111, 92), (111, 93), (111, 94), (111, 95), (111, 96), (112, 92), (112, 93), (112, 94), (112, 95), (112, 96)]
+(101, 101, 61) 1464571 1369546 [(1, 1331310), (2, 37889), (3, 347)] [-70621574, -26211658]
+(101, 100, 62) 3101440 2886643 [(1, 2816719), (2, 69679), (3, 245)] [-34295894, -33431668]
+(101, 99, 63) 3156267 2930597 [(1, 2893140), (2, 37401), (3, 56)] [-75950499, -37412779]
+OK
+Ostaneta H in I.
+Sloji skozi središče in drugi dve velikosti [((22, 45, 45), 56), ((40, 36, 36), 308)]
+Vseh parov smer in zunanja točka 224588
+22 [(1, 12320), (11, 56)]
+36 [(1, 20160), (2, 25200), (3, 40320), (4, 20160), (5, 16128), (6, 5040), (10, 504)]
+40 [(1, 1120), (2, 5040), (3, 20160), (4, 20160), (5, 13104), (6, 2520), (10, 112), (20, 308)]
+45 [(5, 22176)]
+OK
+H, mreže pred delitvijo 3636492
+BB 2070828 -303249376
+BD 2679715 -5250124
+D0 1204265 -1274352
+D1 3608580 -22667689
+OK
+I, mreže pred delitvijo 3710661
+BB 0 2984282 -1057135573
+BD 0 3242841 -149867
+DB 0 3341926 -10494433
+DD 0 1279994 -7940107
+DD 1 3689803 -71210603
+OK
+Izključeni so vsi prvi kritični profili pri 263
+Ob vhodih VERIGA262.md je a(7) <= 262

@@ -1,0 +1,31 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(103, 100, 59) M D None mrež 2335360 maksimum -8295345
+(103, 100, 59) M B0 None mrež 1931185 maksimum -2869000
+(103, 100, 59) M M None mrež 3018922 maksimum -2055562
+  Skupni histogram, število in najnižja vsota 18 334
+(103, 100, 59) B D None mrež 2252616 maksimum -7047989
+  Skupni histogram, število in najnižja vsota 18 348
+(103, 100, 59) B B0 None mrež 1858938 maksimum -6275725
+  Skupni histogram, število in najnižja vsota 18 20
+(103, 100, 59) B M None mrež 2899465 maksimum -1381246
+(104, 99, 59) M B0 None mrež 1829146 maksimum -3592821
+(104, 99, 59) M M None mrež 2902397 maksimum -2065544
+(104, 99, 59) D None all mrež 2061354 maksimum -430801
+(104, 98, 60) M M None mrež 3301222 maksimum -5789420
+(104, 98, 60) D 4 all mrež 2132583 maksimum -5986078
+(104, 98, 60) D 0 all mrež 865452 maksimum -5048650
+(104, 98, 60) D 1 all mrež 711917 maksimum -4749007
+(104, 98, 60) D 2 all mrež 711246 maksimum -2972576
+(104, 98, 60) D 3 all mrež 711067 maksimum -90989
+(104, 98, 60) D -1 all mrež 289033 maksimum -5095693
+(104, 97, 61) A 0 all mrež 903440 maksimum -3975636
+(104, 97, 61) A 1 all mrež 741338 maksimum -9620050
+(104, 97, 61) A 3 all mrež 741293 maksimum -7500681
+(104, 97, 61) A -1 all mrež 301267 maksimum -4824536
+(104, 97, 61) A 4 all mrež 2218074 maksimum -7178330
+(104, 97, 61) A 2 all mrež 739845 maksimum -7371427
+Vrh 104 in dodatna (103, 100, 59) vej 22 mrež 35457160 maksimum -90989
+Ob VRH105 še 14 možnosti za prvo smer
+[(103, 99, 60), (103, 98, 61), (103, 97, 62), (102, 100, 60), (102, 99, 61), (102, 98, 62), (101, 101, 60), (101, 100, 61), (101, 99, 62), (101, 98, 63), (100, 100, 62), (100, 99, 63), (100, 98, 64), (99, 99, 64)]
+Največji prvi člen na seznamu 103

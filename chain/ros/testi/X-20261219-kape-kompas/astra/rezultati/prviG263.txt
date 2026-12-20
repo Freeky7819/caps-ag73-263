@@ -1,0 +1,21 @@
+D mrež 3643718 največja cena -1420864
+N mrež 3290154 največja cena -4630119
+Mrež 6933872 največja cena -1420864
+Pod pogoji v G263.md, če je prva kritična (101, 99, 63) je sloj 101 blizu.
+(101, 99, 63) M D 103 mrež 3543584 maksimum -3355021
+(101, 99, 63) M B0 103 mrež 3003770 maksimum -4468932
+(101, 99, 63) M M 103 mrež 4790147 maksimum -1438814
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+(101, 99, 63) B D 103 mrež 3502676 maksimum -1134752
+  Skupni histogram, število in najnižja vsota 36253 271
+(101, 99, 63) B B0 103 mrež 2977169 maksimum -7575291
+  Skupni histogram, število in najnižja vsota 36253 326
+(101, 99, 63) B M 103 mrež 4743396 maksimum -3757369
+G z bližnjo 101, skupaj 22560742 maksimum -1134752
+Ob vhodih PRVIG263.md pri n=263 G ne more biti prva kritična smer.

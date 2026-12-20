@@ -1,0 +1,10 @@
+(42, 41, 21) full 11912 complete tables, 35736 generator checks
+(42, 41, 21) delta 11446 complete tables, 34338 generator checks
+(42, 40, 22) full 12535 complete tables, 37605 generator checks
+(42, 40, 22) delta 12136 complete tables, 36408 generator checks
+(41, 41, 22)  28556 complete tables, 85668 generator checks
+(41, 40, 23)  30026 complete tables, 90078 generator checks
+classified records + representatives 34632
+explicit H 2 marked histograms 56
+explicit H 15 marked histograms 23
+AUDIT OK

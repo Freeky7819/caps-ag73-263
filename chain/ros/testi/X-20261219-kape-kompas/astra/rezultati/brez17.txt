@@ -1,0 +1,14 @@
+Število smeri P ali Q po osnovnih momentih vsaj 12 maksimum -889346000
+[121, 0, 0] maksimum -3612603
+[40, 81, 0] maksimum -3633695
+[40, 0, 81] maksimum -989484
+[13, 54, 54] maksimum -9488961
+[67, 27, 27] maksimum -9496688
+[40, 27, 54] maksimum -9585155
+[40, 54, 27] maksimum -9712942
+[49, 36, 36] maksimum -9963657
+[31, 45, 45] maksimum -5368757
+[40, 45, 36] maksimum -6293671
+[40, 36, 45] maksimum -9519356
+Mrež 80334 izven izbora 80087 izračunov 880957 največja cena -989484
+Ob vhodih v BREZ17.md je nujna ena od 76 mrež.

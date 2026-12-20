@@ -1,0 +1,78 @@
+# PRILOGA: seznam 64 mrež
+
+Mreža dveh različnih smeri u, v (normali, ki nista večkratnika) kape X v F₃⁶ je matrika 3 × 3 z elementi
+M[i][j] = |X ∩ {x : u·x = αᵢ, v·x = βⱼ}|,
+kjer so nivoji α₀, α₁, α₂ smeri u urejeni po padajoči velikosti preseka z X (enako β za v). Vsote vrstic so profil smeri u, vsote stolpcev profil smeri v.
+
+- P pomeni profil (40,40,22), Q pomeni profil (40,39,23).
+- Tip PP: obe smeri P. Tip PQ: u je P (vrstice), v je Q (stolpci). Tip QQ: obe smeri Q.
+- Pri P smeta nivoja velikosti 40 zamenjati vrstni red. Pri enakem tipu smeta u in v zamenjati vlogi (transpozicija).
+- Četverica (a,b,c,d) = (M[0][0], M[0][1], M[1][0], M[1][1]); preostalih pet elementov je določenih z vsotami. Med vsemi dovoljenimi preureditvami vzamemo leksikografsko največjo četverico.
+- X **vsebuje mrežo** s seznama, če ima neki par smeri u, v ustreznega tipa in s to (normalizirano) četverico.
+
+Seznam (64):
+
+    PP (16,15,15,16)
+    PP (16,16,15,15)
+    PP (16,16,16,15)
+    PP (17,15,14,16)
+    PP (17,15,15,16)
+    PP (17,16,12,17)
+    PP (17,16,13,17)
+    PP (17,16,14,15)
+    PP (17,16,14,16)
+    PP (17,16,15,15)
+    PP (17,16,16,13)
+    PP (17,16,16,14)
+    PP (17,17,15,14)
+    PP (17,17,16,12)
+    PP (17,17,16,13)
+    PP (17,17,17,12)
+    PP (17,17,17,13)
+    PP (18,16,10,18)
+    PP (18,16,11,17)
+    PP (18,16,12,17)
+    PP (18,16,16,13)
+    PP (18,16,16,14)
+    PP (18,17,11,17)
+    PP (18,17,11,18)
+    PP (18,17,12,16)
+    PP (18,17,13,15)
+    PP (18,17,13,16)
+    PP (18,17,14,15)
+    PP (18,17,15,13)
+    PP (18,17,16,13)
+    PP (18,17,17,11)
+    PP (18,18,14,14)
+    PP (18,18,15,13)
+    PP (19,14,8,19)
+    PP (19,15,9,18)
+    PP (19,16,10,17)
+    PP (19,18,13,14)
+    PP (19,18,14,14)
+    PQ (17,16,17,12)
+    PQ (17,17,12,16)
+    PQ (17,17,17,11)
+    PQ (17,17,17,12)
+    PQ (17,18,11,17)
+    PQ (17,18,16,11)
+    PQ (18,10,16,17)
+    PQ (18,10,17,18)
+    PQ (18,11,17,16)
+    PQ (18,15,18,12)
+    PQ (18,16,17,12)
+    PQ (18,17,16,12)
+    PQ (18,17,18,11)
+    PQ (18,18,15,12)
+    PQ (18,18,17,11)
+    PQ (18,19,14,13)
+    PQ (19,14,7,19)
+    PQ (19,17,15,13)
+    PQ (19,18,14,13)
+    PQ (19,19,13,14)
+    PQ (19,19,14,12)
+    QQ (17,17,17,11)
+    QQ (18,17,16,12)
+    QQ (18,18,15,12)
+    QQ (19,18,13,13)
+    QQ (19,18,14,13)

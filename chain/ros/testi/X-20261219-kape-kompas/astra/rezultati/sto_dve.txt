@@ -1,0 +1,36 @@
+Kritični profili 91 izločeni s pari 66 preostali 25
+(112, 101, 55) hill 78962 -49697469
+(112, 100, 56) hill 81087 -17032417
+(112, 99, 57) hill 83986 -11240400
+(111, 101, 56) hill 150573 -89995333
+(111, 100, 57) hill 154738 -36867184
+(111, 99, 58) hill 160389 -11550097
+(110, 101, 57) hill 287627 -4988684
+(110, 100, 58) hill 295614 -70237864
+(110, 99, 59) hill 306457 -83963514
+(109, 101, 58) hill 416158 -7952090
+(109, 100, 59) hill 427901 -26944225
+(109, 99, 60) hill 443745 -886742
+(108, 101, 59) hill 617134 -16792498
+(108, 100, 60) hill 635676 -15868610
+(108, 99, 61) hill 660384 -48427192
+(107, 101, 60) hill 723808 -88666088
+(107, 100, 61) hill 743815 -68296573
+(107, 99, 62) hill 771063 -36856510
+(106, 101, 61) hill 895358 -77629745
+(106, 100, 62) hill 919480 -76528320
+(105, 101, 62) hill 1055124 -87873189
+(105, 100, 63) hill 1082775 -14051641
+(104, 101, 63) hill 1196171 -88985811
+(104, 100, 64) hill 1225392 -30823583
+(103, 101, 64) hill 1321674 -54560679
+(103, 101, 64) one 1662458 -98510594
+Matrik 16397549 največja leva stran -886742
+Pri 268 je potreben rez velikosti vsaj 102 s presekom do 83 z vsako 112-kapo.
+268 različnih oddaljenih 99-podkap vsaj 171700
+269 različnih oddaljenih 99-podkap vsaj 343400
+270 različnih oddaljenih 99-podkap vsaj 515100
+271 različnih oddaljenih 99-podkap vsaj 686800
+272 različnih oddaljenih 99-podkap vsaj 858500
+Če ima vsaka 102-kapa v šestih razsežnostih presek vsaj 84 s kako 112-kapo,
+potem pogojno a(7) <= 267

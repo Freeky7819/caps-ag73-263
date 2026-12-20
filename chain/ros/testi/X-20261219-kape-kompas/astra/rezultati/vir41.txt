@@ -1,0 +1,2 @@
+SHA-256 vira 5f6aa7b3086bfde22d6942b2eccf74b99caa4a882c1c3c26a87bf0635c04540f
+Priloga [F] se ujema s podatki v certifikatu.

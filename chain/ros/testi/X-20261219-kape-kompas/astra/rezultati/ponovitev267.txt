@@ -1,0 +1,11 @@
+Po mejah za pare odpade 55 profilov.
+Največjih profilov 225 vej 245
+Matrik 143491142 z dvigi 144853852 največja leva stran -163569
+Globalni preizkusi 21 profilov 140
+Lokalnih cen 102 matrik v osnovni veji 1109320 preizkusov 34025830
+Vseh cen 123 najvišja leva stran -990
+Pri največ 102 točkah na vsakem rezu v F3^7 je velikost največ 267
+Zato v morebitni kapi z 268 točkami obstaja rez z vsaj 103 točkami.
+Vsaka 268-kapa ima oddaljen rez z vsaj 103 točkami.
+Po dopolnitvi 105 je ta rez velik 103 ali 104.
+Če velja P103, potem pogojno a(7) <= 267

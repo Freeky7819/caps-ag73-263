@@ -1,0 +1,15 @@
+45 45 12 required 24300 ub 0 (0, 0) ok True
+45 44 13 required 25740 ub 4950 (0, 0) ok True
+45 43 14 required 27090 ub 7920 (0, 0) ok True
+45 42 15 required 28350 ub 31590 (15, 0) ok False
+45 41 16 required 29520 ub 27225 (0, 0) ok True
+45 40 17 required 30600 ub 27225 (0, 0) ok True
+44 44 14 required 27104 ub 8285 (3, 0) ok True
+44 43 15 required 28380 ub 12726 (2, 0) ok True
+44 42 16 required 29568 ub 29874 (1, 1) ok False
+44 41 17 required 30668 ub 35060 (13, 0) ok False
+44 40 18 required 31680 ub 31674 (5, 0) ok True
+43 43 16 required 29584 ub 13939 (3, 0) ok True
+43 42 17 required 30702 ub 28716 (4, 1) ok True
+43 41 18 required 31734 ub 34059 (4, 1) ok False
+42 42 18 required 31752 ub 32949 (8, 1) ok False

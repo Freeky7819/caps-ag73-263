@@ -1,0 +1,17 @@
+Pri (20,20,1) 198 postavitev. Skupaj histogramov 44
+Kritične smeri med 55 profili [(42, 41, 20), (42, 40, 21), (42, 39, 22), (41, 41, 21), (41, 40, 22), (41, 39, 23), (40, 40, 23)]
+(42, 41, 20) full 14064 6287 [22, 28] največ -59808
+(42, 41, 20) delta 13230 6109 [22, 28] največ -99999
+(42, 40, 21) full 14670 10008 [23, 31] največ -3179565
+(42, 40, 21) delta 14031 9548 [22, 29] največ -106
+(42, 39, 22) full 15519 10971 [24, 29] največ -59737
+(42, 39, 22) delta 14953 10350 [24, 29] največ -70151
+(41, 41, 21)  32211 14058 [24, 28] največ -54070
+classified records + representatives 34632
+Označeni histogrami [2, 4, 7, 9, 10, 13, 14, 15]
+(41, 40, 22)  33572 20534 [20, 43] največ -6970
+(41, 39, 23)  34170 21698 izločeno največ -9813196
+(40, 40, 23)  32042 29508 izločeno največ -9896204
+Celoštevilskih preizkusov 1056632
+Najmanj širokih in kritičnih smeri pri 103 ob r≤42 in s≤41 [20, 28]
+Ob istih pogojih obstajata prečna reza velikosti ≥41 s presekom ≥16.

@@ -1,0 +1,6 @@
+Zavrnjenih izpustov cen 123
+Razsežnost 5 parov 11
+Razsežnost 6 parov 13
+Razsežnost 7 parov 15
+Zavrnjene ničelne cene vseh treh vrst in pozitivna cena histogramov.
+Pri izbrisu neposredno preverjenih možnosti 9585 ohranjenih 900

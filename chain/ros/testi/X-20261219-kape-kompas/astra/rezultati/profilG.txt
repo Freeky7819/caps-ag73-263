@@ -1,0 +1,12 @@
+264 profilov 469 kritičnih 119 z b ≥ 104 odpade 45
+(101, 99, 64) M D False [] 2029259 3421611 -7323473
+(101, 99, 64) M B False [] 1773398 3012300 -5148740
+101 z izjemo, izbrisov, histogramov, oznak 86153 36253 71
+101 z izjemo, izbrisov, histogramov, oznak 86153 36253 71
+101 z izjemo, izbrisov, histogramov, oznak 86153 36253 71
+(101, 99, 64) M M False [] 1850885 3123121 -1574429
+(101, 99, 64) B D False [] 2224938 3715171 3655970 -5479768
+(101, 99, 64) B B False [] 1914401 3715171 3186445 -5324655
+(101, 99, 64) B M False [] 1919710 3715171 3196850 -4353737
+Vej 6 mrež 11712591 dvigov 19596297 maksimum -1574429
+Ob TRI264 je pri prvi kritični smeri (101, 99, 64) sloj 101 oddaljen.

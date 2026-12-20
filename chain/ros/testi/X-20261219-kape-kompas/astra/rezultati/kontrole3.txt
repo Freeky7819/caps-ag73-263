@@ -1,0 +1,5 @@
+Preverjena kapa, a(7) >= 236
+Po 11 izbrisih je mogoče v tretjem rezu vzeti 13 točk, dodamo (2, 2, 2, 2, 2, 2)
+Ob dopolnitvi 105 je pri 237 najmanjši rez vsaj 21 in pri 236 prepoznava do 19
+18 razredov v štirih legah, faza s tremi središči in dvojni odboji v vseh smereh.
+Zavrnjena ničelna cena za 103 dvojna mesta in manjkajoč profil pri 45.

@@ -1,0 +1,12 @@
+r g e 34 0 0 profilov 2028 maksimum -19175268533
+r g e 34 1 0 profilov 2028 maksimum -42568249626
+r g e 34 1 1 profilov 2028 maksimum -72789662712
+r g e 33 0 0 profilov 2180 maksimum -57027475189
+r g e 33 1 0 profilov 2180 maksimum -24243442501
+r g e 33 1 1 profilov 2180 maksimum -52561667362
+Δ, osmeric 114 največ prostih mest 33
+Velikost 45 pregledanih 1 najmanjši presežek 8 največ zunaj S 3
+Velikost 44 pregledanih 1 najmanjši presežek 6 največ zunaj S 4
+Velikost 43 pregledanih 4 najmanjši presežek 4 največ zunaj S 5
+Velikost 42 pregledanih 29 najmanjši presežek 2 največ zunaj S 11
+Ob vhodih SEKANTE.md je pri oddaljenih 103/104-kapah r(p) <= 32

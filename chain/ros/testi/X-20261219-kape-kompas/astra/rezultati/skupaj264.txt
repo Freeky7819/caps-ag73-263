@@ -1,0 +1,24 @@
+Preverjam gosta103
+Ujemanje vseh vrstic 15
+Stik velikosti ≥16 pri dveh 41+ ali natanko 15 pri paru 41 in 41.
+Preverjam odboj
+Ujemanje vseh vrstic 2
+Slojev 36 616 dopustnih zunanjih po 0,1,2 izbrisih [0, 5, 10]
+Preverjam prag101
+Ujemanje vseh vrstic 12
+Ob vhodih v PRAG101.md ima 265-kapa kritično smer s prvim slojem vsaj 102
+Preverjam ista
+Ujemanje vseh vrstic 65
+Ob dodatnem P102 bi sledilo a(7) <= 264
+Preverjam mnozica
+Ujemanje vseh vrstic 26
+DVE41, dovoljeno število slojev 41+ 1 mrež 16775461 maksimum -2872377 kritičnih smeri z oddaljeno 102 vsaj 38 in različnih oddaljenih 101-podkap vsaj 3876
+Preverjam vrh265
+Ujemanje vseh vrstic 176
+Ob vhodih v ISTA, MNOZICA in VRH265 je največji rez pri 265 velik največ 103
+Preverjam forma102
+Ujemanje vseh vrstic 63
+Smeri iz T,U,V vsaj 75 različnih oddaljenih 101-podkap vsaj 7650
+Preverjam meja264
+Ujemanje vseh vrstic 19
+Ob vhodih v MEJA264.md je a(7) <= 264

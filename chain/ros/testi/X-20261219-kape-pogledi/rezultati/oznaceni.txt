@@ -1,0 +1,66 @@
+Pri (20,20,1) 198 postavitev. Skupaj histogramov 44
+controls: 44 + 4 histograms, 364 = 363 + 1, missing (32, 31, 0)
+control: zero separator rejected
+single (42, 41, 21) full matrices 11912 scores 1692654 left 120 / 132 bounds [41, 42]
+control: zero separator rejected
+single (42, 41, 21) delta matrices 11446 scores 323552 left 5 / 44 bounds [46, 53]
+delta surviving H [(0, 2), (0, 11), (0, 12), (0, 13), (0, 15)]
+delta + H 13 local support 27 A 43 signed minimum 13969540283 / 100000000
+delta + H 15 local support 25 A 192866377/5883635 signed minimum -13955892908 / 100000000
+same integer score would require >=140 and <=139
+single (42, 40, 22) full matrices 12242 scores 24484 left 1 / 1 bounds [59, 61]
+single (42, 40, 22) delta matrices 11938 scores 23876 left 1 / 1 bounds [53, 55]
+single (41, 41, 22)  matrices 27297 scores 54594 left 1 / 1 bounds [59, 74]
+single (41, 40, 23)  matrices 27946 scores 27946 left 0 / 1 bounds None
+geometry: 55 special normals, 243 vectors and four nonzero sums
+mode delta after filtering 11446
+classified records + representatives 34632
+exclude delta 2 rows 9356 margin 39999958329
+exclude delta 13 rows 7360 margin 39999951084
+exclude delta 15 rows 4774 margin 39999947934
+exclude delta 11 rows 6944 margin 39999946182
+exclude delta 12 rows 7036 margin 39999891163
+all A with delta excluded
+mode full after filtering 11870
+lower full 14 rows 7968 scaled 5797867518 6052326091 ceil 58 61
+lower full 3 rows 9961 scaled 5892908807 6272168374 ceil 59 63
+exclude full 36 rows 5735 margin 39999888896
+exclude full 35 rows 6114 margin 39999950996
+exclude full 40 rows 5735 margin 39999866456
+lower full 5 rows 9961 scaled 5993753386 6324438023 ceil 60 64
+lower full 8 rows 9876 scaled 5783626893 6164473171 ceil 58 62
+exclude full 2 rows 9878 margin 39999890183
+exclude full 13 rows 7712 margin 39999914324
+exclude full 0 rows 6881 margin 39999950860
+exclude full 15 rows 5122 margin 39999723084
+exclude full 6 rows 9540 margin 39999907116
+lower full 7 rows 10296 scaled 6319240608 6970208178 ceil 64 70
+exclude full 10 rows 9876 margin 39999825936
+exclude full 1 rows 8280 margin 39999862237
+lower full 4 rows 10296 scaled 5875219959 6269745473 ceil 59 63
+exclude full 16 rows 5843 margin 39999806213
+exclude full 17 rows 6114 margin 39999886384
+exclude full 18 rows 5913 margin 39999865105
+exclude full 19 rows 5998 margin 39999794745
+exclude full 20 rows 6114 margin 39999943878
+exclude full 21 rows 6114 margin 39999950667
+exclude full 22 rows 6114 margin 39999960458
+exclude full 23 rows 5688 margin 39999928807
+exclude full 24 rows 6114 margin 39999888166
+exclude full 25 rows 5998 margin 39999869102
+exclude full 26 rows 6114 margin 39999911508
+exclude full 27 rows 6114 margin 39999810420
+exclude full 28 rows 5843 margin 39999912187
+exclude full 29 rows 5309 margin 39999831587
+exclude full 30 rows 3702 margin 39999940042
+exclude full 31 rows 5913 margin 39999886007
+exclude full 32 rows 6114 margin 39999865467
+exclude full 33 rows 6114 margin 39999845720
+exclude full 34 rows 5959 margin 39999876804
+exclude full 37 rows 5913 margin 39999821823
+exclude full 38 rows 6114 margin 39999898063
+exclude full 39 rows 5959 margin 39999836524
+exclude full 41 rows 5534 margin 39999835197
+exclude full 42 rows 5580 margin 39999835369
+A bound [58, 61]
+OK

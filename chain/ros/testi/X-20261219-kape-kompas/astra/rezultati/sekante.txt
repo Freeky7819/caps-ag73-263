@@ -1,0 +1,26 @@
+r 35 lokalnih profilov 1305 maksimum -22629984
+r 36 lokalnih profilov 1216 maksimum -28868263
+r 37 lokalnih profilov 1125 maksimum -40677349
+r 38 lokalnih profilov 1032 maksimum -54079065
+r 39 lokalnih profilov 938 maksimum -66052038
+r 40 lokalnih profilov 844 maksimum -92188600
+r 41 lokalnih profilov 751 maksimum -182445637
+r 42 lokalnih profilov 660 maksimum -338075214
+r 43 lokalnih profilov 570 maksimum -469139380
+r 44 lokalnih profilov 480 maksimum -574320246
+r 45 lokalnih profilov 392 maksimum -662555043
+r 46 lokalnih profilov 308 maksimum -726850310
+r 47 lokalnih profilov 230 maksimum -779443055
+r 48 lokalnih profilov 160 maksimum -827933440
+r 49 lokalnih profilov 100 maksimum -895455001
+r 50 lokalnih profilov 52 maksimum -1036918465
+r 51 lokalnih profilov 18 maksimum -1407128682
+Pri (20,20,1) 198 postavitev. Skupaj histogramov 44
+Dodatni zapisi {0: 329, 40: 1285, 41: 32980} ločeno z Δ 23
+Izjeme [((0, 41, 0), 4), ((0, 41, 301), 1), ((0, 41, 608), 1), ((0, 41, 3160), 1), ((0, 41, 8455), 1), ((0, 41, 18229), 1), ((0, 42, 36600), 1), ((40, 7, 0), 9), ((40, 8, 0), 1), ((40, 8, 18), 1), ((40, 8, 30), 1), ((40, 8, 44), 1)]
+Izbrisi 0 pregledanih 1 [((45, 2, 0), 1)]
+Izbrisi 1 pregledanih 1 [((44, 2, 0), 1)]
+Izbrisi 2 pregledanih 4 [((43, 2, 0), 3), ((43, 3, 0), 1)]
+Izbrisi 3 pregledanih 29 [((42, 3, 0), 15), ((42, 4, 0), 14)]
+Izbrisi 4 pregledanih 236 [((41, 4, 0), 216), ((41, 5, 0), 20)]
+Ob vhodih SEKANTE.md je pri oddaljeni 103- ali 104-kapi r(p) <= 34

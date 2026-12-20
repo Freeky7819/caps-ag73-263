@@ -1,0 +1,6 @@
+103 ob maksimumu do 45 vej 26 maksimum -709101068 smeri z rezom velikosti vsaj 41 je najmanj 1
+104 ob maksimumu do 41 vej 26 maksimum -3593393594 smeri z rezom velikosti vsaj 41 je najmanj 47
+104 ob maksimumu do 42 vej 26 maksimum -19333919088 smeri z rezom velikosti vsaj 41 je najmanj 17
+104 ob maksimumu do 43 vej 26 maksimum -62754399516 smeri z rezom velikosti vsaj 41 je najmanj 9
+104 ob maksimumu do 44 vej 26 maksimum -17357677382 smeri z rezom velikosti vsaj 41 je najmanj 6
+104 ob maksimumu do 45 vej 26 maksimum -50234183882 smeri z rezom velikosti vsaj 41 je najmanj 4

@@ -1,0 +1,7 @@
+Dopolnitev 106, vej 48 matrik 205559
+Pregledanih profilov 25
+Pregledanih profilov 50
+Število profilov 62 vej 84
+Zunanje matrike 30670156 notranje matrike 240030
+Največja zunanja leva stran -189834
+Ob vhodnih izrekih v MEJA.md in uspešnem overi.py je a(7) <= 272

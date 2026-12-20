@@ -1,0 +1,8 @@
+Kubični preostanki 300 peterice 26
+102 razredi z enim dodatkom po parih [(45, 761), (46, 92)]
+Bližina natanko pri vsaj 45 parih, tedaj vsaj 45
+Minimum fazne vsote pri bližnjih do 2916 pri oddaljenih od 3402
+103 razredi z enim dodatkom po parih [(46, 18)]
+Bližina natanko pri vsaj 45 parih, tedaj vsaj 46
+Minimum fazne vsote pri bližnjih do 2673 pri oddaljenih od 3645
+Ob projektivnem izreku iz FAZA.md. P102 in P103 sta odprta.

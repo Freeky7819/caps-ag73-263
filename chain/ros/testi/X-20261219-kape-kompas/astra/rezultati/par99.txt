@@ -1,0 +1,2 @@
+Counter({'malo': 1901374, 'malo2': 3348, 'robovi': 280, 'zrcalo': 22})
+Za nezrcalni par in 0 <= e <= 3 je tretja kapa velika največ 8+e.

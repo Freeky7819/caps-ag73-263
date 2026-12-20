@@ -1,0 +1,3 @@
+Sloji Counter({(40, 36, 36): 308, (45, 45, 22): 56}) incidence Counter({20: 616, 11: 112, 56: 1})
+Preverjeni pari zunanje točke in smeri 12320 189728
+Rekonstrukcija 99..112 in kontrole z zunanjimi točkami. PASS

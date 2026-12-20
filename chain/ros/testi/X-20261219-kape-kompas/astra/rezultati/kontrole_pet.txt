@@ -1,0 +1,8 @@
+14 oglišč, abstraktni vzorec pokrije vseh 2002 peteric.
+Vsili enaki razliki 0−7 in 7−2 (oznake oglišč) ter nasprotujoči si povezavi.
+Zavrnjeni prazna trditev brez dokaza, napačna posledica in napačna resolucija.
+Brez namigov, stopnja 0 členov 2454
+Brez namigov, stopnja 1 členov 4975
+Brez namigov, stopnja 2 členov 26769
+Brez namigov, stopnja 3 členov 10000
+Brez namigov, stopnja 4 členov 10000

@@ -1,0 +1,13 @@
+Meje za luknje {17: 40, 18: 45, 19: 50, 20: 56, 21: 62}
+268 smeri z oddaljenim rezom 2 vsota razdalj 144 različne oddaljene 99-podkape 18
+268 smeri z nedopolnljivim rezom 6 vsota razdalj vsaj 71 smeri s presekom do 83 za pragove 99 do 102 vsaj [1, 0, 0, 0] različnih 99-podkap vsaj 1
+269 smeri z oddaljenim rezom 8 vsota razdalj 269 različne oddaljene 99-podkape 87
+269 smeri z nedopolnljivim rezom 11 vsota razdalj vsaj 141 smeri s presekom do 83 za pragove 99 do 102 vsaj [6, 0, 0, 0] različnih 99-podkap vsaj 6
+270 smeri z oddaljenim rezom 13 vsota razdalj 383 različne oddaljene 99-podkape 3295
+270 smeri z nedopolnljivim rezom 17 vsota razdalj vsaj 212 smeri s presekom do 83 za pragove 99 do 102 vsaj [12, 4, 0, 0] različnih 99-podkap vsaj 408
+271 smeri z oddaljenim rezom 20 vsota razdalj 543 različne oddaljene 99-podkape 10261
+271 smeri z nedopolnljivim rezom 24 vsota razdalj vsaj 300 smeri s presekom do 83 za pragove 99 do 102 vsaj [19, 12, 0, 0] različnih 99-podkap vsaj 1207
+272 smeri z oddaljenim rezom 76 vsota razdalj 1752 različne oddaljene 99-podkape 1619161731
+272 smeri z nedopolnljivim rezom 78 vsota razdalj vsaj 542 smeri s presekom do 83 za pragove 99 do 102 vsaj [70, 70, 62, 37] različnih 99-podkap vsaj 6479950
+Če ima vsaka 99-kapa v šestih razsežnostih presek vsaj 84 s kako 112-kapo,
+potem pogojno a(7) <= 267

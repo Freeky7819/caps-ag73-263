@@ -1,0 +1,2 @@
+Dve 45 pri istem S, različni 18 zrcalni 10
+Slojev 36 616 dopustnih zunanjih po 0,1,2 izbrisih [0, 5, 10]

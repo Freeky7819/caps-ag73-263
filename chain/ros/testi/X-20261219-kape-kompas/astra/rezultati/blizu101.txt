@@ -1,0 +1,30 @@
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Velikost 101 histogramov 36253 najmanjša vsota 286
+(103, 101, 58) M B mrež 2599492 maksimum -4534549
+  Velikost 103 histogramov 18 najmanjša vsota 339
+(103, 101, 58) B M mrež 2510286 maksimum -6386496
+  Velikost 103 histogramov 18 najmanjša vsota 343
+  Velikost 101 histogramov 36253 najmanjša vsota 340
+(103, 101, 58) B B mrež 2487051 maksimum -1007068
+(102, 101, 59) M M mrež 3149286 maksimum -624686
+  Velikost 101 histogramov 36253 najmanjša vsota 363
+(102, 101, 59) M B mrež 3123405 maksimum -1899966
+  Velikost 102 histogramov 816 najmanjša vsota 325
+(102, 101, 59) B M mrež 3087684 maksimum -2942283
+  Velikost 102 histogramov 816 najmanjša vsota 345
+  Velikost 101 histogramov 36253 najmanjša vsota 354
+(102, 101, 59) B B mrež 3059179 maksimum -1708080
+  Velikost 101 histogramov 36253 najmanjša vsota 351
+(101, 101, 60) M B mrež 3632072 maksimum -5934478
+  Velikost 101 histogramov 36253 najmanjša vsota 335
+  Velikost 101 histogramov 36253 najmanjša vsota 371
+(101, 101, 60) B B mrež 3603252 maksimum -1142001
+(101, 101, 60) M M mrež 3501910 maksimum -3803805
+Profilov 12 vej s cenami 10 mrež 30753617 maksimum -624686
+Pri 262 točkah in drugem nivoju velikosti 101 je vsaj en od obeh velikih nivojev oddaljen.

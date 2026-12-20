@@ -1,0 +1,41 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(103, 99, 60) M M None mrež 3448026 maksimum -3508385
+(103, 99, 60) M B0 None mrež 2166986 maksimum -4847052
+  Skupni histogram, število in najnižja vsota 18 322
+(103, 99, 60) B M None mrež 3320258 maksimum -3489241
+  Skupni histogram, število in najnižja vsota 18 320
+(103, 99, 60) B B0 None mrež 2092283 maksimum -1356858
+(102, 100, 60) M M None mrež 3589673 maksimum -4371587
+(102, 100, 60) M B0 None mrež 2288328 maksimum -1210658
+  Skupni histogram, število in najnižja vsota 816 349
+(102, 100, 60) B M None mrež 3521584 maksimum -1574467
+  Skupni histogram, število in najnižja vsota 816 323
+(102, 100, 60) B B0 None mrež 2249215 maksimum -2360285
+(103, 98, 61) M M None mrež 3917558 maksimum -2309917
+  Skupni histogram, število in najnižja vsota 18 319
+(103, 98, 61) B M None mrež 3781229 maksimum -5513998
+(102, 99, 61) M M None mrež 4117910 maksimum -258300341
+(102, 99, 61) M B0 None mrež 2584355 maksimum -5605760
+  Skupni histogram, število in najnižja vsota 816 356
+(102, 99, 61) B M None mrež 4044836 maksimum -4930873
+  Skupni histogram, število in najnižja vsota 816 332
+(102, 99, 61) B B0 None mrež 2543731 maksimum -4469236
+  Skupni histogram, število in najnižja vsota 816 0
+(102, 98, 62) B M None mrež 4596298 maksimum -35476157
+  Skupni histogram, število in najnižja vsota 18 32
+(103, 99, 60) B D None mrež 2367516 maksimum -8158074
+  Skupni histogram, število in najnižja vsota 816 19
+(102, 100, 60) B D None mrež 2739588 maksimum -3587416
+  Skupni histogram, število in najnižja vsota 18 357
+(103, 98, 61) B D None mrež 2451836 maksimum -6563209
+  Skupni histogram, število in najnižja vsota 816 322
+(102, 99, 61) B D None mrež 2892856 maksimum -6784310
+  Skupni histogram, število in najnižja vsota 816 352
+(102, 98, 62) B D None mrež 2987188 maksimum -6031400
+  Skupni histogram, število in najnižja vsota 18 47
+(103, 97, 62) B A None mrež 2561483 maksimum -8673614
+(102, 98, 62) M M oba histograma, mrež 4673776 maksimum -112266
+Vej 22 mrež 68936513 maksimum -112266
+Ob VRH104 ostane pri naslednjih profilih le X v M in Y v D oziroma pri 97 poljuben Y
+[(103, 99, 60), (103, 98, 61), (103, 97, 62), (102, 100, 60), (102, 99, 61), (102, 98, 62)]

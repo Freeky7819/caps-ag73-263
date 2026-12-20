@@ -1,0 +1,3 @@
+Mrež po številu smeri U v šopu [1485390, 13257, 13, 0] skupaj 1498660 maksimum -4680741
+Ob vhodih MAJHNI in FORMA102 je pri 265 prisotna smer (102, 102, 61)
+Če še T odpade, je a(7) <= 264

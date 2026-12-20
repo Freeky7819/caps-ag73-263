@@ -1,0 +1,43 @@
+Preseki treh premikov [(0, 85372), (1, 18480), (4, 138600), (5, 22176)]
+Pokritih form 3219981336
+Pregledanih 1036800
+Pregledanih 2073600
+Pregledanih 3110400
+Pregledanih 4147200
+Skupna kvadrika Counter({'robovi': 548, 'posebni': 98, 'malo': 1, 'enaki': 1})
+Pregledanih 5163912
+Pregledanih 6200712
+Pregledanih 7237512
+Pregledanih 8274312
+Pregledanih 9311112
+Pregledanih 10347912
+Pregledanih 11384712
+Pregledanih 12421512
+Pregledanih 13458312
+Pregledanih 14495112
+Pregledanih 15531912
+Pregledanih 16568712
+Pregledanih 17605512
+Pregledanih 18642312
+Pregledanih 19679112
+Pregledanih 20715912
+Pregledanih 21752712
+Pregledanih 22789512
+Pregledanih 23826312
+Pregledanih 24863112
+Pregledanih 25899912
+Pregledanih 26936712
+Vseh parov 27314496 Counter({'pari': 18639764, 'malo': 6500478, 'robovi': 2174155, 'posebni': 98, 'enaki': 1})
+Odprte veje Counter()
+Izbrisi 11 največ 15 manjkajočih vsot, velikost kape največ 228
+Izbrisi 12 največ 20 manjkajočih vsot, velikost kape največ 232
+Izbrisi 13 največ 21 manjkajočih vsot, velikost kape največ 232
+Izbrisi 14 največ 24 manjkajočih vsot, velikost kape največ 234
+Izbrisi 15 največ 26 manjkajočih vsot, velikost kape največ 235
+Izbrisi 16 največ 27 manjkajočih vsot, velikost kape največ 235
+Izbrisi 17 največ 40 manjkajočih vsot, velikost kape največ 247
+Izbrisi 18 največ 45 manjkajočih vsot, velikost kape največ 251
+Izbrisi 19 največ 50 manjkajočih vsot, velikost kape največ 255
+Izbrisi 20 največ 56 manjkajočih vsot, velikost kape največ 260
+Izbrisi 21 največ 62 manjkajočih vsot, velikost kape največ 265
+Po 11+11 ali 12+10 izbrisih manjka največ 63 vsot.

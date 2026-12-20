@@ -1,0 +1,12 @@
+Števila ničel kvadratne forme [40, 94, 112, 121, 130, 148, 202, 364]
+264 profilov 469 kritičnih 119 z b ≥ 104 odpade 45
+2 [False, False] 783139 783139 -1902162
+2 [False, True] 270303 270303 -9549059
+2 [True, False] 261341 261341 -6934938
+2 [True, True] 89744 89744 -7111126
+4 [False, False] 1550221 2349091 -7059083
+4 [False, True] 535137 810751 -5682408
+4 [True, False] 523955 783911 -346085193
+4 [True, True] 180660 269666 -4725309
+Vej 8 mrež 4194500 dvigov 5617946 maksimum -1902162
+Ob vhodih SIDRO je prva kritična smer pri 264 z največjim slojem velikosti največ 102

@@ -1,0 +1,19 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(103, 99, 60) D None all mrež 2449452 maksimum -2038491
+(102, 100, 60) D None all mrež 2777886 maksimum -2020769
+(103, 98, 61) D 4 all mrež 2531590 maksimum -7053659
+(103, 98, 61) D 0 all mrež 1018597 maksimum -5178187
+(103, 98, 61) D 1 all mrež 843866 maksimum -7828357
+(103, 98, 61) D 2 all mrež 843858 maksimum -4892254
+(103, 98, 61) D 3 all mrež 843850 maksimum -7232064
+(103, 98, 61) D -1 all mrež 339527 maksimum -3343035
+(102, 99, 61) D 4 all mrež 2932076 maksimum -3129405
+(102, 99, 61) D 0 all mrež 1162434 maksimum -6873297
+(102, 99, 61) D 1 all mrež 998627 maksimum -8533639
+(102, 99, 61) D 2 all mrež 979628 maksimum -1262655
+(102, 99, 61) D 3 all mrež 980752 maksimum -6150549
+(102, 99, 61) D -1 all mrež 396455 maksimum -4084057
+Štirje dodatni profili, vej 14 mrež 19098598 maksimum -1262655
+Ob OBA103 še 10 možnosti za prvo smer
+[(103, 97, 62), (102, 98, 62), (101, 101, 60), (101, 100, 61), (101, 99, 62), (101, 98, 63), (100, 100, 62), (100, 99, 63), (100, 98, 64), (99, 99, 64)]

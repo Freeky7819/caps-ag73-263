@@ -1,0 +1,80 @@
+
+Dva velika reza in konstrukcija
+Preverjena kapa, a(7) >= 236
+Po 11 izbrisih je mogoče v tretjem rezu vzeti 13 točk, dodamo (2, 2, 2, 2, 2, 2)
+Predstavnice 42152 pokritih form 3219981336
+Porazdelitev števila možnih vsot pred skupnim testom [(0, 724055), (1, 2608623), (2, 1762812), (4, 2068087), (6, 1926322), (8, 1721683), (10, 1474872), (12, 1326764), (14, 1356133), (16, 1517079), (18, 1685887), (20, 1807474), (22, 1720389), (24, 1461930), (26, 1139080), (28, 865878), (30, 652086), (32, 490263), (34, 351608), (36, 237159), (38, 151081), (40, 95597), (42, 59629), (44, 39226), (46, 25613), (48, 16833), (50, 10235), (52, 6469), (54, 4074), (56, 2833), (58, 1532), (60, 999), (62, 611), (64, 409), (66, 213), (68, 207), (70, 138), (72, 153), (74, 37), (76, 80), (78, 31), (80, 13), (82, 7), (84, 10), (86, 4), (88, 109), (90, 1), (92, 13), (94, 4), (100, 3), (112, 1), (144, 147)]
+Pregledanih parov 27314496 preživelih 42
+Dve Hillovi kapi, skupaj do 10 izbrisov: največ 12 manjkajočih vsot. Pri enakosti le znani par.
+Za vsako tako razdelitev velja |K| <= 236 - število izbrisov.
+Pri dopolnitvi od 110 je za |K| >= 237 najmanjši rez vsaj 16
+Pri 236 in rezu do 14 je kapa afino enakovredna znani.
+Pri dopolnitvi od 107 je za |K| >= 237 najmanjši rez vsaj 19
+Pri 236 in rezu do 17 je kapa afino enakovredna znani.
+Pri dopolnitvi od 106 je za |K| >= 237 najmanjši rez vsaj 20
+Pri 236 in rezu do 18 je kapa afino enakovredna znani.
+Trajanje v sekundah 326.6
+
+Dve 45-kapi
+3936 okvirjev, masa 30023136
+Counter({'robovi': 1905000, 'zrcalo': 22, 'malo': 2})
+Za nezrcalni par in 0 <= e <= 6 je največ 13+e lukenj.
+Trajanje v sekundah 1410.9
+
+Skupni 20-rez
+Kandidati ob 20-rezu [[(15, 15, 15)], [(14, 14, 14), (15, 15, 12), (16, 14, 12), (16, 15, 11), (18, 12, 12)]]
+45 primerov 555984 podrobneje 180 zgornja ocena 16
+42 primerov 808704 podrobneje 0 zgornja ocena 18
+Trajanje v sekundah 75.1
+
+Krajša pot do 273
+Dopolnitev 107, matrik 13534
+Pregledanih profilov 25
+Pregledanih profilov 50
+Pregledanih profilov 75
+Pregledanih profilov 100
+Pregledanih profilov 125
+Pregledanih profilov 150
+Število profilov 174 vej 196
+Zunanje matrike 76580959 notranje matrike 521643
+Največja zunanja leva stran -10215
+Ob vhodnih izrekih v MEJA.md in uspešnem overi.py je a(7) <= 273
+Trajanje v sekundah 45.1
+
+Skupni 19-rez
+702 devetk in 6318 parov, vsak z dvema mestoma
+4 smeri, 8424 oblik, za 45 in 44 največ [17, 19]
+Trajanje v sekundah 34.4
+
+Ponovitev 272
+Dopolnitev 106, vej 48 matrik 205559
+Pregledanih profilov 25
+Pregledanih profilov 50
+Število profilov 62 vej 84
+Zunanje matrike 30670156 notranje matrike 240030
+Največja zunanja leva stran -189834
+Ob vhodnih izrekih v MEJA.md in uspešnem overi.py je a(7) <= 272
+Trajanje v sekundah 23.4
+
+Nujni pogoji pri 272. Meja 271 je pogojna.
+Pregledanih profilov 25
+Pregledanih profilov 50
+Pregledanih profilov 75
+Pregledanih profilov 100
+Pregledanih profilov 125
+Pregledanih profilov 150
+Pregledanih profilov 175
+Brez H3 je pri velikosti 272 izključenih 198 profilov.
+Vsi rezi so med 62 in 105
+Pregledanih profilov 200
+Število profilov 204 vej 244
+Zunanje matrike 118054356 notranje matrike 1887850
+Največja zunanja leva stran -11812
+Pri velikosti 272 je kritičnih smeri vsaj 15
+Najmanj 8 različnih smeri vsebuje pričo proti H3.
+Če ni takega 105-reza, je potrebnih vsaj 17 smeri.
+Različnih 104-kap, ki kršijo H3, je vsaj 17
+POGOJNO. Potrebne so še tri implikacije H3.
+Ob vhodnih izrekih v MEJA.md in uspešnem overi.py je a(7) <= 271
+Trajanje v sekundah 64.5
+Vsi izbrani pregledi so uspeli.

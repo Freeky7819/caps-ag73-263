@@ -1,0 +1,14 @@
+(25, 0, 0) 102 41 38 True B= False size 4308 status 2 min - bound 1000000000 pass True time 0.618
+(25, 0, 0) 102 41 38 False B= False size 12669 status 0 min 52524 bound 1000000000 pass False time 0.715
+(25, 0, 0) 102 42 39 True B= False size 3819 status 2 min - bound 1000000000 pass True time 0.232
+(25, 0, 0) 102 42 39 False B= False size 10767 status 2 min - bound 1000000000 pass True time 0.433
+(18, 17, 0) 102 40 40 True B= True size 4616 status 0 min 45593 bound 1000000000 pass False time 2.557
+(18, 16, 0) 102 40 40 True B= True size 4440 status 0 min 49073 bound 1000000000 pass False time 1.937
+(17, 17, 0) 102 40 40 True B= True size 4547 status 0 min 45619 bound 1000000000 pass False time 2.277
+(17, 16, 34) 102 40 40 True B= True size 4371 status 0 min 50564 bound 1000000000 pass False time 1.709
+(17, 16, 33) 102 40 40 True B= True size 4191 status 2 min - bound 1000000000 pass True time 1.681
+(18, 17, 0) 102 40 40 False B= True size 13122 status 0 min 45973 bound 1000000000 pass False time 2.288
+(18, 16, 0) 102 40 40 False B= True size 12666 status 0 min 49381 bound 1000000000 pass False time 1.995
+(17, 17, 0) 102 40 40 False B= True size 12941 status 0 min 46056 bound 1000000000 pass False time 1.878
+(17, 16, 34) 102 40 40 False B= True size 12485 status 0 min 49872 bound 1000000000 pass False time 2.19
+(17, 16, 33) 102 40 40 False B= True size 12001 status 2 min - bound 1000000000 pass True time 2.233

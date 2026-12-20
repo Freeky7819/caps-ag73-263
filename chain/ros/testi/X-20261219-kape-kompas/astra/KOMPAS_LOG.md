@@ -1,0 +1,404 @@
+# Kompas za kape v F₃⁷
+
+- Pregled virov in testa 03 · brez ključa · preveri, kaj že pokrivajo dokazi · delni, našel tudi iis:2612.01418 (272) in iis:2612.01419 (presek in simetrije), test 03 v lokalnih kopijah.
+- Globalni momenti · MK-5 · preveri, ali bi ista dva momenta dala več · nič, 03 in poznejši viri že uporabljajo tudi povezave med projekcijami.
+- Dve veliki rezini · K-e, MK-10 · namesto samih velikosti gledam število predstavitev vsake vsote, cena so izbrisane točke, cilj sproščena mesta v tretjem rezu · rezultat, ostra meja pri desetih izbrisih.
+- Maske posameznih smeri · MK-8 · preveri doseg argumenta ExactMargin · delni, iis:2611.00054 rešuje tri izbrise, za več bi število primerov razcepov hitro raslo.
+- Relativne lege · K-d in K-e · najprej klasificiraj nosilne kvadrike glede na simetrije prve Hillove kape, nato kopije druge na isti kvadriki · rezultat, dve manjši orbiti namesto naštevanja GL.
+- Štetje orbit · MK-9 · namesto zaupanja v kanonizacijo med iskanjem zahtevaj enakost vsote dolžin orbit s številom form · delni, pilotni generator vrne 82.634 predstavnikov pred identifikacijo predznaka.
+- Cena izbrisa · MK-10, K-c · najprej izberi najcenejšo novo luknjo, rezerviraj izbris na vsakem njenem robu, drugim priznaj vsa skupna krajišča · rezultat, veljavna sprostitev za dve razsežnosti.
+- Preverba orbit · MK-9 · stabilizator preštej iz 42 okvirjev, 60 permutacij in predznakov · rezultat, 42.152 predstavnic modulo ±, masa 3.219.981.336 in 648 slik na kvadriki.
+- Po en prag za vsako število izbrisov · MK-1 · vzorec 200 kvadrik po 648 slik je pokazal hiter porast pri 9 izbrisih, zato najprej preverim ostrejši cilj največ 12 manjkajočih vsot tudi po izbrisih · delni, vzorec je le nastavitev.
+- Devet izbrisov · K-e, MK-1 · razveji po nujnih krajiščih · rezultat, vseh 27.314.496 pregledov brez preživele veje pri 13 vsotah. Prvi zagon ustavljen zaradi veje identičnih kap, nato dodano prirejanje.
+- Deset izbrisov · K-c, MK-1 · zahtevaj že 12 izgubljenih vsot in uporabi disjunktne pare za nasprotni smeri · rezultat, ostane 42 slik pri eni obliki, v njih že od začetka manjka 12 vsot.
+- Globalna meja 272 kot izključitev velikosti · brez ključa · test 03 in iis:2612.01418, dodatno filtriraj prečne profile od velikosti 104 · nič brez predhodnih izključitev, nobena od 67 vej ni zaprta s prvim filtrom.
+- Prepoznava enakosti · K-a · iz šestih nasprotnih parov poišči skupni okvir · rezultat, vseh 42 izjem je iz iste orbite znanega para.
+- Globalni profili, ponavljanje · MK-2 · vključi prepovedane pare s skupno velikostjo vsaj 214 in že izključene profile · delni, pri 272 ostane 25 od 67 kritičnih profilov, dodajanje neekstremnih profilov pri največjem rezu ne zapre vseh.
+- Štetje skozi težišče in posebne smeri · K-e · preštej pare na posebnih nivojih skozi središče dopolnitve · delni, 25 → 21 odprtih kritičnih profilov pri 272 ob vhodih iz iis:2612.01418.
+- Momenti množice izbrisov · MK-10 · zamenjaj opazovani objekt s komplementom v dopolnitvi, za pare in trojice uporabi ista momenta · rezultat v pilotu, 21 → 6, vsi kritični profili z največjim rezom ≥106 odpadejo.
+- Cene notranjih profilov · K-e · ponovi dve ravni iz iis:2612.01418 na 105 in 104 · nič na dveh najtežjih simetričnih vejah, pri (104,104,64) ostaja masa na (45,41,18).
+- Vsi veliki rezi · K-c · izločaj tudi neekstremne profile, v katerih je vsaj en rez velik ≥106 · rezultat v pilotu, vseh 198 izločenih pri 272 ob vhodih o dopolnjevanju.
+- Popolnejša družina histogramov 41 · brez ključa · preveri, ali konveksna ovojnica iz CANDIDATE_UNION.json projekta upper274 sama zadošča · nič, pri obeh simetričnih profilih ostaja LP izvedljiv.
+- Trije preostali profili šestih razsežnosti · MK-8 · poskusi samo lokalne implikacije (45,41,18), (44,41,19), (43,41,20) iz review268 · delni, z vsemi tremi gre (105,105,62), z dvema ne, pri (104,104,64) še odprto.
+- Dve 45-kapi · K-e, MK-10 · prenos testa za disjunktne izbrise na pet razsežnosti, prevzeti neoverjeni okviri iz G73 kot kandidati · rezultat, preverjena masa 30.023.136 in vsi pari.
+- Skupni rez 20 · K-e · preštej tri dopolnila vsot hkrati ob vseh 8424 legah 20-kape · rezultat, po 555.984 in 808.704 primerih zadošča že izključitev pri 104.
+- Nadomestitev dopolnitve pri 106 · MK-11 · pusti 106 odprto in uporabi šibkejši izrek pri 107 · rezultat, za izključitev 274 zadošča 107 in tabela cen za rez 106. Preizkus z 108 sem končal, ko je uspel dokaz za 107.
+- Meja 271 · MK-9 · natančne uteži za notranje in zunanje preglede · rezultat pod dodatnimi pogoji, ob prvem preverjanju sem pri notranjem členu pozabil normalizacijski faktor 364. Po popravku celoten pregled uspe.
+- Preverba parov 45 · MK-9 · skleni pregled vseh okvirjev s testom krajišč · rezultat, 1.905.024 parov, od tega 22 zrcalnih, za vse druge največ 13+e.
+- Prenos iis:2612.01418 v lastno aritmetiko · brez ključa · preveri, koliko razvejanosti potrebuje ponovitev pri 106 · delni, nove uteži v 48 vejah in vse zunanje uteži za 272, potreben še pregled 19-rezov.
+- Obnovitev 106 in 272 · brez ključa · preveri primere 19/20 skupaj v treh rezih in celoštevilsko ponovi uteži · rezultat, 4 smeri in 8.424 leg, največ 17 oziroma 19 lukenj, certifikat za 272 prestal samostojni zagon.
+- Zunaj 45-staršev · MK-8 · zoži kandidate za histograme 41 na izjeme brez očitne dopolnitve · nič, LP za simetrična profila pri 272 ostaja izvedljiv.
+- Skoraj vsi izbrisi · MK-5, K-e · štejem skupne vsote za tri izbrane izbrise na večji strani, da bi se izognil računanju vseh dražjih vsot · delni, trije različni premiki 112-kape imajo največ pet skupnih točk.
+- Pogojne uteži kot dokaz o pričah · MK-2 · loči prvih 198 izključitev od zadnjih šestih · rezultat, brez H3 so pri 272 vsi rezi med 62 in 105.
+- Podporna premica · MK-5 · koliko kritičnih smeri morata podpirati dva momenta · rezultat, pri 272 vsaj 15.
+- Neodvisnost zadnjih šestih profilov · brez ključa · prepovej le prvih 198 · nič, LP pri petih preostalih vrstah NC ne zapre vseh primerov.
+- Omejeno število prejšnjih smeri · MK-10 · namesto prepovedi vsake prejšnje smeri plačaj za do sedem pojavitev · rezultat, pri 272 vsaj osem smeri s pričo proti H3.
+- Več prič v enem rezu · K-e · v 105-rezu šteje vsak primeren izbris, zato brez kršitve pri 105 prejšnje smeri z 104 obdavči ločeno · rezultat, vsaj 17 različnih 104-podkap s kršitvijo H3. Preizkus proračuna 21 ni uspel pri vseh profilih, 16 zadošča.
+- 12 izbrisov · K-c · isti pregled le za vsote z največ desetimi predstavitvami, zahtevaj 14 lukenj · rezultat, nobena od 27.314.496 vej ni preživela.
+- 14 izbrisov · MK-5, MK-10 · loči pri večkratnosti 11 in ločeno uteži stroške trojic na obeh straneh · rezultat v prvem pregledu, največ 15 cenejših in 9 dražjih pri 14.
+- 15 in 16 izbrisov · MK-10 · zaračunaj še trojice pri cenejših vsotah, iz njihovih večkratnosti določi potreben prag · rezultat, največ 26 oziroma 27 lukenj. Oba primera pri 236 odpadeta.
+- Različica pri 268 · brez ključa · v kritičnih profilih predpostavi dopolnitev od 102 in poskusi razširjene uteži · nič, 55 od 91 kritičnih profilov ostane odprtih. Splošna predpostavka je premočna, saj poznamo 103-kape brez dopolnitve.
+- 17 do 21 izbrisov · MK-10 · prirejanje za 22 cenejših vsot in ločena cena za vsote z 12 predstavitvami ali več · rezultat, največ 40, 45, 50, 56 in 62 lukenj. Pri 21 je skupna velikost največ 265.
+- Presek 104 s Hillovo kapo · brez ključa · po dodatnem pregledu arhiva RC2 prebral SECANT.md in hill/SEVEN_HOLES.md, vključno s tam že uporabljenim presekom treh premikov · delni, pri 102 in 103 v Cauchyjevi oceni ostaneta mejna primera.
+- Trije bloki krajišč · MK-5 · omeji dodatne incidence pri preseku velikosti pet · rezultat, za 102 in 103 izloči tudi enakost pri 18 izbrisih.
+- Graf polnih parov · K-e, MK-5 · od blokov preidi na dejansko izbrane desetke in opazuj združljivost sosedov · rezultat, pri vsaj 99 točkah in preseku vsaj 94 je zunaj največ ena.
+- Dve zunanji točki · K-c · pri petih skupnih krajiščih zaračunaj še negativ vsote zunanjih dodatkov · rezultat, izključen mejni primer 99, ostrina s kapa98.txt. Prvi test grafa je opozoril še na štiri vrhove s petimi robovi, izključene z dvema trikotnikoma na skupnem robu.
+- Afini razredi · MK-9 · rang kvadratnih monomov določi celotno grupo in stabilizator zunanje točke · rezultat, 18 razredov pri 103 in 853 pri 102 ob pogoju preseka.
+- Zadnja profila pri 268 · MK-5, MK-10 · pri 22 izbrisih omeji preostanke po parih krajišč in povpreči po vrnitvi ene točke · rezultat, pri 11+11 in 12+10 največ 63. Pregled 27.314.496 parov brez odprte veje.
+- Negativne kontrole · brez ključa · okrni in podvoji seznam, ničli uteži, primerjaj z neposrednim štetjem · rezultat, vse tri napake zavrnjene, 32 leg in 1.008 majhnih grafov brez odstopanja.
+- Nujni pogoj pri 268 · MK-8 · iz 91 kritičnih profilov loči (103,101,64) in (102,102,64), pri ostalih zadošča do 21 izbrisov · rezultat, obe dodatni izključitvi daje test 22 izbrisov.
+- Redukcija na eno velikost · K-e · vsak rez z vsemi preseki do 93 ohrani to lastnost v vsaki 99-podkapi · rezultat, pogoj P99, pozneje oslabljen na P102.
+- Prepoznava afinih razredov · MK-5, K-e · najprej histogram smeri, nato sekant, potem incidenca po točki · rezultat, pri 102 ostane 37 dvojnih razredov po prvem in pet po drugem, števila paralelogramov skozi posamezne točke že sama ločijo vseh 853 in vseh 18 pri 103.
+- Manjši preseki · MK-5, MK-10 · fiksiraj zunanji par s petimi skupnimi izbranimi krajišči in razvejaj le po manjkajočih izbrisih · rezultat v pilotu, izključeni še preseki od 91 do 93.
+- Prvi trije dodatki · K-e, MK-5 · povpreči velikost unije treh izbranih desetk po vseh trojicah · delni, pri 23 izbrisih unija do 19, v pilotu 202.384 začetkov in nobena rešitev.
+- Zvezda izbranih desetk · MK-5, K-e · fiksiraj eno desetko z veliko vsoto presekov, najprej izberi le sosede s presekom nad tri · rezultat, skupaj s pokritjem izključene vse dodatne možnosti do 28 izbrisov, prag preseka 84.
+- Odložena izbira krajišč · K-c, MK-10 · najprej izbiraj cele zunanje točke in odstrani veje z disjunktnimi sekantami, šele nato rešuj pokritje · rezultat v pilotu, izključeni še preseki od 87 do 90. Širša zagona ustavljena pri 24 oziroma 26 za hitrejši test.
+- Vse velikosti z velikim presekom · MK-9, K-e · preštej fiksne nabore izbrisov po ciklih stabilizatorja z Burnsideovo lemo in primerjaj z neposrednim seznamom · rezultat, pri 99 brez dopolnitve v tej družini 27.180.997 razredov, pri 106 skupaj 30.818, oba kontrolna rezultata potrjena.
+- Časovna ozka grla · brez ključa · poišči dolge rekurzije v zadnji četrtini pregleda parov · delni, skupna kvadrika in gosta prirejanja so zahtevala poseben test, pilot beleženja rekurzije sem ustavil.
+- Enaki kapi in močno simetrične lege · MK-8 · loči lego s 112 zasebnimi robovi ter pri večkratnostih 5 in 6 rezerviraj zasebna krajišča pred skupnim testom · delni, prvotni preizkus pri enakih kapah zahteva le 13 poceni lukenj s 16 izbrisi, zato je prešibek. Prvi trije dolgi zagoni ustavljeni.
+- Združevanje prič · K-e, MK-5 · vsaka od 17 velikih prič prispeva vse 99-podkape, pri kršitvi na 105 uporabi kar vse podkape 105-reza · rezultat v računu cen, pri 105-kršitvi že osem smeri prispeva več kot 2,25 milijarde podkap. Pri preostalih posebej označim 17 smeri.
+- Dodatni globalni momenti · MK-5, MK-10 · upoštevaj težišče in rang forme nad F₃ ter neposredno vrednoti število 99-podkap · rezultat, iz cen pri 268 vsaj 18, pri 272 vsaj 1.619.161.731 oddaljenih 99-podkap.
+- P100 namesto P99 · MK-8 · predpostavi bližino šele od 100, izloči vse prisiljeno oddaljene profile od tega praga in zopet preizkusi šest primerov z b=99 · rezultat v pilotu, vseh šest vej zaprtih z utežmi.
+- P101 in P102 · MK-2 · vsako prej izločeno kritično smer prepovej v prečnih projekcijah, dovoljene preseke pa uporabi na vseh devetih prečnih trojicah · rezultat, pri P101 zaprtih 15 od 15 v pilotu. Pri P102 je od 91 kritičnih profilov 66 zajetih s pari in 25 z utežmi na 16.397.549 matrikah.
+- P103 · MK-8 · preveri, ali pri preostalih dveh 102-rezih in 64 točkah zadošča celo osnovna sprostitev z izločenimi drugimi kritičnimi smermi · delni, pri P103 sem zaprl 24 kritičnih profilov z največjim rezom od 107. Pri (102,102,64) je mali vzorec zavajal, na 2.415.662 matrikah osnovna ločitev ni uspela.
+- Zadnja simetrična veja pri P103 · MK-5 · prenesi težišče in rang še v projekcije skozi (102,102,64) · nič, pri težišču zunaj in frekvencah forme 486,486 ostane odprta veja.
+- Dovoljene kršitve pri 102 · MK-10 · za 268 brez oddaljenega reza velikosti 103 ali več prištej omejen proračun za oddaljene smeri velikosti 102 · rezultat v pregledu uteži, pri proračunu 27 ostane le (102,102,64) in ta mora nastopiti vsaj 28-krat.
+- Ponovitev zadnjih korakov · brez ključa · preveri rekurzijo pokritja na vseh grafih šestih oglišč in ponovno zaženi vse tri izključitve po dopolnitvi funkcije grids · rezultat, vseh 32.768 pokritij se ujema, izračuni za 273, 272 in pogojno 271 dajo iste rezerve.
+- Koordinate · brez ključa · iz razredov ponovno sestavi vse predstavnike, pri 11 izbrisih še celotno 226-kapo · rezultat, neposredno preverjeni pari vseh 871 predstavnikov in primera s 13 točkami v tretjem rezu.
+- Trajanje zadnjih vej · brez ključa · poišči posebej goste sezname vsot nizke večkratnosti za oceno časa ponovitve · delni, nekaj posamičnih leg zahteva več kot 50.000 rekurzivnih klicev. Glavni zagon je uspel brez časovne omejitve, diagnostika ni del dokaza.
+- Končni razcep · MK-10, K-e · primerjaj en večji oddaljen rez z vsaj 28 manjšimi in preštej podmnožice · rezultat, pri 268 vsaj 28 oddaljenih 102-podkap in 4.421.275 oddaljenih 99-podkap. P102 bi dal 267, resničnost pogoja ostaja odprta.
+- Nadaljevanje, sveži Git · brez ključa · preveri skupni SEZNAM in še nezdružene veje o momentih, skritih mestih in predznaku · rezultat, nova vprašanja o sočasnosti projekcij in energiji razlik.
+- Skrita geometrija 45-reza · MK-5, K-e · posebne frekvence obravnavaj kot en merilni sistem in z njim izmeri sosednji rez · delni, glej Posebne frekvence.
+- Posebne frekvence · MK-5 · poišči ceno za energijo razlik 41-kape · delni, ista identiteta T(X) je že v G333 pri [R], sama ne odstrani najtežjih leg.
+- Pritrditev na eno lice · skrita mesta, izgubljeni predznak · ohrani eno skupno štirirazsežno lego pri vseh treh vsotah · delni, vseh 22 modelov v [R] ima 19-rez ali 18-rez s histogramom brez devetke.
+- Obrat vrstnega reda · izbira pogleda odloči ceno · namesto transportov 34.345 zapisov uporabi vse 18-kape in iz njih rekonstruiraj tretji sloj · rezultat v LICE.md.
+- Sekante skozi točke · prvi različni red · kot ključ za pospešitev vzemi histogram in šele nato išči afino preslikavo · delni, 19 histogramov razdeli 20 afinih tipov, zato goli podpis ni dovolj.
+- Vračanje iz tretjega sloja · skrita mesta, spomin · namesto neodvisnih projekcij shrani vse povezave med B in prostimi mesti H, izbran b spremeni H · rezultat, vseh 20 pilotnih pregledov za H3 zaprtih brez seznama 41-kap.
+- Premična meja · cena in valuta · vsak dodatni prosti c sme plačati za eno manjkajočo točko b · rezultat, glej končni račun.
+- Premična meja, končni račun · cena in valuta · preveri tudi vse manjše B pri isti vsoti velikosti · rezultat, brez pogoja kape na C dobiš zrcalni B. Po lemi o preseku za kape sledi dopolnitev.
+- Ponovitev omejitve na štirih smereh · spomin na zanki · noben 18-vnos ne sme v manjši sloj ob 43 ali več, tudi po prečni projekciji · delni, prvi račun pri 105 izloči 17 profilov.
+- Posebne smeri in težišča · Gramova matrika skritih mest · uporabi energijo sosedov in lego izbrisanega para · delni, 30 od 31. Napaka v vrstnem redu stolpcev mešanega člena je dala lažen preboj pri zadnjem primeru. Člen sem umaknil.
+- (44,31,30) · prvi različni red, skrita mesta · poleg vsot in posebnih smeri obdrži še dve ločeni incidenci točk · delni, pilotne ločitve tudi v preostali veji.
+- Nad 42 pri NC105 · MK-5 · preveri cene brez mešanega člena posebne smeri · rezultat, vseh 31 razcepov, pri NC104 še (45,40,19).
+- Zadnji trije pri NC105 · izbira pogleda · razcepi po enem 41-rezu in točno preštej njegove histograme · rezultat, ponovitev dopolnitve 105. Konveksna ovojnica je pri zadnjem prešibka.
+- Izvorni podatki · brez ključa · iz arXiv v1 ponovno sestavi zapise in dodaj druge možnosti iz izreka 6.3 · rezultat, 34.345 zapisov, 198 postavitev dveh dvajsetk, skupno 44 histogramov.
+- Novi prag 271 · pozitivnost momentov in aritmetika · največ 103 preveri po kvadratnih razredih, večje reze loči s cenami · rezultat v ZID.md.
+- Kvadratni razredi pri 271 · pozitivnost momentov · preveri tudi del pri 104 · delni, če je maksimum do 103, dobimo protislovje. Pri (104,103,64) ostane tudi več primerov po rangu.
+- Dve sočasni ceni · spomin na zanki · za vsako prvo kritično razdelitev notranje 104-kape daj ločeno ceno zunanji matriki · rezultat, vseh enajst vej pri (104,103,64). Preostalih 158 profilov na koncu ne prenese 30 vej kvadratne forme in središča. a(7) ≤ 270.
+- Na naslednji stopnji · prvi različni red · poglej delitve pri 270 in loči ničelno vsoto vektorjev · delni, odprto pri največjem rezu 103.
+- Pri 270 · brez ključa · poskusi iste projekcije brez novega dodatnega filtra · nič za mejo 269, ostane 30 neuspešnih iskanj od 228 pri maksimumu vsaj 105 že ob optimistični predpostavki izločitve predhodnikov. Odprt je tudi (103,103,64).
+- Pri 269 · MK-10, prvo razhajanje · namesto P102 privzemi P103 in dovoli vseh 18 bližnjih kap pri 103 brez dopolnitve · rezultat, protislovje pri 269. Dva reza v isti smeri sta lahko vzporedna, zato sem popravil prvo štetje pri 270.
+- Omejeno število izjem pri 103 · valuta Φ · vsak prečni profil z znakom oddaljenosti plačaj največ enkrat · delni, sami ohlapni profili niso zadoščali.
+- Obnova z enim dodatkom · MK-5 · uporabi 18 točnih histogramov kot skupen pogoj za ceno · rezultat, 8 smeri. Prvi predlog je neupravičeno odstranil (112,103,54) in sorodne profile. Overitelj ga je zavrnil, po popravku so vse veje uspele.
+- Vrstni red izključevanja · izbira pogleda odloči ceno · prej odpravljene profile zdaj dokaži posamično z dodatnimi legami točk · rezultat, s proračunom 51 je potrebnih vsaj 52 smeri pri 269 brez oddaljenega 104-reza.
+- Neposredna cena pri 270 · brez ključa · preveri, ali globalna vsota na primerljivem zmanjšanem naboru izboljša izbrise · nič, v poskusu je sprostitev dala le približno 67,58. Za 85 različnih 103-podkap zadošča dvojno štetje.
+
+- Izbris znotraj edinega oddaljenega 104-reza · izbira pogleda · štej le izbrise, ki odpravijo edino izjemo · rezultat, vsaj 64 drugih oddaljenih 103-rezov, pri dveh nevzporednih vsaj 50.
+- Natanko dva vzporedna oddaljena 104-reza · prvi različni red · deli po vsoti vseh točk, izmeri izjeme na 1.092 prečnih smereh · delni, našel uteži za najmanj 8 in 4, sledi overitev.
+- Razcep pri 270 · valuta Φ · vsak dejanski rez plača vse svoje podmnožice, dva nevzporedna se sekata v največ 45 točkah · rezultat, obe ceni strogo negativni na vseh matrikah, tako vsaj 8.755 oddaljenih 102-podkap in 201.610.140 oddaljenih 99-podkap.
+
+## Tretja faza. Dva opazovalca, objekt in čas
+
+- Branje Carbonovega korelatorja in vej o zrcalih · izbira pogleda · dva odboja sta translacija, zato po treh dvojnih odbojih dobimo celotno orbito · delni, preverjam tudi povratni podatek iz objekta.
+- Cena pri NC104 · skrita mesta in aritmetika · najprej izmeri, kje odpove isti proračun kakor za NC105 · delni, priprava primerjave.
+- Neon, fazni preizkus · prvi različni red · primerjaj vsoti kvadratov in kubov · nič za ločevanje, identiteti sta že v v in h. Razliko iščem v smereh.
+- Carbonovi histogrami · brez ključa · primerjaj vse vnose po preslikavi profilov in preveri 41 hkrati na prečnih smereh · delni, enakih vseh 44, noben od 11 tipov kritičnih profilov NC104 s tem še ne odpade.
+- Vrnitev 17-reza · menjaj sidro · zamenjaj 17-rez z notranjim 8-rezom, ohrani masko prostih mest · delni, pri maksimumu 16 bi LP odpravil prve tri profile NC104.
+- Neon, faze po smereh · za opazovalca vzemi točko · izmeri število nasprotnih parov okoli vseh 729 središč pri 18 razredih · delni, pri vseh je en sam maksimum 46.
+- Projektivizacija enojnih točk · tretji opazovalec in zrcaljenje · povezava dveh enojnih točk pomeni, da njuna razlika zadene dvojno smer · delni, graf brez trikotnikov, skupaj z izrekom o 49-kapah iz PG(5,3) zadošča pri 46 parih.
+- Dvojni odboj v grafu · tretji opazovalec · dve enojni smeri s skupnim sosedom imata razliko iz D−D, zato te razlike ni niti med enojnimi · rezultat, že 45 parov da dopolnitev projektivnega jedra, tudi pri 102. Pri 103 je možen skok s 44 na 46, pri 102 je 45 dosegljivo v 761 razredih.
+- Sedemnajstica ob polni 45-kapi · opazovalec z notranjim sidrom · pilot z vsemi legami 8-reza je puščal preveč naslovov, prešel sem na vseh 143 tipov 17-reza · rezultat, po popravku klica check vseh 376.272.675 leg, 319 preživelih, 235 zrcalnih listov, največ 23 naslovov v listu. LP pri NC104 z rezi do 16 odstrani naslednje tri.
+- Povratna translacija · cena je dvojno zasedena premica · projekcija ima dvojno jedro D in enojne točke, ki se vsaka posebej lahko dodajo v D · delni, pri 39 dvojnih mestih preveč enojnih vsili 41-kapo.
+- Sedemnajstica v tretjem sloju · obrni ogledali · združi veji z minimalnim pogojem 17 namesto 30 · rezultat, brez izjem tudi ob zamenjavi, 134.442 vozlišč, 235 listov. V začetni maski je največ 30 mest.
+- Spektralni preskok · Neonov lihi odboj in dvojni povratek · za 38 dvojnih mest prisili velik koeficient iz minimalne stopnje, na izbrani smeri primerjaj skupne sosede · delni, preostalih 12 razdelitev.
+- Spekter na 38 · ogledalo in skupni sosedi · za 26 prostih točk zahteva najmanjšo stopnjo 16 in zato velik Fourierjev koeficient · rezultat, vseh 12 primerov odpade, največ 37 dvojno zasedenih premic pri 102 do 112.
+- Dvojne premice v sedmih razsežnostih · izbira pogleda · v skupni porazdelitvi štej hkrati dvojna mesta in prosta mesta, zamenjaj absolutno vrednost s fazo · delni, pri 102 dvojnih padajo že majhna števila enojnih.
+- Profil (45,36,23) · cena v skupnem središču · obdrži delitev po incidencah in projekciji · nič, stroge cene nisem dobil, obstoj profila ostaja odprt.
+- Skupna projekcija v F₃⁷ · prvi različni red · dve mešani enačbi za dvojna in enojna mesta ob istih nivojih · rezultat, dvanajst strogih celoštevilskih ločitev, pri 237 največ 101, pri 268 največ 92 in pri 270 največ 91 dvojnih premic v vsaki smeri.
+- Neodvisna primerjava 42 · brez ključa · preveri tudi osem praznih stolpcev pri Carbonu · rezultat, po popravku začetne zahteve po samih aktivnih stolpcih so enaki vsi štirje histogrami. Izčrpnost njegovega iskanja ostaja ločena naloga.
+- Prepoznava pri 236 · zamenjava praga · uporabi dopolnitev od 105 v izreku o desetih izbrisih · rezultat, pri 237 je vsak rez velik vsaj 21, pri 236 rez do 19 prepozna znano kapo.
+- Kontrole zrcal · brez ključa · premakni 18 razredov, primerjaj fazo z neposrednim štetjem in pokvari dve ceni · rezultat, identitete veljajo, napačna vhoda zavrnjena, pri posamični 103-kapi dobim 46 parov in 2.673.
+- Pogovor »Podaj mnenje o ideji« · sled na povezavah · pri 44 sekantah ohrani, kateri pari enojnih smeri so v sporu in pri kateri trojici je katera točka vsota · delni, preverjam na 15 enojnih točkah pri 103.
+- Preizkus grafov · prvi različni red · obdrži prepoved dveh parov s skupnim sosedom v isti kolinearni trojici · delni, pri 14 ostane abstrakten primer, pri 15 iskalnik vrne protislovje. Zavrgel sem poskus z napačnim predznakom v simetriji in ponovil tudi pozitivno kontrolo.
+- Preverljivost · zamenjaj valuto · prepiši protislovja iskalnika v zaporedja elementarnih resolucij in izpusti odvečne člene · delni, pripravljam preizkus izključno s celoštevilskimi maskami.
+- Zapis strani odboja · povezave nosijo informacijo · če x+y=a in z+y=b, potem je x−z=a−b, zato mora biti tudi odgovor o povezavi isti · rezultat, našel konkreten protisloven vzorec pri 14, preizkušam vse preostale tipe.
+- Natančni pregled pri 15 · prvi različni red · obdržati vseh 15 oglišč in hkrati prepovedati vsako čisto peterico · rezultat, dve različni verigi namigov pri vseh 1.793.381 členih dasta protislovje. Pri 103 je 44 nemogoče.
+- Naslednji prag 43 · zamenjava cilja · iz vsake množice 15 dovoljenih smeri izberi pet in preštej nujne popolne razširitve · rezultat, skozi 43 skupnih smeri pri oddaljeni 103-kapi vsaj tri popolne 48-kape, pri 104 vsaj štiri.
+- Štirinajst enojnih točk · čas in skupni sosed · pri dveh zaporednih označenih vsotah preveri enakost razlik · delni, abstraktni primer odpade tudi po štirih odbojih zaradi prisiljene premice. Pri stopnji 3 po treh milijonih konfliktov ni sklepa za vseh 14.
+- Velikost dokaza · cena overitve · shraniti izpeljane člene in čas zadnje uporabe, indekse po potrebi obnoviti · rezultat, 19.997.452 bajtov v osmih delih. Brez namigov v celoti preverjene tri manjše veje in po 10.000 členov velikih.
+- Primerjava pred napadom na 267 · brez ključa · preveri nove izide RC2 in domačih vej s povezavami med tabelami · delni, RC2 navaja 268 po razcepu po največjem in najmanjšem rezu. Poskusil bom isti histogram prisiliti v različnih smereh.
+- Skupna razdelitev pri NC104 · opazovalca z istim presekom · lokalne mreže prisilijo po dve vrsti histogramov ter globalne momente in fazo · delni, pri (41,41,22) in izločenih predhodnikih potrebujemo več kot 58 kritičnih smeri in prazno težišče. Ostalo preživi.
+- Zožitev pri 44 · cena prostega mesta · ob polni 45-kapi z eno luknjo preveri vse lege 17-reza · delni, pri največ 16 bi cenovni poskus odstranil še dva kritična profila. Začetni poskus za 43 je imel napačno oznako za dvojni izbris iz (15,15,15), popravljena oznaka dopušča obe veji.
+- Rez največ 102 pri 268 · prvi različni red · na mreži (102,102,64) poveži vsoti točk obeh velikih rezov in hkrati sledi kvadratnim formam · delni, numerično preživi le rang tri polne forme in odvisnost z nasprotnima vsotama po filtrih sosednjih smeri.
+- Pravokotna omejitev · sestava dveh svetov · preglej iste tri kvadratne forme še na podprostoru, kjer izgine projekcija vsote · delni, vsaka sprostitev posebej je pustila možnost, skupna ni. Začenjam celoštevilsko potrditev.
+- Preverjanje vseh vej pri 102 · cena dokaza · na vsaki mreži ponovno izračunaj celoštevilsko kombinacijo, hkrati obdrži vse zahteve za tip soseda · rezultat, 123 cen in 34.025.830 lokalnih pregledov. V prvem zapisu maske sem popravil združevanje zahtev dveh sosedov in ponovil račun.
+- Odstranitev vhodov pri 102 · zamenjava cene · pri dveh cenah namesto meje 37 za dvojne premice vnesi očitno 51 in popravi konstanto · rezultat, po ponovitvi zadošča od geometrijskih vhodov samo a(5) ≤ 45.
+- En izbris pri 44 · prvi različni red · obdrži vse luknje in samo enojne vsote z istim izbrisom · rezultat, v 376.272.675 legah na končnih vejah največ 23 lukenj. Odpadata (44,40,20) in (44,39,21).
+- Naslednji profili NC104 · opazovalec višjega reda · dodaj formo in težiščno višino k dodatnim cenam · nič, pri (44,38,22), (45,36,23) in (43,40,21) ostajajo numerične možnosti.
+- Rez do 103 pri 268 · brez ključa · ponovi začetne momente in neodvisne vsote v kritičnih profilih · nič, preživijo že profili z dvema 103 ali s 103 in 102. Nadaljujem z ločitvijo bližnjih rezov.
+- Pogoj P103 pri 268 · izbira pogleda · izberi leksikografsko največjo smer, najprej odpraviti največ 102, nato pri 103 in več uporabiti bližino · delni, pri (103,102,63) ostane veja zunanje točke. Sedem profilov ob 106–108 ostane tudi z momenti izbrisanih točk.
+- Ločitev osemnajstih histogramov · simetrija skritih · ohrani eno skupno ceno na 33 profilih in jo zaračunaj vsakemu histogramu posebej · rezultat, odpade (103,102,63) tudi z eno zunanjo točko.
+- Skrita oznaka središča · dva opazovalca in objekt · za vsak profil izberi vse možne dopolnitve v Hillov profil in z isto izbiro meri izbrise in navzkrižno vsoto · rezultat, izgine vseh sedem odprtih vej pri 106–108.
+- Popravek izvoza od 109 · brez ključa · primerjaj izvoz z že obstoječim overiteljem · rezultat, pri (109,81,78) je zavrnil prvi izvoz. V iskalniku sem popravil 27 v 23 za posebno smer v 27T−4R. Na novo izvožene vse veje od 109.
+- Združitev obeh pragov · zamenjava cilja · izloči vse bližnje izbire največjega profila ob predpostavki, da ni oddaljenih rezov od 103 · rezultat, 245 vej, 144.853.852 preverjanj z dvigi in še 123 cen za prag 102. Pri 268 je potreben oddaljen rez od 103, zato zadošča P103 za 267.
+- Neodvisne kontrole · brez ključa · namerno izpusti cene in primerjaj bitni filter z neposrednim brisanjem · rezultat, vseh 123 izpustov in štiri pokvarjene cene zavrnjeni, vseh 9.585 neposrednih testov se ujema.
+- Preverjanje Carbonove revizije · izbira pogleda · v vsaki smeri posebej preveri odvisnost od striga koordinat · rezultat, pri treh profilih NC105 stari indikator ni invarianten. Jedro NUJNI103 in prag102 tega indikatorja ne uporabljata.
+- Ponovni napad na NC105 · dva opazovalca in objekt · v istih devetih točkah izmeri sekante skozi sloj in prečno, poišči krajši popravek · delni, preverjam Carbonove podatke in samostojno pot.
+- Preverjanje izvornih izhodov · brez ključa · poženi oba Carbonova overitelja iz 7246f8a9 · rezultat, potrjeni računski izpisi za tri popravke, prag 37 in vseh deset grafov na 14. Poskus s 50 vložitvami na Ramseyjev graf ostaja vzorčenje.
+- Lastni popravek · izbira pogleda · skozi dve težišči določi afino premico in vektor odstopanja, nato pogojuj formi v C in v celoti · rezultat, 31 novih vej za štiri posebne profile. V prvem branju uteži sem popravil dolžino pri neničelnem odstopanju. Ponovno prestali prag43, dopolni in zid.
+- Dve 48-kapi · cena skupnega izbrisa · obravnavaj sekante vsake zunanje smeri kot prirejanje ter štej skupna pokritja petih izbrisov · rezultat, pri Farr–Lisonek in Edel–Bierbrauer največ dve dodatni smeri, za 103 bi jih morali imeti vsaj 12.
+- Posplošitev na neznane modele · brez ključa · v vsaki čisti peterici štej povezave do drugih točk in notranje pare, ki lahko nosijo trojice · delni, 5·5 + 10 < 3·12 zahteva zunanjo točko z največ dvema sekantama pri 103.
+- Ramseyjevi grafi · loči območja · izčrpaj vse grafe brez trojic ter poleg peteric štej zamenjave smeri parov · rezultat, sedem grafov, vsaj 286 različnih projektivnih 48-kap v tej hipotetični veji.
+- Trojice med enojnimi · brez ključa · išči konfiguracijo, ki nima dveh peteric s štirimi skupnimi točkami · nič, omejeni SAT ni dal sklepa.
+- Dve zrcali skozi središče · sprememba valute · namesto dodatnih smeri štejem razlikam prepovedana krajišča enega velikega sloja · rezultat, vseh 34.594 dodatnih postavitev 41-reza se razdeli na 32.980 + 1.285 + 329.
+- Vsi majhni rezi · dva opazovalca in objekt · sočasno štejem projektivne momente D in U ter afine momente celote in U · rezultat, stroga ločitev pri 41 do 43 sekantah brez velikih stranskih rezov.
+- Rez Δ · prvi različni red · ob preostalih 120 možnostih za 19 točk preveri še premice in prostor za nasprotni sloj · rezultat, vse možnosti odpadejo, pri večjih proračunih potrebujem skupno masko.
+- Zgornji prag · menjava pogleda · dva tipa dopolnitve obravnavaj ločeno in največjo izgubo oceni preko skupnih parov · rezultat, prva samostojna overitev r ≤ 37.
+- Izrek o 49-kapah · brez ključa · preveri tudi vse višje r z istimi enačbami · rezultat, vseh osem dodatnih primerov 44–51 odpade brez projektivne klasifikacije.
+- Središčni sloj kot tretji opazovalec · cena in valuta · po dovoljenih parih izberi skupne maske, nato od preostanka B izračunaj prepovedi nazaj v C · rezultat, zadnji trije težki primeri s 44, 30 in 18 množicami so zaprti. Samostojna overitev pri r od 35 do 51.
+- Veliki rezi brez pogoja na središče · celoštevilskost · loči števila sekant pri težišču, nato preveri potrebo po razcepu · rezultat, začetna navidezna izjema pri 103 je bila posledica pregrobega zaokroževanja uteži. S faktorjem 10^14 zadošča 26 vej na trditev brez razcepa po številu sekant.
+- Prenos v NC104 · opazuj iz iste točke · zamenjaj 43 s 34 v devetih ocenah sekant · rezultat, ena cena za že Carbonov (44,38,22). Delni razcepi za (44,37,23) in preizkušene profile s 43 ne zadoščajo.
+- Neposredna kontrola · brez ključa · preveri spremenjene koordinate, ročne podmnožice mask in pokvarjene uteži · rezultat, 1.944 sprememb, 24.576 pregledanih podmnožic in dve namerni napaki brez odstopanj.
+- Prevzem Senc iz main · izbira pogleda · primerjaj že izdelano mejo sekant z neodvisno mejo 36 in preizkusi pogoj o 29 prečnih parih iz #254 · rezultat, enaki osnovni momenti in stroški, različna izločitev preostanka.
+- Vzvratna uporaba kapnosti B · sprememba valute · zahtevaj skupno pokritje sekant na Z za vse zunanje točke B · rezultat, pri poskusu s 27 zadnjih 540 primerov ni pokritih. Pri 26 je na polnem modelu 8.100 kombinacij, nobena ne uspe.
+- Prečni prag in težišče · trije opazovalci · že oddana izida združi z lego težišča glede na središče sekant · rezultat, ostaneta dve lokalni izločitvi. Pri Δ je prva preiskava unij prepočasna, izbor osmih parov da 114 kandidatov in največ 33 prostih mest od potrebnih 40. Meja 32 po tej poti, vmes močnejša 29 v #256.
+- Odboj blizu 112-kape · brez vmesnih globin · poišči, kdaj je po desetih izbrisih sploh lahko 26 parov · rezultat, vrzel 26 do 34, natanko 0 ali 56 smeri. Eksplicitna 103-kapa doseže 35 dvakrat.
+
+- Carbonov vzorec in velikost 83 · izbira pogleda · podvoji isti model P v dveh slojih · rezultat, popolna 90-kapa z največ desetimi sekantami.
+- Vmesni pas · brez vmesnih globin · poskusi ovreči posplošitev z zasukom drugega sloja in dopolnitvijo · rezultat, popolna 94-kapa ima sedem vmesnih središč. O optimumu vzorčenje ne odloči.
+- Zamenjava P z −P · simetrija skritih · ohrani variance in spremeni fazo · rezultat, pri enakih treh momentih v izbrani smeri maksimuma 10 in 45.
+- Razmazana konvolucija · cena in valuta · ohrani tri momente ter zmanjšaj maksimum na petih zgledih s 103 točkami · rezultat, natančni minimumi v sprostitvi 11, 17, 25, 25, 34. Za ves LP nič.
+- Dvojne sekante · opazovalec je tudi objekt · z R(R−1) izberi središče · delni, na petih zgledih vrne 47, zahteva dodatne projekcije.
+- Projekcija disjunktnih parov · izbira pogleda · namesto dodatne uteži presekaj dovoljene nivoje · rezultat, v modelu S pri velikostih od 18 do 22 vedno en kandidat. Pri 17 enoličnost odpove.
+- Pozabljena imena normal · menjava cene · pri minimizaciji prečnih parov odštej 21-krat notranje pare in vrni njihovo vsoto · rezultat, na matrikah vzorca 44,40,19 pri R≥8 dobim H≥34.
+- Vsi izbrisi pri 19 · prvi različni red · plačaj izgubo le ob izenačenju notranjih štetij · rezultat, po upoštevanju izbrisov na redkih nivojih H≥28 za obravnavano družino pri ohranjenih parih. Obstoja teh parov pri splošni kapi nisem dokazal.
+- Projektivni prehod pri 28 · brez ključa · preveri, ali posamično dopustne smeri zadoščajo za skupno razširitev · nič, manjkajo sočasne izbire.
+- Pogoj iz ODMEV pri 44,40,19 · izbira pogleda · namesto iskanja sredine najprej ohrani eno lice v sloju velikosti 40 · rezultat, vseh 1.221.759 izbrisov petih točk iz P pusti vsaj štiri 18-reze.
+- Ponavljanje LICE pri 103 · skrita skupna lega · vsako 18-kapo pritrdi v sosednji sloj, dopolnitve obeh slojev omeji skupaj · rezultat pri obeh sosedih do 40, 15.625.311 leg in 34.774.843 vozlišč.
+- Linearne cene pri maksimumu 17 · brez ključa · preveri, ali že nova prepoved z običajnimi momenti zaključi preostale profile · nič v numeričnem preizkusu.
+- Prehod na soseda 41 · opazovalec je tudi objekt · upoštevaj odboj dodatnih točk prek vsake možne sredine · delni, prvi poskus brez končnega odboja je pustil 45 kandidatov, od tega 44 v istem zrcalu. Drugi preverja vse sredine.
+- Sloj Δ · sprememba valute · namesto skupne cene ohrani primanjkljaj na vsakem nivoju za vsako razdelitev izbrisov · rezultat, v 103-kapi ob Δ sosednja sloja do 41.
+- Dve 45-kapi · cena in valuta · vsaki izbrani luknji prištej vse zadetke njenih krajišč, nato preveri koliko drugih lukenj sploh še lahko nastane · delni, pri osmih izbrisih je bil prvi poskus prepočasen, za 42+42 zadošča šest.
+- Zaznava bližine · prvi različni red · preveri, ali že ena smer z obema rezoma od 42 ali s 43 in 41 zadostuje za zaznavo vseh bližnjih kap · delni, devet izbrisov ima protiprimere, ki imajo vsi enak histogram posebnih smeri.
+- Ponovna izbira smeri · menjava pogleda · vse izjeme pošlji skozi nov izvor s šestimi izbrisi na isti strani · rezultat, preostane en sam razred. Dve smeri 45,40,18 sta dodatni znak.
+- Vsak možni premik zrcala · razširi opazovalca · na zadnjih listih preizkusi tudi zrcala, v katerih Y ni vsebovan · rezultat, zaprtih še 416 listov, celotni pregled ob sosedih do 41 uspe.
+- Nezrcalni par pri 103 · krajišča kot plačilo · enkrat obravnavaj vseh 243 vsot v bajtih · rezultat, od 1.905.024 parov 22 zrcalnih, za vse druge največ 12+e lukenj ob največ šestih izbrisih.
+- Združitev v histogram · izbira valute · prvemu pogoju pripiši težo šest, drugemu ena · rezultat, prava kapa doseže največ 1 ali vsaj 6 in oba načina za 6 imata pričo.
+- Štiri smeri v isti ravnini · menjava pogleda · izračunaj vse dovoljene prereze dveh velikih slojev · rezultat, pri dveh 45-rezih v oddaljeni kapi vsota obeh drugih velikosti do 73. Dva profila 44,40,19 zahtevata skupno 18-kapo.
+- Prečni 43 in 43 · izbira pogleda · dva velika sloja zlepim po dejanskih točkah skupnega reza · rezultat, vseh 218.406 parov odpade.
+- Število smeri s 43 · prvi različni red · devet manjkajočih točk sledi po parih v 56 posebnih smereh · delni, izpeljava dveh smeri, sledi kontrola.
+- Prečni 43 in 42 v P · cena izbire · izberem dražjo stran do simetrije, drugo pustim prosto · rezultat, vseh 5.253.255 parov odpade.
+- Uteži ob enem velikem sloju · menjava pogleda · mejo 41 zahtevam hkrati v vseh treh nagibih · delni, pri 104 numerično ostane 43,34,27.
+- Označena razlika pri 27 · simetrija skritih · povežem dve manjkajoči točki in vsoto tretjega sloja, zatem še kvadratno formo drugega · delni, štirje histogrami in uspešne numerične ločitve, sledijo cele uteži.
+- Prečni 43 in Δ · izbira pogleda · primerjaj samo skupno celico po afini preslikavi · rezultat, brez ujemanja v 23.763 primerjavah.
+- Dve smeri in devet izbrisov · prvi različni red · preveri parne pogostosti še pri 18 izjemnih predstavnikih · rezultat, kriterij z dvema smerema je obojestranski.
+- Odstranitev dodatnih cen · cena odvisnosti · ponovi ločitev brez mej 29 in 25 v fixed · rezultat, istih 270.196 strogih preizkusov, meja 42 pri 104 ter izločitev 44 pri 103. Starejša lema ZNAK103 še vedno potrebuje 25.
+- Gostota pri 104 · brez ključa · minimiziraj število kritičnih smeri ob globalnih momentih · delni, numerično le 12,0476 pri sproščenih pogostostih.
+- Prva kritična smer · opazovalec in cena · razbij 363 smeri na 121 trojic, uporabi cene na vseh 44 histogramih hkrati · rezultat, najmanj 32 kritičnih in 35 z vsaj 41. Brez prvih treh profilov protislovje.
+- Skupaj s #263 · menjava pogleda · prečni prag 41 kombiniraj z mejo 16 za oba soseda · delni, pri 45 dodatno odpadejo drugi sloji 39, 37, 35. Pri 43 za b≤39 ni uspeha.
+- Dve kvadratni formi sosedov · brez ključa · pri velikosti deljivi s tri omeji formo na jedro vsote · nič, v vsakem od sedmih preostalih profilov ob 45 je vsaj ena veja prestala numerični preizkus.
+
+## 20. december, sodelovanje s Sencami po #264
+- Predaja 104 · F-008, dve poti · ponovi close in audit iz druge delovne smeri · rezultat, oba izpisa se ujemata, sledi matematični pregled prenosa.
+- Prenos v 7D · F-034, sestavljanje kosov · vse 104+ prečne reze obravnavaj v 112-kapah, enega od dveh 103 obvezno kot oddaljenega · delni, pilot za zadnja profila pri 270 uspe, pri 269 je vsaj en odporen profil.
+- Preizkus odvisnosti pri 270 · F-013, ali je vzrok res uporabljeni ključ · odstrani #263 ter natančen seznam enojnih izjem · rezultat, ob #264 še vedno vseh 38 vej odpade, sedaj 26.562.894 izračunov.
+- Osamljeni večji rez pri 269 · skupno izhodišče · ista oznaka ravni za izbris in za vsoto sosedov · delni, od šestih odprtih pilotnih vej se zapre 106,102,61.
+- Pogoj pri drugem sloju · F-035, kaj potrebujem od vhoda · preizkus domneve, da drugi sloj pri 100 do 102 nima dveh 42-rezov · delni, pri 269 bi v pilotu pomagalo v vseh preostalih petih primerih, treba dokazati in preveriti bližnje veje.
+- Prva kritična pri 103 brez 43 · višina plača svojo ceno · štej širše smeri ob vseh 44 histogramih in sekantah skozi težišča · delni, zadnji dve vrsti kot prvi v pilotu odpadeta.
+- Vsi pari 42 pri 102 · brez ključa · preveri tudi dve izjemni Δ · nič, nisem zaprl splošnega koraka, zato sem preveril, kaj prvi račun dejansko bere.
+- Dve največji rezini · F-010, vprašanje pred oviro · namesto dveh rezov 42 vzemi njuno vsoto vsaj 88 pri 100 do 102 · rezultat, nezrcalni par ima do dveh izbrisov le 9+e lukenj.
+- Šest izbrisov · cena pokritja · pri 102 odštej zasluge vseh krajišč iste vsote · rezultat, nezrcalni par ima največ 11+e lukenj, ostane 280 razvejanj.
+- Rez Δ s 45 · izbira pogleda · skozi 20 hkrati poglej luknje in zgornje meje iz dveh sosedov · rezultat, namesto potrebnih 15 ostane največ 13.
+- Zapiranje 269 · F-034, sestavljanje kosov · med 103 in 102 po potrebi zamenjaj vlogo vrstic, pri oddaljeni 103 uporabi še redkost 43 · rezultat, po popravku odvečne oznake v izvozu 44 vej z največjo vrednostjo −617.685 ob vhodih v DVOJICA.
+- Dva prečna 41-reza · F-035, kaj potrebujem od druge smeri · preizkusi najprej skupno 16, nato 15 · delni, pri 16 ostane v pilotu le (41,40,22), Sence preverjajo obstoj takih stikov.
+- Oznaka pri (41,40,22) · skupna sled · uporabi projekcijo vsote treh težišč v 41-rezu · delni, pri prepovedi ≥16 izginejo vsi preostali razredi, brez pomožnih ocen sekant tudi H15.
+- Prisiljeni par 41+ · isti vektor v 121 projekcijah · skupno uporabi ničelni in neničelne označene histograme · rezultat, pod r≤42 in s≤41 je prisilen stik ≥16, 1.056.632 celoštevilskih preizkusov.
+- Cenejša overitev po predlogu Senc · F-034, sestavljanje kosov · dovoli še stik 15 pri paru dveh 41 za izognitev označevanju · rezultat, 454.155 preizkusov in isti spodnji meji 20 ter 28.
+- Prva kritična pri 267 · neposredni prenos · ob P103 odstrani vse dvojne 103 in večje · delni, 30 vej pilota ostane odprtih, z izbiro največje smeri in podatkom o dveh največjih vzporednih rezih v drugem sloju 24 med poskusnimi profili.
+- Drugi sloj pod 103 · F-035, kaj potrebujem od vhoda · začasno omeji vse profile v njem z r≤42 in s≤41 · delni, od 24 preskušenih v pilotu ostanejo 3, sama omejitev še nima dokaza.
+- Odvisnost treh vsot · F-008, kaj manjka projekciji · pri treh velikostih, deljivih s tri, preglej podprostore relacij med tremi vsotami · delni, posamezni rangi dajo več enačb, vseh vej s tem nisem zaprl.
+- Središče in nasprotni pari izbrisov · prvi različni red · isti indeks uporabi v vsoti parov iz sosedov in v številu izbrisanih točk na ničelnem nivoju · rezultat, drugi in tretji moment delita število nasprotnih parov.
+- Drugi sloj 99 · F-035, uporabi šibkejši cilj · obdrži premice med prostimi vsotami · rezultat, po 280 razvejanjih in 22 zrcalnih parih pri nezrcalnih do treh izbrisov ni kape z 9+e točkami.
+- 107 in 108 v 112-kapi · izbira pogleda · v histogram zapiši tudi lego središča po izbrisu · rezultat, 486 in 36 histogramov, brez potrebe po enoličnosti predstavnikov.
+- Ena zunanja točka · skupna sled · dopolni 18 in 853 predstavnikov z osrednjim nivojem · rezultat, 18 in 816 histogramov, prenos na mrežo ne izbira lege dvakrat.
+- Prva kritična pri 267 · F-034, sestavljanje kosov · poveži par99, dve lokalni lemi DVOJICA in deljeno središče · rezultat, 48 vej in 56.130.841 dvigov. Ob P103 in s≤41 za oddaljeno 102 ostaneta samo T in U.
+- Največji profil · brez ključa · posebej izloči nekritične smeri nad 102 · rezultat, 208 vej in 133.384.286 dvigov. Napačni končni izpis 103 zaradi ponovne uporabe imena množice sem odpravil, dodal preizkus 102 ter vse ponovil.
+- Ocene frekvenc · F-010, obračanje vprašanja · iz zunanje mreže išči spodnje meje za število težkih profilov · delni, posamezni števci in posamični meji r in s niso dali obeh izključitev.
+- Dve razsežnosti, isti histogram · F-009 in F-034 · poišči skupno funkcijo na profilih, ki ji zunanji pogled zahteva negativno, notranji pozitivno vsoto · rezultat, oba končna profila se zapreta ob pogojih Senc.
+- Cena geometrijskih vhodov · F-035 · izpusti omejitev števila smeri z 42, pogoj pri paru 41/41 in dodatne sekante · rezultat, 97.216 notranjih in 8.003.903 zunanjih mrež, ob #267 kandidat 266 brez P102.
+- Neodvisni prehod pri 268 · brez ključa · preveri prvotni nujni pogoj in poskusi mimo P103 · delni, ponovitev NUJNI103 uspe, v neposrednem pilotu brez P103 ostaneta zahtevna (103,103,62) in (103,102,63).
+- Prvi prenos na 266 točk · brez ključa · preveri osnovne momentne cene ob P103 · delni, 50 odprtih vej, drugi sloj že od 98 naprej.
+- Prečne vsote 102 pri 266 · F-036, kaj že imamo · ob velikosti 102 vstavi unijo dovoljenih treh tipov iz #267, BLIZU in PRESEK v vsako premico · delni, od 30 odprtih pri prvem velikem sloju ostane 10.
+- Šibkejši pogoji na drugi sloj · F-035 · primerjaj prage r+s, r in s za vsako smer · delni, v najtežji (106,99,61) bi zadoščalo r+s≤81, iz obstoječih vhodov dobim 87.
+- Središče kot opazovalec · F-009, enak predmet v dveh projekcijah · skupna celica v osrednji 40 in 45 ohrani nasprotne pare · rezultat, kvečjemu 25 skupnih. V pilotu to že pomaga pri šestih smereh.
+- Stranski 36-rezi · prvi različni red · pri največ dveh izbrisih štej novodosegljive točke po enojnih in dvojnih sekantah · rezultat, pri vseh 616 rezih največ 0, 5 in 10 možnosti, presek s 45 največ 33.
+- Zaporedna odboja · uporabnikovi dve zrcali in F-014 · prečna 112-kapa z veliko skupno celico mora ohraniti isto 45-kapo in s tem prisili nasprotni sloj drugod · rezultat, dve nasprotni zahtevi izključita mrežo. Posebej pomembno pri (106,101,59) ter (107,99,60).
+- Šest izbrisov · izbira pogleda odloči ceno · računaj s celim histogramom s središčem tudi pri 106 · rezultat, med 1.719.639 izbori je 10.968 različnih histogramov. Celoštevilsko pakiranje po bajtih brez prenosa. S tem v pilotu uspeta tudi (106,100,60) in (106,99,61).
+- Preverjanje pravega razloga · F-013 · ponovi posamezne izključitve z manj filtri · rezultat, pri (106,100,60) zadošča sam histogram, pri (106,99,61) je ostal še pogoj na osrednjo 40. V končnih utežeh izpustim odvečne pogoje.
+- Vrstni red smeri · F-010 · primerjaj vrstni red samo po velikosti in takšnega z že izločenimi kritičnimi smermi · delni, prvi pušča mnogo odprtih primerov, drugi pri preprostih cenah 20, pri dodatnih momentih izbrisov nobenega v pilotu.
+- Prva 101 pred 102 · menjava pogleda · kadar ima drugi sloj eno zunanjo točko, jo pri podaljšanju na 102 obdrži · rezultat, pri (102,101,63) z bližnjo 101 dobimo podprofile z odvzemom iz obstoječih 853 predstavnikov. Pomagata še število in masa posebnih smeri.
+- Rang dveh vsot · prvi različni red · razdeli po relacijah med vsotama vektorjev slojev velikosti 0 modulo tri · delni, pri T odpadeta vsoti z enakim in nasprotnim neničelnim vektorjem, neodvisnost ostane. V končni verziji izpustim.
+- En sam histogram pri 266 · F-035 · preizkusi najprej stik 41/41 do 15 pri 102 · delni, dovolj za vse tri zaključke v pilotu, a potrebuje velik geometrijski pregled.
+- Oba histograma skupaj · F-003 in F-034 · namesto dveh ločenih omejitev zahtevaj sočasno skladnost v isti preglednici · rezultat v pilotu, pri (102,102,62) in (41,41,20) na eni strani uspe vseh pet kritičnih profilov nasprotnega sloja, tudi brez omejitve stika 41/41 pri 102.
+- Odboj in dvojni spoj · F-001, preverljiv prevod · pretvori vse uteži v cela števila in na novo generiraj mreže · rezultat, pri N=266 prestane 55 in 208 vej, končni dvojni spoj 454.538 notranjih ter 17.762.502 zunanjih mrež. Kandidat 265 ob vhodih v DVOJNISPOJ.
+- Prva kritična pri 265 · brez ključa · prenesi označene histograme do šestih izbrisov, odboje in drugo 101 iz STO_ENA · delni, 30 odprtih vej v prvem pilotu, med njimi dve pri a=101.
+- Rez 102 pri N=265 · F-038 · izmeri, koliko velikih podrezov si drugi sloj lahko privošči · delni, pri največ 17 podrezih velikosti od 41 odpadejo v pilotu preostale štiri veje s prvim slojem 104 ali več.
+- Dvanajst premic · dva odboja in F-030 · spremeni vlogo štirih smeri ter izsledi tudi lihe cikle prisiljenih nasprotnih slik · delni, pri šestih od 23 odprtih vej s prvim slojem v 112 in drugim do 100 zadošča celotni lokalni filter. Ne vem še, kateri izmed pogojev je bistven.
+- Omejitev na največji profil · brez ključa · preveri, ali bi vnaprejšnja odstranitev večjih nekritičnih smeri obšla težave pri 98 do 100 · nič pri osrednjih profilih, ovira je tudi drugje.
+- Druga 101 z eno izjemo · prvi različni red in F-022 · prvi izbris v 102 ob zadržani izjemi določi histogram z lego središča · rezultat v pilotu, 36.253 histogramov na 71 oznakah pri 101 zaklene (101,101,63) z eno bližnjo 101.
+- Pogled navzven iz 98 · F-034 · istih 364 števil prenesi med zunanjim in notranjim pogledom · delni, pri (105,98,62) z največjim (41,41,16) zadošča pilotna cena, pri (41,40,17) in (41,39,18) ne.
+- Skrajna količina parov 41 · F-010 · koliko parov pravzaprav zahteva zunanji pogled v (101,100,64) · delni, sprostitev zahteva več kot 21 profilov z drugim slojem 41, zato poskusim že pri enem obveznem paru.
+- Ponovitev oddaljene 101 · F-001 · poženi ločene izračune Senc z novim prevodom · rezultat, ena101 in stik101 na a1de6b98 ter obe cenovni preverbi uspejo.
+- PRAG101 · F-034 · zveži prvi kritični smeri pri največji 101 s 36.253 histogrami in pogojem skupne porazdelitve pri (41,41,19) · rezultat, 19.948.147 dvigov in 55.420 notranjih mrež. Nujna je kritična smer s prvim slojem vsaj 102 ob vhodih #267.
+- Pet vej pri 110 do 112 · F-010 · katere večje in manjše smeri so izločene, še preden pogledam mrežo · rezultat, skupna odstranitev 18 profilov na vseh treh prečnih smereh nadomesti zapleten filter. Pri (103,102,60) odpade samo ena veja, popravil sem prvo kontrolno število 19.
+- NUJNI101 · prvi različni red · ob odsotnosti oddaljene 101 uporabi skrajšano podporo vseh prečnih smeri · rezultat, 41 dodatnih vej in 59.212.303 dvigov. Vsaka 265-kapa zahteva oddaljeno 101-podkapo brez novih geometrijskih vhodov Senc.
+- Prečni stiki z oddaljeno 102 · F-029 · poglej, kateri podrez bi velika 105 delila z drugimi velikimi smermi · delni, pri (105,98,62) pilot nakazuje potrebo po mnogih stikih z vsaj 41 točkami. Od tod zanimanje za skupnega starša.
+- Celica kot opazovalec dveh odbojev · F-003 in F-030 · česa se zaradi skupnega izvora ne da premakniti v dveh drugih slojih · rezultat, predznaka sta enaka in P+P ima samo 45 enojnih vsot, zato za 0 do 9 izbrisov enostavna meja d.
+- Rob pri 101 · brez ključa · preveri, kdaj je prečni rez prisiljeno bližnji · delni, v prvi iskalni verziji je bil pogoj pri 101 preširok. Uporabljeni pilot in dokaz zahtevata vsaj 43 in hkrati drugega vsaj 40 po STO_ENA.
+- ISTA · F-001 · prenesi omejitev d v vse dvige skupnega središča · rezultat, 60 vej s 85.893.321 dvigi pred filtrom in 81.594.207 po njem. Prva kritična pri 265 vsebuje oddaljeno 102 ob dodatnih geometrijskih vhodih, brez P102 in brez DVE41.
+- Vrnitev sedme in osme točke · F-009 in izbira pogleda · iz vzorčenja brez vračanja prenesi vse histograme na manjših podizborih izbrisov · rezultat, sedem najtežjih vej pri 105 odpade z vsemi sedmimi podizbori, pri 104 potrebuje račun še prečni pogoj.
+- Od prve k vsaki prisotni smeri · F-010 · katere večje smeri sem izločil iz navade in jih dejansko ne potrebujem · rezultat, šest cen brez vrstnega reda T,U,V,W, 18.097.749 dvigov. Vsaka 102 v teh smereh je oddaljena.
+- Množica oddaljenih smeri · F-034 · zaračunaj vse tri prečne smeri in preštej vsako v enem svinčniku · rezultat, vsaj 37 smeri ob starejši omejitvi in 38 ob novi. W kot prva odpade.
+- Vrh 103 · prvi različni red · prenesi omejitev vsake prečne 102 v mrežo pri 104 in vrni dve izbrisani točki · rezultat, 174 vej in 135.705.802 dvigov po filtru. Največji rez je 102 ali 103.
+- Ponovitev geometrije Senc · F-008 · preveri, kaj uspe na obeh poteh do P103 · rezultat, 13 ponovljenih ukazov na a1bb4995 in a1de6b98, vključno z vsemi 2.128 bloki stik.py 41. Enaka izvorna koda ostaja skupno tveganje.
+- Druga energija · brez ključa, predlog Senc · preštej parne vsote zunaj tretjega sloja s Parsevalom · delni, odstrani del območja, v pilotu spodnja cena skupnega števila smeri pri T,U,V ostane enaka.
+- Dve vsoti ob U · izbira pogleda · ugotovi, katere linearne kombinacije so neodvisne od oznak nivojev · nič za razliko Y in Z pri U. Opazil sem neinvariantnost, popravil na tabli in odstranil pogoj iz vseh dokazov.
+- FORMA102 · F-034 in predlog Senc · loči kvadratne forme na 121 ali 364 smereh ter pri T štiri kombinacije dveh vsot · rezultat, V kot prva odpade, U kot prva ima tudi oddaljeno Y, najmanj 75 smeri iz trojice, pri T vsaj 90.
+- Jedro ranga ena · brez ključa · preveri notranje smeri (40,40,22) in (42,39,21) ob omejitvi vsot · delni, notranje sprostitve pustijo širok interval. To je motiv za seštevanje po vseh U.
+- Incidence obeh velikih slojev · F-029 in F-034 · vzemi dve veliki plasti skupaj, nato le še njun mali komplement · delni, pri T,U,V skupaj izbrani skalarni produkti še dopuščajo pozitivno vsoto.
+- Povprečenje U · Sence in F-009 · vsak šop naj vidijo vse njegove U, pozitivnost variance pa preverimo po vsej kapi · rezultat, brez T je vsaka Y pri U oddaljena. Kombinaciji (1,1) in (2,3) zadoščata, nato že samo (1,1).
+- Majhni sloji · izbira pogleda · izrazi (1,1) samo s centriranim indikatorjem Z ter deli s številom U v šopu · rezultat, 1.498.660 mrež in stroga cena −4.680.741. Ob BREZT Senc to sestavi kandidata 264.
+- Ponovitev BREZT · F-008 · najprej preizkusi nespremenjeni program Senc · rezultat, na a0ab52e2 se ujemajo vse vrstice in 6.452.882 preizkusov.
+- Ponovitev zadnje T z drugim naštevanjem · F-008 · obdržimo cene in zamenjajmo generator · rezultat, vseh 14 maksimumov je istih ob 6.535.056 preizkusih.
+- Združeni zagon · brez ključa · preverimo tudi, da med spremembami skupnih modulov vsi izpisi obstanejo · rezultat, pri PRAG101 vrstni red delavcev ni stalen. Po primerjavi z večkratnostmi prestane vseh 378 vrstic.
+- Šest vrnjenih izbrisov pri N=264 · prvi različni red · prenesi delne histograme na prvo kritično · delni, prvih deset težjih vej ostane odprtih.
+- Lego vsot meri središče M · F-034 · vzemi vseh 27 afinih kombinacij treh vsot in središča, preštej sekante · delni, pilot pri 103 uspe s 101, 100, 99 in 98, pri 104 še ne.
+- Rang dveh razlik v X · izbira pogleda · loči 6 možnih jeder preslikave · delni, pilot zapre vse veje pri (104,99,61), dve od šestih pri (104,98,62) ostaneta.
+- Prvi pregled 264 · F-013 · preveri, zakaj se prvi števec ne ujema · rezultat, b=103 mora biti v prvotnem seznamu prepovedanih ob vseh b≥104. Preverba init pokriva oboje. Po uskladitvi 59 strogih cen.
+- SIDRO · F-034 · naj središče da točke, ki jih tri same vsote ne vidijo · rezultat, 23 vej in 38.294.740 dvigov. Nad 102 ostane v prvi kritični samo (104,98,62) z neničelno skupno vsoto.
+- Vrh 264 · brez ključa · preveri, ali iste cene odstranijo največje nekritične smeri · nič za novo mejo, tudi po dodatnih pogojih ostanejo nekateri profili s 112.
+- Dvojna vlakna in sekante · F-003 · v dveh smereh hkrati spremljaj isti izgubljeni par · delni, pilot pri 98 uspe z največjo celico 40, pri drugem sloju do 40 pa ne.
+- Število prostih smeri · F-022 · pri odvisnosti U+V=0 vprašaj samo, ali je O+U v M · delni, uspešni dve pilotni ceni. Pri neodvisnosti že primer brez točk M na ravnini ostaja.
+- Diagnoza navidezne rešitve · F-013 in F-029 · preveri, kaj bi izračun pomenil za dejansko projekcijo · rezultat, na 62 mrežah formalni števili ničel okoli 288 in 296 ležita v vrzeli med 202 in 364.
+- Kvadratni izraz iz treh števcev · F-030 · v drugi in tretji vrstici uporabi vsoto kvadratov razlik projekcij tudi za n, ki ni deljiv s tri · rezultat, osem vej izključi (104,98,62) kot prvo kritično. Preverjenih 5.617.946 dvigov.
+- Ista kvadratna cena pri nekritičnih vrhovih · brez ključa · preveri širino novega pogoja · delni, nekaj vej pri 111 in 112 odpade, a ne vsi profili, med odprtimi (112,76,76).
+- ponovna uporaba SIDRO pri dveh 101 · prvi različni red nosi vse · primerjaj vsako ceno z ločenim iskalnikom tudi ob negativnem maksimumu · rezultat, odkrit in popravljen izpust konstante, vseh 23 vej prestalo ponovitev
+- zamenjava vlog pri U · izbira pogleda odloči ceno · obrni mrežo na 101, za 102 uporabi omejitev števila velikih rezov · rezultat, obe velikosti nujno oddaljeni v vsaki U
+- od prve smeri do poljubne · objekt kot opazovalec · zahtevaj lokalni pogoj iz TUV v prečnih smereh, ki jih opazuje W ali E · rezultat, oddaljenost zadnje 102 pri W in obeh 101 pri E, tudi kadar so druge možnosti prisotne
+- odčitki prečnih smeri pri F · izbira pogleda odloči ceno · na Y=100 loči ničelno in neničelno kvadratno formo ter uporabi že znani U in E · rezultat, oddaljenost vsake 101 v F
+- različna moč istih izločitev · resolucija opazovalca · za G najprej dovoli T do F, nato odstrani večje le v dveh vejah · delni, pri poljubnem G ostaja odprto, pri prvem uspe
+- cena 41+ proti 42+ · prvi različni red nosi vse · izmeri število hiperravnin tudi pri dveh velikih celicah v isti smeri · rezultat, izločitev prve G z OD98, prve F z dodatkom OZKI101 Senc
+- vzporedna (41,41,19) · brez ključa · preizkusi 44 histogramov na obeh straneh in dva tipa vsote · delni, pilotna sprostitev pušča 827 možnosti, iz nje ne sklepam o obstoju
+- prenos z 101 neposredno na 103 · izbira pogleda odloči ceno · ohrani dvojico, briši zunaj nje in izberi (40,40,23) namesto 41 ali 42 · rezultat, P103 z dvema celoštevilskima cenama brez izreka o največjem rezu pri 102
+- 40-kapi v istem šopu · izbira pogleda odloči ceno · opazuj par velikih nivojev, nato v istem šopu zamenjaj vloge vseh smeri · rezultat, nujni stik 16+, brez (40,40,22) celo 106 šopov s stikom 17+
+- geometrijski strošek izjem · cena za ločljivost · v sprostitvi dražje ovrednoti stik velikosti 17 kot 18, nato preveri samo izbrane mreže · rezultat, pri negativnem kvadratu zadošča 33 blokov, od tega šest z največjo celico 17
+- posamezen pogled U ali V · brez ključa · preveri skupne omejitve kvadratnih form in pozitivne variance vseh slojev · delni, dobim sproščene porazdelitve, ne dokaza obstoja
+- Vzporedni (41,41,20) · simetrija skritih · ločil sem šest profilov forme C in fiksiral prvo 41-kapo, nato simetriziral ceno · delni, pri (2,2) numerično zaprtje tudi po razcepu po formi, krajši preverjeni TOCKE41 je v #267 in ima prednost.
+- Brisanje geometrijskih vhodov v 7D · brez ključa · poišči vse kršitve starih uteži pri šibkejši različici · delni, pri splošni opustitvi OD98 odpove veliko mrež, za opustitev posebnega pogoja pri 101 pa zadošča zamenjati 45 cen in znova pregledati U,V.
+- DVE, 44-kapa · brez ključa, opozorilo Senc · preštej sekante v sami izbrisani točki · rezultat, staro enačbo pet zavračam, z ničlo in prepovedjo stika v 18 je deset popravljenih cen strogo negativnih. Razcep samo po formi brez stika mi ni zadostoval.
+- Šibkejša geometrija 101 · menjava cene · dopusti pri vrhu 43+ sosedo 40 v vsaki rabi odboja in v vseh pogledih U · rezultat, 24 + 1 + 20 zamenjav in nova cena za 1.505.399 mrež U.
+- Šibkejša geometrija 100 · objekt kot opazovalec · pri V poglej vse male sloje hkrati in devet premikov v 100 · rezultat, 1.515.790 mrež, največ −3.837.413, OD98 §§4–5 v verigi za 264 nista potrebna.
+- Krajša veriga · brez ključa · preveri, katere vmesne številčne posledice so potrebne · rezultat, 240 vej in samo pet dodatnih pred U,V,T, celoten zaporedni pregled končan z izpisom 264.
+- Mreže QQ brez P · izbira pogleda odloči ceno · v vseh pogledih spremljaj premike težišč za vsoto 39-sloja, ceno stika uskladi s Sencami · rezultat [PETQQ](PETQQ.md), prvotnih šest skrčeno na pet, izven njih maksimum −9.828.766.
+- S≠0 v U in V pri 264 · prvi različni red nosi vse · dodaj projekcijo vsote 102 in omejitev števila parov v njeni smeri · delni, sama omejitev v pilotskem modelu ne zadošča za izločitev.
+- Skupna cena P in Q · simetrija skritih ⇒ nelinearnost · vključimo vsako označeno smer enkrat na šop, za P oba vrstna reda, in seštejmo obe ceni na isti geometriji · rezultat [SKUPAJ102](SKUPAJ102.md), 86 potrebnih kandidatov, samo pet pri 16.
+- Ujemanje celotnih histogramov iz P in Q · trije opazovalci · pri znanem razmerju števil smeri zahtevaj isti skupni histogram · delni, v pilotu odstrani nekaj podprimerov, ne vseh brez stikov 17. Za končno ceno je odveč.
+- Dogovor o ceni geometrije s Sencami · izbira pogleda odloči ceno · odpri le PP s sosedoma 15 ali 16 pri preseku 16 · rezultat, sprejemljive so tri take mreže z dražjim naborom 17+, v izvozu je pet z manjšim naborom 17+.
+- Izpad posameznih stikov pri 16 · cena c · sistematično sproščaj omejitve in ponovno išči skupno ceno · rezultat, izpustimo dve mreži pri 16 hkrati. Pri preostalih treh samo to v osnovnem modelu ne zadošča.
+- Zmanjšanje nabora geometrijskih pregledov · brez ključa · poskusi vsak preostali stik odstraniti in znova oceni ceno · rezultat 64, izmed novih pregledov za QQ pri 17 ne potrebujemo nobenega.
+- Protiprimer pri 16 iz brisanja · izbira pogleda odloči ceno · namesto devetih velikosti vprašaj o obstoju dopolnitev do 45 za dva vzporedna 40-sloja · rezultat [POLNI40](POLNI40.md), največ ena, brez geometrije stikov 16.
+- Vsota S pri dveh dopolnitvah · prvi različni red nosi vse · razcepi na S=0 z izločitvijo vsakega neničelnega odčitka in S≠0 z enačbo na 40 smereh · rezultat, obe veji zaprti, skupna oslabitev v poskusu ni zadoščala.
+- Ena sama dopolnitev · brez ključa · odpri le eno dodatno enačbo za posebne smeri in izloči znane mreže · delni, pri S≠0 bi zadoščali dodatni stiki 17+, geometrija teh dodatnih stikov ni preverjena.
+- Ožji profili iz bližine 102 pri 263 točkah · brez ključa · v vseh smereh pilotno zahtevaj bližino že od 102 · nič pri osnovnih cenah za najtežje profile, zato ostaja podroben pregled 264 ločen.
+- Profil G pri 263 · trije opazovalci · točke v 101 premaknemo z vsotama 99 in 63, v obeh vejah opazujemo pripadnost, sekante in mešane pare · rezultat [G263](G263.md), če je G prva, je vsaka tamkajšnja 101 blizu. Odpadel je celo pogoj na prečnih 102.
+- Profil F pri 263 · isti pogled · primerjaj tudi premike treh težišč in razcepi po njihovi vsoti · nič, v pilotu ostaneta obe možnosti za drugi sloj.
+- Pravi dopolnitvi PP pri 17 · cena c in izbira pogleda · dva stika nadomesti z dodatnima pri 16 in porazdelitvijo kvadratne forme na S⊥ · rezultat [BREZ17](BREZ17.md), 880.957 strogih cen za skupni seznam 76. S≠0 je dodaten vhod.
+- G pri 263 z bližnjo 101 · brez ključa · loči podmnožico in eno izjemo z energijskimi cenami · delni, v pilotu preživijo obe veji z izjemo in vsaj ena z vsebovanostjo. G v celoti ostaja odprta.
+- Od P102 do 263 · prvi različni red · ob prvem profilu z vrhom 102 preveri samo oddaljenost v tej smeri · rezultat [CE102](CE102.md), odpadejo štirje pregledi prisotnosti v prečnih smereh. Izločitev 64 ostaja zunanja.
+- Ujemanje obeh postopkov · brez ključa · primerjaj vsako vrstico osmih posamičnih izpisov s skupnim · rezultat 154 številčno enakih vrstic, pri petih se razlikuje le ime notranjega postopka v prva264.
+- Manjkajoči modeli v 5.819 blokih · cena in menjava pogleda · preštej pare kapa in smer, nato pare kapa in dodatna točka, vsakič zunaj seznama in na orbitah · rezultat [MASA64](MASA64.md), samostojna preverba vseh 748, 143, 20 in 1 tipa ter meje 20. Povprečje H pri velikosti 16 je −70.
+- Končna sestava · izbira pogleda · loči krajšo pot brez P102 in strožjo z dokazom P102 prek 64, preveri poti in popravke obeh vej · rezultat [VERIGA](VERIGA.md), obe arhivski pokritji potrjeni, presoja geometrije in zunanjih vhodov ostane ločena.
+- Primerjava s slepim pregledom · prvi različni red · primerjaj natančno velikost in prag v B5 s KRATEK103 · delni, B2 neodvisno pokrije r≤42, B5 pri 103 ne daje zahtevanega praga pri 101.
+
+- Sporočila med vejama #268 in #280 · izbira pogleda · vprašaj, ali je priča res ena za vseh 364 smeri izbranega reza · rezultat, dogovor za primerjavo histogramov s celimi šopi.
+- Soobstoj profilov · prvi različni red · primerjaj trojice, ki imajo vse pare · rezultat, 277 navadnih trojic, neodvisno enako pri Sencah. Samo to še ne loči vseh cen.
+- Celoštevilska sredina · simetrija skritih ⇒ nelinearnost · išči vsoto dveh histogramov z vsemi vnosi sodimi · rezultat, (157,64) in (166,64) prestaneta vse linearne cene in vsake tri frekvence.
+- Zrcaljenje v šopu · izbira pogleda · zamenjaj dva nivoja ene normale v štirih šopih hkrati · delni, pri 33,16,243 se da podaljšati zrcaljenja, a ta argument dopušča premik okolice.
+- Fiksna okolica · opazovalec in objekt · zahtevaj isti A in isto zunanjo točko y, preveri prave preslikave · rezultat [ISTI_OBJEKT](ISTI_OBJEKT.md), tri postavitve pokrijejo vseh 13 šopov in so najmanjše možno število. Vlakno zahteva 9n=42.
+- Skupna cena štirih frekvenc · prvi različni red · preveri tudi vse mešane trojice z oznakami in razcep Senc · rezultat [sredina101](sredina101.py), 357.760 izbir doseženih, minimum kvadratne napake pri četverici 1. Razcep Senc deluje.
+- Preizkus zamenjave z razliko devet · brez ključa · išči še primer s celim vlaknom in prekoračeno kapaciteto A, z istimi preslikavami · nič na vzorcu izbrisa najmanjše preostale točke v vsakem od 853 predstavnikov.
+- Presežek izbrisov · simetrija skritih · preštej krajišča sekant po nasprotnih celicah · rezultat, štiri enote presežka dajejo lokalno-globalni pogoj in dva projektivna nosilca, dokaz v [SKUPNA101](SKUPNA101.md).
+- Neodvisnost kapacitete od celoštevilskosti · brez ključa · premakni en izbris na nasprotno stran tako, da vseh 13 šopov še pokrivajo prave kape · rezultat, bazi 412,39,136 ustreza tabela med 0 in 9, v ničelnem vlaknu so potrebne tri točke, na voljo dve.
+- Dvig s premic · prvi različni red nosi vse · po prehodu od 3D na 4D preglej 3d modulo tri in primerjaj maso afine funkcije z 12 · rezultat, vsak naslednji rang ohrani cela nenegativna števila izbrisov.
+- Kapaciteta v celotnem prostoru · izbira pogleda odloči ceno · poišči za vsako mesto vlakno brez drugih točk A · rezultat, najprej 88, nato s pokritjem 40 projekcij zadošča za vseh 729 mest.
+- Dokončanje skupne priče · brez ključa · z naključno projekcijo loči morebitno preživelo sekanto od dvanajstih izbrisov · rezultat, 24·26/728 < 1 da izrek [SKUPNA101](SKUPNA101.md) brez razvrščanja 101-kap.
+- Prenos na G · opazovalec in cena · preveri, česa sedanji histogram ne shrani · delni, pri 263 zmanjkajo identiteta in orientacija smeri ter povezava z 99,63. Nove meje ni.
+- Povezava obeh poskusov · cena in izbira pogleda · najprej fiksiraj skupna nosilca obeh koncev sredine in nato meri najmanjšo neizvedljivo izbiro frekvenc · rezultat [ISTI_OBJEKT §3](ISTI_OBJEKT.md), 512 možnosti in 140 histogramov, za isto sredino pade potrebno število s štiri na dve.
+
+- Nova skupna runda do 14.44 CET · izbira pogleda · razdelita si prve kritične smeri pri 263 · rezultat, Sence preverjajo I in H, Astra G, F, E in večje sloje.
+- G pri X v celoti v 112-kapi · opazovalec in cena · posebej izberi središče in vrsto drugega sloja · rezultat, tri cene izločijo primere brez uporabe P102.
+- G pri eni izjemi · simetrija skritih · ohrani eno izbiro označenega histograma X za vse smeri, pri B/B0 in B/M primerjaj z enostavnimi cenami · rezultat, v obeh primerih zadostuje linearna cena na skupnem histogramu, osnovni poskus brez te cene ni uspel.
+- Število ostalih G, H, I · brez ključa · odgovori Sencam z geometrijo momentov med nekritičnimi profili · delni, izračun podpore s profilom (104,97,62) kot predlog Sencam, številčnega praga v dokazu G ne uporabim.
+- G v celoti · cena mešanih parov do izbrisov · preveri šest novih cen s prejšnjima cenama za oddaljeno 101 · rezultat [PRVIG263](PRVIG263.md), 22.560.742 novih mrež, najvišja cena −1.134.752. Prva G odpade.
+- Ista metoda za F in E · opazovalec in cena · prenesi označeni histogram in razcepi D, M, B · delni, iskalne cene pri vseh bližnjih X, odprte veje pri oddaljenih.
+- Pregled rezov od 102 · brez ključa · poskusi samo osnovno ceno brez omejitev drugega sloja in odboja · nič, 64 odprtih izbir, zato preizkušam odboj.
+
+- Oddaljena 101 ob F in E · skupni histogram · uporabi vse bližnje možnosti in zamenjaj vloge pri dveh 101 · rezultat [BLIZUEF263](BLIZUEF263.md), 12 vej, 39.520.903 mrež. DD in pri F še D/B0 prevzamejo Sence.
+- Devet težišč pri DD · opazovalec in cena · dodaj H,T,J in prečni P102 · nič pri teh treh odprtih vejah brez skupne variance.
+- Dvojni odboj pri 102 do 112 · simetrija skritih · izloči različno usmerjeni razlagi iste velike celice · delni, iskalne cene pri vseh 25 možnostih s prvim slojem 108 do 112.
+
+- F in G ob prvi E · isti objekt v več pogledih · sprosti prečni vrstni red in pri B0 dodaj devet težišč · rezultat izločitev vseh bližnjih 101 v obeh profilih.
+- Menjava opazovane vrstice G · izbira pogleda odloči ceno · ko težišča oddaljene 101 ne ločijo razlag, poravnaj središče vsebovane 99 · rezultat [OBE263](OBE263.md), ostaneta D/D in D/B0.
+- Dve razliki pri (105,97,61) · simetrija skritih · loči šest rangov v isti kapi · delni, vse iskalne cene, sledi celostna overitev.
+- Dodatki k 98 · brez ključa · prilagodi prag v PRESEK na k=d−14 · delni, d=17 do 27 uspe, pri d=28 prvotni test zahteva podaljšanje.
+
+- Lega izjeme v drugi veliki vrstici F,G · izbira pogleda in skupni objekt · pri B zaznaj koordinato dodatka, obnovi resnične izbrise in ceno njihovih parov ter trojic · rezultat [IZJEMA263](IZJEMA263.md), 21.053.632 dvigov, oba velika reza v F in G sta oddaljena ob dovoljeni E.
+- Odboj pri 99 B · cena za dodatno geometrijo · primerjaj prag 103 z odbojem in prag 102 brez njega · delni, pri 103 najdeno neskladje števcev 58 zaradi različnega testa na 102, v potrdilu je 102 brez odboja.
+
+- Veliki kritični profili pri 263 · različna ločljivost pri različnih cenah · kombiniraj odboj, podizbore, histogram, 27 točk in šest rangov · rezultat [VRH263](VRH263.md), 103 vej potrjenih ob ločenem R98.
+- Nekritične ob E · vrstni red pogledov · prepovej le kritične nad E, vsako nekritično preveri samostojno · rezultat [NEKRIT263](NEKRIT263.md), 132 profilov odpadlo, največji rez do 106.
+- Razmeroma uravnoteženi prečni sloji pri 263 · brez ključa · preveri tudi (104,88,71) in sorodne primere · nič z osnovnimi cenami. Omejitev na najbolj poševne primere zadošča za nadaljnji skupni pregled.
+- Minimalni pragovi pri 98 · cena in opazovalec · oslabiti 56 na manj in dvigniti prag 23 · nič v pregledanih primerih. Ostaja neposredna geometrijska pot.
+
+- R98 pri d=28 · prvi različni red nosi vse · po preostalih 234 vozliščih vrni vse zunanje točke brez omejitve uteži in zahtevaj dovolj individualno izvedljivih · rezultat [PRESEK98](PRESEK98.md), največ dva dodatka že pri preseku 84.
+- Skupna vsota E,F,G · isti objekt v več pogledih · tudi nič je veljavno skupno število smeri E · rezultat krajša sestava s Sencami, brez ločenih izločitev prve G in prve F.
+- Rang ob dveh 112-kapah · simetrija skritih · pri 104,98,61 poskusi ločiti vseh enajst vzorcev posebnih ničel dveh neodvisnih vektorjev · delni, osem odprtih v tem poskusu, neodvisna pot R98 zadošča.
+
+- Robni profil 108,96,58 · izbira pogleda odloči ceno · opazuj številčnost hiperravnine skozi globalno težišče, zamenjaj H z H−10c · rezultat 132 namesto 133 nujnih kandidatov, prečno trojico še dovolimo.
+- Spodnja BB pri N=262 na predlog Senc · skupni dodatek · izjemo označi v eni vrstici, v drugi uporabi popolnost in ocene najmanjšega nivoja · rezultat [BB262](BB262.md), sedem preverjenih vej, 47.440.387 dvigov.
+- Fiksni histogram pri (108,96,58) · različna števila možnih objektov · razdeli po preostalih pričah, dodaj vsoto Y · delni, model z enim samim histogramom je v nekaterih razredih še vedno mogoč, velja prva analitična bližnjica.
+
+- Neodvisnost projekcij pri (108,97,57) · dinamični opazovalec po predlogu uporabnika · po neuspehu skupne cene išči protiprimer z dvema razlagama · rezultat [MESANICA262](MESANICA262.md), dve racionalni priči s 295 in 289 pogoji ter necelim številom smeri.
+- Izbira po preostalih razlagah · cena za isti predmet · ponovi ločevanje na še nepokritih histogramih iz prič · rezultat po tri cene za vseh 36 histogramov v obeh težkih vejah.
+- Kvadratni pogled na jedru · prvi različni red · ob izginotju prvega momenta uporabi drugega in diagonalizacijo · rezultat zadnja cena oznake 2 v [VRH262](VRH262.md), skupaj izločenih 74 prvih profilov.
+- Ponovitev R98 · brez ključa · ponovi celotno serijsko preverjanje s skrajšanim zaključkom · rezultat 234 končnih preverjanj, vse uspešno, enako je neodvisno preštelo drugo okno.
+
+- Mešani par pri prvi H na predlog Senc · ista izjema, različni pogledi · pri 100,100,62 postavi bližnjega na prvo mesto ter sledi oznaki p · rezultat obe vrsti mešanih parov zaprti, 14.255.429 dvigov z odbojem.
+- Poenostavitev mešane H · izbira pogleda odloči ceno · opusti odboja in ohrani zgolj prag 103 za prečne reze · rezultat [H262](H262.md), potrjenih 15.149.898 dvigov, največ −5.370.149.
+
+- Neodvisni in odvisni pogled pri (107,97,58) · isti opazovalec pri različnih razlagah · določi skupni histogram X in V, tudi pri enakih stranskih celicah · delni, v iskanju sta pri neodvisnih uspela kataloga velikosti 1.086 in 402, pri odvisnih ostanejo odprte lege.
+- Želja po močnejši OD97 · brez ključa · poskusi omejiti število nivojev 42+ in število malih minimumov · nič, same domnevne ocene v preizkusu ne zaprejo obeh vej.
+- Dodatna smer 112 · cena spremembe pogleda · izloči vse prečne smeri z vrhom 112 v numeričnem preizkusu · nič, tudi ta nedokazana prepoved zase ne bi zadoščala.
+- Bližnja 98 pri oznaki −1 · prvi različni red · ob meji dveh dodatkov loči poseben in navaden nivo · rezultat max y≤42 ali min y≤23, to in oddaljena veja zapreta zadnji primer pri b=98.
+- Pomožna (103,103,56) · isti objekt v prečnem pogledu · zamenjaj vprašanje o vektorju z vprašanjem o dveh skupnih velikih rezih · rezultat [VRH107](VRH107.md), dodatnih 11 izločenih prvih profilov.
+
+- Dve središči, ista mreža · prilagodljiva opazovalca · če označitev enega X ne zadošča, obdrži histogram Y in njegov predznak · rezultat [DVE102](DVE102.md), pri vsaj 262 točkah je v vsaki smeri drugi največji nivo velik do 101.
+- Opustitev predpostavke o prvi smeri · cena opažanja · preizkusi nove pare ob povsem prostem vrstnem redu prečnih smeri · rezultat vse štiri cene ostanejo mogoče, zato izrek velja tudi zunaj seznama.
+
+- Dve bližnji 101 · simetrija prevzame drugo smer · izkoristi obe oznaki središča in pri M,M še filter z zamenjanima vrsticama · rezultat [BLIZU101](BLIZU101.md), 30.753.617 mrež, največ −624.686.
+- Zaključek pri 263 točkah · strošek opazovalca · štej E tudi pri nič pojavitvah in skupno varianco seštej ob poljubni neprazni množici označenih smeri · rezultat [skupna overitev](rezultati/veriga262.txt) izpiše 262, ob predhodnih geometrijskih vhodih.
+
+- Celotna pot do 262 · brez ključa · loči prejšnjo geometrijo, nove cene in primer prazne E · rezultat [VERIGA262](VERIGA262.md) s štirimi pripetimi posnetki in ukazi.
+
+- Neodvisni prečni rez pri 106 · smer glede na preostale razlage · poskusi dodatne nekritične smeri in nato manjši kritični z velikim drugim nivojem · rezultat pri 106 sta odločilni (105,101,56) in (104,101,57), izločeni ob dovoljenih (106,98,58) in (106,97,59).
+- Oba manjša velika reza deljiva s tri · prvi različni red · ob identično ničelni kombinaciji izberi kar S_Y · rezultat šest vej pri (106,99,57) v [VRH106](VRH106.md).
+- Mešani pari b=101 · isti histogram · pusti manjše profile proste in odstranjuj pare po enem · rezultat [MESANI101](MESANI101.md), 23 preostalih možnosti za prvo smer.
+- Dve oddaljeni 101 pri N=262 · skupna varianca · poskusi obe legi S_Z, vlakna in kvadratne forme · nič v tem poskusu, tudi ob dodatnih domnevnih prepovedih profilov.
+
+- Vrh 105 · menjava pogleda po odprtih vejah · pri 105,97,60 je odločilna prečna (104,100,58), ki jo lahko pred tem neodvisno izločimo · rezultat [VRH105](VRH105.md), 18 preostalih možnosti.
+- Vrh 104 · izberi par z velikim drugim nivojem · najprej izloči vseh šest možnosti (103,100,59) ob še dovoljenih 104 · rezultat [VRH104](VRH104.md), 14 preostalih možnosti.
+- Kvadratni izračun s šestimi ostanki · izbira pogleda odloči ceno · iste cene računaj le za različne ostanke in odčitke · rezultat prejšnja izpisa pri 107 in 106 sta pri ponovnem zagonu enaka do znaka.
+
+- Obe vsebovanosti pri 102 in 98 · isti objekt v vseh smereh · prištej vse šestčlanske podizbore izbrisov v obeh vrsticah z označenima središčema · rezultat [OBA103](OBA103.md), v zadnji veji maksimum −112.266.
+- Preostali oddaljeni rezi · prvi različni red nosi vse · ceni za c=61 razcepi po povezavi vsot, pri c=60 ohrani eno · rezultat [STIRI103](STIRI103.md), še deset profilov s seznama.
+- Par zunaj seznama · izbira pogleda odloči ceno · ohrani poljuben Y in razširi prečno prepoved tudi na izpuščeni profil · rezultat [NEKRIT262](NEKRIT262.md) in [ROB104](ROB104.md), trinajst dodatnih izločitev. V prvem preverjanju zadnjega para je napačno štetje razkrilo manjkajočo odvisnost od (105,95,62). V objavljeni različici je vrstni red izrecen.

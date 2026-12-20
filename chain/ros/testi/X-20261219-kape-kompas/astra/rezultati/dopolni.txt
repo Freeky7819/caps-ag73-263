@@ -1,0 +1,7 @@
+Pri (20,20,1) 198 postavitev. Skupaj histogramov 44
+(42, 41, 22) full matrik 10190 vej 44 izračunov 254724 maksimum -1000
+(42, 41, 22) delta matrik 10058 vej 44 izračunov 248568 maksimum -381
+(42, 40, 23) full matrik 10233 vej 1 izračunov 10233 maksimum -36432
+(42, 40, 23) delta matrik 10199 vej 1 izračunov 10199 maksimum -767695
+(41, 41, 23)  matrik 23562 vej 44 izračunov 615094 maksimum -1000
+Dopolnitev 105, vseh izračunov 1138818

@@ -1,0 +1,3 @@
+(102, 101, 62) mreže [1491734, 13652, 13, 0] skupaj 1505399 maksimum -2552155
+(102, 100, 63) mreže [1500087, 15684, 19, 0] skupaj 1515790 maksimum -3837413
+Ob vhodih v KRAJSA264.md sta U in V kot prvi izključeni.

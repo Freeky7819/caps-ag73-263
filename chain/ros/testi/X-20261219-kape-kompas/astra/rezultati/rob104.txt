@@ -1,0 +1,17 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(105, 95, 62) A 4 all mrež 1877129 maksimum -1456109
+(105, 95, 62) A 0 all mrež 774660 maksimum -1368603
+(105, 95, 62) A 1 all mrež 625748 maksimum -65862
+(105, 95, 62) A 2 all mrež 625715 maksimum -9514884
+(105, 95, 62) A 3 all mrež 626623 maksimum -6437674
+(105, 95, 62) A -1 all mrež 258539 maksimum -623683711
+(104, 96, 62) A 4 all mrež 2274619 maksimum -1857409
+(104, 96, 62) A 0 all mrež 925138 maksimum -1134597
+(104, 96, 62) A 1 all mrež 772682 maksimum -2135827
+(104, 96, 62) A 2 all mrež 760421 maksimum -3495462
+(104, 96, 62) A 3 all mrež 759941 maksimum -6091988
+(104, 96, 62) A -1 all mrež 314521 maksimum -7037176
+Dodatnih izločitev 2 mrež 10595736 maksimum -65862
+Pri prvem nivoju vsaj 104 je v poljubni smeri drugi velik do 95
+Pri prvem nivoju vsaj 105 je v poljubni smeri drugi velik do 94

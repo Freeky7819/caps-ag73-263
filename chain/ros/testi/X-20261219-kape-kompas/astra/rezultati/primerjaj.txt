@@ -1,0 +1,3 @@
+Pri (20,20,1) 198 postavitev. Skupaj histogramov 44
+41 stolpcev 26 uporabljenih 26 ujemajočih se histogramov 44
+42 stolpcev 21 uporabljenih 13 ujemajočih se histogramov 4

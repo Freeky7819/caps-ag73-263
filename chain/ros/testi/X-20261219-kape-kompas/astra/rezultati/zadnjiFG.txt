@@ -1,0 +1,9 @@
+264 profilov 469 kritičnih 119 z b ≥ 104 odpade 45
+(101, 100, 63) D 3041122 -8484792
+(101, 100, 63) B 2271669 -6770652
+(101, 100, 63) M 2288053 -5872219
+(101, 99, 64) D 3093235 -10366
+(101, 99, 64) B 2506475 -789766
+(101, 99, 64) M 2512898 -4843359
+Vej 6 mrež 15713452 maksimum -10366
+Ob NASLEDNJI prva kritična ni G. Če ima oddaljena 101 največ tri hiperravnine s 41+, prva ni F.

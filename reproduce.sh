@@ -22,7 +22,7 @@ partB() {
   export OMP_NUM_THREADS=$HALF
   cp -r "$ROOT/independent/F" "$WORK/F"
   ( cd "$WORK/F" && python3 ponovi.py ) > "$LOGS/B_F.out" 2>&1; echo "B F (NC104, P103, P102 reduction) rc=$?" >> "$LOGS/B.sum"
-  sed 's/$/\r/' "$WORK/F/zagon/rezultati/jedra16.txt" > "$WORK/F/F3-server/rezultati/jedra16.txt"   # archived table has CRLF line ends
+  mkdir -p "$WORK/F/F3-server/rezultati"; sed 's/$/\r/' "$WORK/F/zagon/rezultati/jedra16.txt" > "$WORK/F/F3-server/rezultati/jedra16.txt"   # archived table has CRLF line ends
   ( cd "$WORK/F/F3-server" && python3 nadaljuj.py --niti $HALF --deli 16 && python3 nadaljuj.py --preveri --deli 16 ) > "$LOGS/B_F3.out" 2>&1; echo "B F3 (P102 remainder, 6,426,093,440 positions) rc=$?" >> "$LOGS/B.sum"
   ( cd "$WORK/F/F4" && python3 ponovi.py ) > "$LOGS/B_F4.out" 2>&1; echo "B F4 (ladder 109..103 from Thackeray 110) rc=$?" >> "$LOGS/B.sum"
   ( cd "$WORK/F/F5" && python3 ponovi.py ) > "$LOGS/B_F5.out" 2>&1; echo "B F5 (OZKI101) rc=$?" >> "$LOGS/B.sum"

@@ -22,11 +22,14 @@
 
 ## Reproduction
 
-TODO: single script, expected outputs, timings (≈1 h on a 52-core server; certificates in pure Python).
+```sh
+bash reproduce.sh   # Linux, g++ with OpenMP, Python >= 3.10; >= 48 cores recommended
+```
+Runs three parts in parallel: (A) the main chain from the frozen snapshots, ending with `ce102.py` → `a(7) <= 263`; (B) the independent window F (F1–F3, F4, F5), including the 6.4·10⁹-position remainder of F3; (C) the independent window D. Writes `REPRODUCTION_SUMMARY.txt` and `reproduction_logs.tar.gz`. Expected: every step `rc=0`, `unresolved 0`/`bad 0`, all certificate checks `OK`/`ALL VERIFIED`.
 
 ## AI disclosure
 
-TODO: which models did what; how outputs were checked (blind windows, preregistration, cross-platform reruns).
+See [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
 
 ## License
 

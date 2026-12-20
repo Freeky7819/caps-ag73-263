@@ -1,0 +1,58 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\newcommand{\F}{\mathbb{F}_3}
+\title{Caps in $\mathrm{AG}(7,3)$ have at most 263 points:\\ a computer-assisted proof with independent verification}
+\author{Damjan \v{Z}akelj\\ \small independent researcher, Ljubljana, Slovenia}
+\date{December 2026 \quad (draft)}
+\begin{document}\maketitle
+\begin{abstract}
+A cap in $\F^n$ is a set with no three distinct points summing to zero. Let $a(n)$ be the largest size of a cap. The values $a(n)$ are known for $n\le 6$, the last one being $a(6)=112$ with a unique extremal cap. For $n=7$ the best published bounds are $236\le a(7)\le 288$. We prove $a(7)\le 263$. The proof combines structural statements about caps in $\F^6$ that are close to or far from the $112$-cap with moment identities over the $1093$ directions of $\F^7$. All six-dimensional statements are derived from published inputs only (Potechin; Thackeray's theorem that every $110$-cap lies in a $112$-cap) and were re-derived from scratch by independent computational windows that did not see the main argument; all computations were repeated on two platforms. The work was carried out with substantial AI assistance; we describe the verification protocol in detail.
+\end{abstract}
+
+\section{Introduction}
+% history: Edel--Ferret--Landjev--Storme 2002; Potechin 2008 (a(6)=112, uniqueness); Thackeray 2022 (a(7) <= 288).
+% recent unreviewed preprints/repositories: Hashimoto (286), Correia (284), Shao (268).
+% our result and its structure; timestamps: Zenodo 10.5281/zenodo.25454226 (263), 10.5281/zenodo.25463147 (261).
+
+\section{Notation}
+\begin{definition} A \emph{direction} in $\F^n$ is a nonzero linear functional up to sign; its three level sets are the \emph{layers}. The \emph{profile} of a set $X$ in a direction is the non-increasing triple of layer sizes $(r,s,t)$.\end{definition}
+\begin{definition} A cap $X\subset\F^6$ is \emph{distant} if $|X\cap M|\le 83$ for every $112$-cap $M$, and \emph{near} otherwise.\end{definition}
+
+\section{Six-dimensional inputs}
+\begin{theorem}[Thackeray] Every $110$-cap in $\F^6$ is contained in a $112$-cap.\end{theorem}
+\begin{proposition}[ladder] For $104\le n\le 109$ every $n$-cap in $\F^6$ extends by one point; hence it is contained in a $112$-cap.\end{proposition}
+\begin{proposition} Every $103$-cap $X\subset\F^6$ satisfies $|X\cap M|\ge 102$ for some $112$-cap $M$.\end{proposition}
+\begin{proposition} There is no distant $102$-cap in $\F^6$.\end{proposition}
+\begin{proposition}\label{ozki} Let $X$ be a $101$-cap with two non-parallel sections of size $\ge 41$ meeting in $\ge 10$ points. Then $|X\cap M|\ge 100$ for some $112$-cap $M$. Consequently a distant $101$-cap has at most three hyperplanes with $\ge 41$ points.\end{proposition}
+% plus H3, H4 (distant 101 and 98), PRESEK (near caps of size >= 99 have at most one point outside a 112-cap).
+
+\section{Two-direction grids}
+% 3x3 grids, the 64 grids, reduction (D1).
+
+\section{Moments in $\F^7$ and the closing step}
+For a profile $(a,b,c)$ with $N=a+b+c$ put $V=a^2+b^2+c^2-ab-bc-ca$, $H=(3a-N)(3b-N)(3c-N)$. Summing over the 1093 directions of $\F^7$,
+\[\sum V=\tfrac{N(2187-N)}{2},\qquad \sum H=N(2187-N^2).\]
+% critical directions; first critical direction; SIDRO, KOREN; profiles E,F,G,H; certificates.
+\begin{theorem} $a(7)\le 263$.\end{theorem}
+
+\section{Computations and verification}
+\begin{tabular}{lll}\toprule Step & Method & Independent check\\\midrule
+ladder 109--104 & extension search & window F4, Linux rerun\\
+103, 102 & pair search, certificates & windows F, E; 6.4$\cdot10^9$ positions\\
+Prop.~\ref{ozki} & pair search & window F5\\
+64 grids & integer certificates & window D1\\
+closing step & cost certificates & referee window R\\\bottomrule\end{tabular}
+
+\section{AI assistance and limitations}
+% summary of AI_DISCLOSURE.md
+
+\begin{thebibliography}{9}
+\bibitem{EFLS} Y.~Edel, S.~Ferret, I.~Landjev, L.~Storme, The classification of the largest caps in AG(5,3), J.~Combin.\ Theory Ser.~A 99 (2002).
+\bibitem{Pot} A.~Potechin, Maximal caps in AG(6,3), Des.\ Codes Cryptogr.\ 46 (2008).
+\bibitem{Th7} J.~Thackeray, Caps in AG(n,3) up to dimension 7, arXiv:2206.09804.
+\bibitem{CF} A.~R.~Calderbank, P.~C.~Fishburn, Maximal three-independent subsets of $\{0,1,2\}^n$, Des.\ Codes Cryptogr.\ 4 (1994).
+\end{thebibliography}
+\end{document}

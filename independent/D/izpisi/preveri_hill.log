@@ -1,0 +1,7 @@
+H 112 kapa, simetricna glede na 0
+profili [((22, 45, 45), 56), ((40, 36, 36), 308)]
+nicelni sloji 112 Counter({11: 112})
+nicelni sloji 616 Counter({20: 616})
+g na H x F [(13, 12320), (22, 12320), (25, 44352)]
+OK, s 0.5913704999838956
+Dualna kapa, preseki nicelnih slojev in stevila parov OK, s 1.1411960999830626

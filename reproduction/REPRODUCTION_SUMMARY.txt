@@ -1,0 +1,80 @@
+start 2026-12-20T21:08:07+00:00 cores=52 Linux 6.8.0-138-generic g++ 11 Python 3.10.12
+--- B/C: independent verifications
+B F (NC104, P103, P102 reduction) rc=0
+B F3 (P102 remainder, 6,426,093,440 positions) rc=1
+B F4 (ladder 109..103 from Thackeray 110) rc=0
+B F5 (OZKI101) rc=0
+C D1/D2-partial rc=0
+  B_F: kontrola /usr/bin/python3 kontrola.py OK 4.925519971999961 
+  B_F3:     return self._accessor.open(self, mode, buffering, encoding, errors, FileNotFoundError: [Errno 2] No such file or directory: 'rezultati/jedra16.txt' 
+  B_F4: OK 3.7288852740000493  
+  B_F5: VERIFIED 0.2997911299999032  
+  C_D: D2 delni rezultat skupaj 3.4263 OK 
+B/C done 2026-12-20T21:29:18+00:00
+--- A: chain (run_all.sh, ends with ce102.py 1 -> a(7) <= 263)
+zacetek 2026-12-20T21:08:07+00:00 delavcev=16 jeder=52 Linux 0799-dca-lvcpu-prxmx280123 6.8.0-138-generic #138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC  x86_64 x86_64 x86_64 GNU/Linux
+prevajanje OK (g++ 11)
+preveri                      rc=0   1886s | Vsi izbrani pregledi so uspeli.
+par102                       rc=0    132s | Za nezrcalni par in 0 <= e <= 6 največ 11+e lukenj. | enako rezultati/par102.txt
+par100                       rc=0     13s | Za nezrcalni par in 0 <= e <= 2 največ 9+e lukenj. | enako rezultati/par100.txt
+delta102                     rc=0      6s | Ob 45 in Δ, pregledanih leg 555984 tretji sloj do 13 | enako rezultati/delta102.txt
+par99                        rc=0     18s | Za nezrcalni par in 0 <= e <= 3 je tretja kapa velika največ 8+e. | enako rezultati/par99.txt
+nujni102                     rc=0     31s | Če velja P102, potem a(7) <= 266 | enako rezultati/nujni102.txt
+legasest                     rc=0     42s | Histogramov za šest izbrisov 10968
+odboj                        rc=0     10s | Slojev 36 616 dopustnih zunanjih po 0,1,2 izbrisih [0, 5, 10] | enako rezultati/odboj.txt
+tipi41                       rc=0      5s | Pri (20,20,1) 198 postavitev. Skupaj histogramov 44
+pogledi                      rc=0      7s | {41: 44, 42: 4}
+modeli                       rc=0      9s | Preverba pokritja 278
+stik101                      rc=0    179s | PASS
+cena101                      rc=0      4s | Oddaljena 101 ima b<=41, pri a>=43 celo b<=40, ob vhodih v STO_ENA.md.
+ena101                       rc=0     33s | PASS
+mesani                       rc=0     68s | PASS
+ostali                       rc=0    191s | PASS
+ozki101_16                   rc=0    361s | 16 2128 92242840 92234857 8498345939 45551510 0
+ozki101_15                   rc=0     43s | 15 250 220158210 220157614 225176224 98607 0
+ozki101_10                   rc=0     60s | 10 1012 77632382 77456028 77610792 618 0
+ozki101_5                    rc=0    225s | 5 216 3492018856 6542049 6542049 0 0
+ozki101_r                    rc=0     31s | r 30 170100 0 0 0 0
+cena102                      rc=0      8s | V oddaljeni 102 ob a>=42 sledi b<=40, ob vhodih v STO_DVE.md.
+tocke41                      rc=0     17s | 140803 OK
+os43                         rc=0     87s | OK
+cista43                      rc=0     16s | OK 37 110716 -4639888360
+izbrisa                      rc=0    100s | Do šest izbrisov, meja 7 + e za nezrcalne pare. PASS
+izjemna                      rc=0     45s | PASS
+kratek103                    rc=0      4s | Ob obeh vhodih pri 101 je največja oddaljena kapa v šestih razsežnostih velika največ 102 | enako rezultati/kratek103.txt
+krajsa264                    rc=0    960s | Ob vhodih v KRAJSA264.md je a(7) <= 264 | enako rezultati/krajsa264.txt
+tezisce                      rc=0      0s | Racionalna priča za sprostitev preverjena. Primanjkljaj največ 8 in vsaj 12. PASS
+pregled101                   rc=0    472s | 2 1104994270 0 4590633179 3144420 0
+smeri98                      rc=0    175s | PASS
+manj102                      rc=0     17s | Pod pogoji v SKUPAJ102.md je nujna ena od 64 navedenih mrež. | enako rezultati/manj102.txt
+primer16                     rc=0      0s | Največji sloj 45 slojev 41+ 65
+prelet                       rc=0      1s | Vhodne kontrole so uspele. Popolnost seznamov in izključitve so ločeni koraki.
+masa64                       rc=0      2s | Pokritje skupnih celic 64 mrež 5819 blokov. Brez 6D iskanja. | enako rezultati/masa64.txt
+stik40_19                    rc=0     62s | OK
+dodatne40_19                 rc=0     52s | OK
+qq40_19                      rc=0      3s | OK
+vec40PQ_19                   rc=0     14s | OK
+stik40_18                    rc=0    170s | OK
+dodatne40_18                 rc=0     39s | OK
+qq40_18                      rc=0     16s | OK
+vec40PQ_18                   rc=0     38s | OK
+stik40_17                    rc=0    410s | OK
+dodatne40_17                 rc=0    252s | OK
+qq40_17                      rc=0     69s | OK
+vec40PQ_17                   rc=0    258s | OK
+vec40PP_18                   rc=0     38s | OK
+vec40PP_17rob                rc=0    914s | OK
+vec40PP_17                   rc=0    494s | OK
+stik16                       rc=0    811s | OK
+most64                       rc=0      0s | Arhivi pokrivajo vseh 64 zahtevanih mrež. Nujnost seznama in ponovitev geometrije sta ločena koraka.
+ce102                        rc=0   1166s | Ob izključitvi vseh 64 stikov v oddaljeni 102 in drugih vhodih CE102.md je a(7) <= 263 | enako rezultati/ce102.txt
+vsota102                     rc=0      3s | OK
+vec40QQ_18                   rc=0     37s | OK
+brez17                       rc=0     20s | Ob vhodih v BREZ17.md je nujna ena od 76 mrež. | enako rezultati/brez17.txt
+most76                       rc=0      1s | Arhivi pokrivajo vseh 76 zahtevanih mrež. Nujnost seznama in ponovitev geometrije sta ločena koraka.
+g263                         rc=0     16s | Pod pogoji v G263.md, če je prva kritična (101, 99, 63) je sloj 101 blizu. | enako rezultati/g263.txt
+konec 2026-12-20T23:57:18+00:00
+Napake (rc != 0):
+  nobene
+A done 2026-12-20T23:57:18+00:00
+end 2026-12-20T23:57:18+00:00

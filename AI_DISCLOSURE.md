@@ -1,6 +1,6 @@
 # AI disclosure
 
-This work was carried out by one independent researcher (Damjan Žakelj) together with several AI systems. The research questions, the decision structure and several key ideas (e.g. "two views, one object": using the joint behaviour of projections in different directions instead of each projection alone) came from the author. Essentially all code and most written derivations were produced by AI systems under his direction.
+This work was carried out by one independent researcher (Damjan Žakelj) together with several AI systems. **Division of work:** the ideas and the thinking about the problem are the author's (approach, key observations, which steps to pursue, verification rules); the mathematical development, code, certificates and verification runs were done by AI systems under his direction. The research questions, the decision structure and several key ideas (e.g. "two views, one object": using the joint behaviour of projections in different directions instead of each projection alone) came from the author. Essentially all code and most written derivations were produced by AI systems under his direction.
 
 ## Roles
 

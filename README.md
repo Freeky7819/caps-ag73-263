@@ -2,7 +2,7 @@
 
 **Claim.** Every cap in AG(7,3) = F₃⁷ (a set with no three distinct points summing to zero) has at most 263 points. With the Calderbank–Fishburn construction, 236 ≤ a(7) ≤ 263. The previous published upper bound is 288 (H. R. Thackeray, arXiv:2206.09804).
 
-**Paper:** [`paper/caps263.pdf`](paper/caps263.pdf) (source `paper/caps263.tex`); preprint on Zenodo, DOI [10.5281/zenodo.25468294](https://doi.org/10.5281/zenodo.25468294).
+**Paper:** [`paper/caps263.pdf`](paper/caps263.pdf) (source `paper/caps263.tex`); preprint on Zenodo, DOI [10.5281/zenodo.25468293](https://doi.org/10.5281/zenodo.25468293) (all versions).
 **Timestamp:** hash commitment on Zenodo, DOI [10.5281/zenodo.25454226](https://doi.org/10.5281/zenodo.25454226).
 
 ## The argument in four lines
@@ -38,4 +38,4 @@ Part A reruns the main chain from the frozen snapshots and ends with `ce102.py` 
 
 ## AI disclosure and license
 
-The work was done with substantial AI assistance: [AI_DISCLOSURE.md](AI_DISCLOSURE.md). Code MIT, text and data CC BY 4.0 ([LICENSE](LICENSE)). Please cite via [CITATION.cff](CITATION.cff). Reports of errors are very welcome (open an issue).
+Division of work: the ideas and the approach to the problem are the author's; the mathematical development, code and verification were done with AI systems under his direction ([AI_DISCLOSURE.md](AI_DISCLOSURE.md)). Code MIT, text and data CC BY 4.0 ([LICENSE](LICENSE)). Please cite via [CITATION.cff](CITATION.cff). Reports of errors are very welcome (open an issue).

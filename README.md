@@ -1,36 +1,41 @@
 # Caps in AG(7,3): a computer-assisted proof that a(7) ≤ 263
 
-*Draft public repository (private staging inside vmes-lab). Not yet released.*
+**Claim.** Every cap in AG(7,3) = F₃⁷ (a set with no three distinct points summing to zero) has at most 263 points. With the Calderbank–Fishburn construction, 236 ≤ a(7) ≤ 263. The previous published upper bound is 288 (Thackeray, arXiv:2206.09804).
 
-**Claim.** Every cap in AG(7,3) = F₃⁷ (a set with no three distinct points summing to zero) has at most 263 points. Together with the Calderbank–Fishburn construction, 236 ≤ a(7) ≤ 263.
+**Paper:** [`paper/caps263.pdf`](paper/caps263.pdf) (source `paper/caps263.tex`).
+**Timestamp:** hash commitment on Zenodo, DOI [10.5281/zenodo.25454226](https://doi.org/10.5281/zenodo.25454226).
 
-**Timestamp.** Hash commitments: DOI 10.5281/zenodo.25454226 (263), DOI 10.5281/zenodo.25463147 (261, follow-up).
+## The argument in four lines
 
-## Structure of the argument
+1. **Dimension 6.** From published inputs only (a(4), a(5), a(6), uniqueness of the 112-cap, Thackeray: every 110-cap lies in a 112-cap): every 104-cap lies in a 112-cap; every 103-cap shares ≥ 102 points with one; **no 102-cap is distant** (≤ 83 points in common with every 112-cap); plus finer statements on distant caps of size 101 and ≥ 98.
+2. **Moments in dimension 7.** For a 264-cap the sums over all 1093 directions of V = a²+b²+c²−ab−bc−ca and H = (3a−N)(3b−N)(3c−N) are exact, so some direction is *critical*.
+3. **Certificates.** Fix the first critical direction; each of the 364 pencils gives a 3×3 grid. An integer weight vector negative on every admissible grid, with nonnegative average for a real cap, excludes the profile. Verifiers use exact integer arithmetic only.
+4. **Closing.** Profiles with a layer ≥ 103 or top 102 fall to certificates plus "no distant 102-cap"; (101,101,62), (101,100,63), (101,99,64), (100,100,64) fall one by one. No critical direction is left.
 
-| Step | Statement | Independent verification |
-|---|---|---|
-| base | every 110-cap in AG(6,3) lies in a 112-cap (Thackeray, arXiv:2206.09804, Thm 3.9) | published |
-| F4 | every n-cap in AG(6,3), 105 ≤ n ≤ 109, extends by one point; hence lies in a 112-cap | blind window F + rerun |
-| NC104 | every 104-cap lies in a 112-cap | blind F + rerun (Linux/Windows) |
-| P103 | every 103-cap meets some 112-cap in ≥ 102 points | blind F + rerun |
-| P102 | no 102-cap in AG(6,3) is *distant* (≤ 83 points in common with every 112-cap) | three routes: original, blind E, blind F (6.4·10⁹ positions on a rented server) |
-| OZKI101 | a distant 101-cap has at most three hyperplanes with ≥ 41 points | blind F5 + rerun |
-| H3, H4 | auxiliary bounds for distant 101/98-caps | blind E |
-| 64 grids | a distant-type 102-cap contains one of 64 two-direction grids | blind D1 + rerun |
-| closing step | moment identities in AG(7,3), first critical direction, SIDRO/KOREN/E/F/G/H ⇒ no 264-cap | independent review R (gap OZKI101 closed by F5) |
+## Independent checks
+
+| Statement | Independent check |
+|---|---|
+| every n-cap, 104 ≤ n ≤ 109, extends (base: Thackeray 110) | blind window F4, Linux rerun identical |
+| every 103-cap meets a 112-cap in ≥ 102 points | blind window F, rerun identical |
+| no distant 102-cap | blind window F (6.4·10⁹ final positions on a 52-core server, 0 unresolved); second route via blind windows D (64-grid reduction) and E (exclusion of the 64 grids) |
+| distant 101-cap: r ≥ 43 ⇒ s ≤ 39 | blind window E (own catalogues, no published classification); server rerun |
+| distant 101-cap has ≤ 3 hyperplanes with ≥ 41 points | blind window F5 (own catalogue); rerun identical |
+| distant cap ≥ 98 points: ≤ 1 hyperplane with ≥ 42 points | blind window E; server rerun |
+| closing step | referee window R; it found one missing input, closed by F5 |
+| everything | `reproduce.sh` from a clean copy on a 52-core Linux server: all 59 chain steps and all window checks pass (`reproduction/`) |
+
+## Layout
+
+See [MAP.md](MAP.md). Most code comments and reports are in Slovenian; [GLOSSARY.md](GLOSSARY.md) translates the terms that matter.
 
 ## Reproduction
 
 ```sh
 bash reproduce.sh   # Linux, g++ with OpenMP, Python >= 3.10; >= 48 cores recommended
 ```
-Runs three parts in parallel: (A) the main chain from the frozen snapshots, ending with `ce102.py` → `a(7) <= 263`; (B) the independent window F (F1–F3, F4, F5), including the 6.4·10⁹-position remainder of F3; (C) the independent window D. Writes `REPRODUCTION_SUMMARY.txt` and `reproduction_logs.tar.gz`. Expected: every step `rc=0`, `unresolved 0`/`bad 0`, all certificate checks `OK`/`ALL VERIFIED`.
+Part A reruns the main chain from the frozen snapshots and ends with `ce102.py` → `a(7) <= 263`; part B reruns window F (F1–F3, F4, F5); part C reruns window D. Expected: every step `rc=0`, `unresolved 0` / `bad 0`, all certificate checks `OK` / `ALL VERIFIED`. Window E's server runs are recorded in `independent/E/rerun_server/`.
 
-## AI disclosure
+## AI disclosure and license
 
-See [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
-
-## License
-
-Code MIT, data and text CC-BY 4.0.
+The work was done with substantial AI assistance: [AI_DISCLOSURE.md](AI_DISCLOSURE.md). Code MIT, text and data CC BY 4.0 ([LICENSE](LICENSE)). Please cite via [CITATION.cff](CITATION.cff). Reports of errors are very welcome (open an issue).

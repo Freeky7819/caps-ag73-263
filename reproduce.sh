@@ -11,7 +11,7 @@ WORK=$ROOT/_work; rm -rf "$WORK"; mkdir -p "$WORK"
 
 # --- Part A: the chain (frozen snapshots A=1fcfb3c5, S=5a04310b), 16 workers (program limits) ---
 partA() {
-  mkdir -p "$WORK/chain" && cp -r "$ROOT/chain/ros/testi" "$WORK/chain/testi" && cp "$ROOT/independent/E/run_all.sh" "$WORK/chain/"
+  mkdir -p "$WORK/chain" && cp -r "$ROOT/chain/ros/testi" "$WORK/chain/testi" && cp "$ROOT/rerun/run_all.sh" "$WORK/chain/"
   ( cd "$WORK/chain" && bash run_all.sh 16 ) > "$LOGS/A_chain.out" 2>&1
   echo "--- A: chain (run_all.sh, ends with ce102.py 1 -> a(7) <= 263)" >> "$SUM"
   sed -n '1,200p' "$WORK/chain/POVZETEK.txt" >> "$SUM"

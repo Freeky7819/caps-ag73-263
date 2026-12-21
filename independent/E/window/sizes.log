@@ -1,0 +1,402 @@
+maxima 30 5 1 time 0.420435
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+45 15 15 6 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+63 18 18 0 n 32
+group 0 t 18 count 72 raw 72 live 72 unresolved 0 sec 0.421728
+group 1 t 18 count 288 raw 216 live 216 unresolved 0 sec 0.422955
+group 2 t 12 count 48 raw 48 live 48 unresolved 0 sec 0.423609
+group 3 t 6 count 648 raw 0 live 0 unresolved 0 sec 0.425356
+group 4 t 12 count 24 raw 24 live 24 unresolved 0 sec 0.425678
+group 5 t 15 count 48 raw 48 live 48 unresolved 0 sec 0.426615
+group 6 t 16 count 384 raw 384 live 384 unresolved 0 sec 0.428613
+group 7 t 20 count 2880 raw 2880 live 2880 unresolved 0 sec 0.439027
+group 8 t 16 count 12 raw 12 live 12 unresolved 0 sec 0.440007
+group 9 t 15 count 12 raw 12 live 12 unresolved 0 sec 0.442156
+group 10 t 14 count 16 raw 16 live 16 unresolved 0 sec 0.442794
+group 11 t 14 count 8 raw 8 live 8 unresolved 0 sec 0.443911
+group 12 t 18 count 16 raw 16 live 16 unresolved 0 sec 0.445012
+group 13 t 11 count 12 raw 12 live 12 unresolved 0 sec 0.445314
+group 14 t 12 count 8 raw 8 live 8 unresolved 0 sec 0.445944
+group 15 t 7 count 48 raw 0 live 0 unresolved 0 sec 0.446399
+group 16 t 14 count 12 raw 12 live 12 unresolved 0 sec 0.447613
+group 17 t 6 count 2592 raw 0 live 0 unresolved 0 sec 0.457703
+group 18 t 17 count 32 raw 32 live 32 unresolved 0 sec 0.458335
+group 19 t 16 count 8 raw 8 live 8 unresolved 0 sec 0.458548
+group 20 t 14 count 48 raw 48 live 48 unresolved 0 sec 0.459015
+group 21 t 14 count 8 raw 8 live 8 unresolved 0 sec 0.459652
+group 22 t 14 count 60270 raw 60270 live 60270 unresolved 0 sec 0.471437
+group 23 t 14 count 30012 raw 30012 live 30012 unresolved 0 sec 0.476964
+group 24 t 14 count 108811 raw 108811 live 108811 unresolved 0 sec 0.49689
+group 25 t 15 count 2 raw 2 live 2 unresolved 0 sec 0.496998
+group 26 t 18 count 1681776 raw 1681776 live 1681776 unresolved 0 sec 0.776274
+group 27 t 9 count 28895184 raw 2629702 live 2629702 unresolved 0 sec 6.752
+group 28 t 14 count 108811 raw 108811 live 108811 unresolved 0 sec 6.77281
+group 29 t 17 count 144020 raw 144020 live 144020 unresolved 0 sec 6.79865
+group 30 t 17 count 144020 raw 144020 live 144020 unresolved 0 sec 6.82351
+group 31 t 8 count 1870176 raw 163006 live 163006 unresolved 0 sec 7.22939
+group 32 t 18 count 439560 raw 439560 live 439560 unresolved 0 sec 7.29985
+group 33 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.2999
+group 34 t 17 count 47960 raw 47960 live 47960 unresolved 0 sec 7.30834
+group 35 t 14 count 58322 raw 58322 live 58322 unresolved 0 sec 7.31854
+group 36 t 14 count 20448 raw 20448 live 20448 unresolved 0 sec 7.32209
+group 37 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.32213
+group 38 t 15 count 1217710 raw 1217710 live 1217710 unresolved 0 sec 7.53976
+group 39 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.53983
+group 40 t 7 count 48840 raw 0 live 0 unresolved 0 sec 7.55074
+group 41 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.55126
+group 42 t 15 count 1423248 raw 1423248 live 1423248 unresolved 0 sec 7.80514
+group 43 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.80619
+group 44 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.80813
+group 45 t 16 count 812 raw 812 live 812 unresolved 0 sec 7.80948
+group 46 t 16 count 544 raw 544 live 544 unresolved 0 sec 7.80994
+group 47 t 13 count 342 raw 342 live 342 unresolved 0 sec 7.81036
+group 48 t 16 count 1056 raw 1056 live 1056 unresolved 0 sec 7.81148
+group 49 t 16 count 1596 raw 1596 live 1596 unresolved 0 sec 7.81205
+group 50 t 16 count 1596 raw 1596 live 1596 unresolved 0 sec 7.81273
+group 51 t 14 count 33540 raw 33540 live 33540 unresolved 0 sec 7.82014
+group 52 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.8211
+group 53 t 13 count 342 raw 342 live 342 unresolved 0 sec 7.82151
+group 54 t 15 count 573600 raw 573600 live 573600 unresolved 0 sec 7.92667
+group 55 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.92711
+group 56 t 16 count 812 raw 812 live 812 unresolved 0 sec 7.92832
+group 57 t 13 count 272 raw 272 live 272 unresolved 0 sec 7.92897
+group 58 t 16 count 544 raw 544 live 544 unresolved 0 sec 7.92989
+group 59 t 6 count 672 raw 0 live 0 unresolved 0 sec 7.9309
+group 60 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.931
+group 61 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.9329
+group 62 t 14 count 58806 raw 58806 live 58806 unresolved 0 sec 7.94399
+group 63 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.94423
+group 64 t 12 count 2 raw 1 live 1 unresolved 0 sec 7.94578
+group 65 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.94598
+group 66 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.94605
+group 67 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.94722
+group 68 t 17 count 79600 raw 79600 live 79600 unresolved 0 sec 7.96123
+group 69 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.96127
+group 70 t 13 count 342 raw 342 live 342 unresolved 0 sec 7.96176
+group 71 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.96198
+group 72 t 16 count 1596 raw 1596 live 1596 unresolved 0 sec 7.96253
+group 73 t 16 count 1596 raw 1596 live 1596 unresolved 0 sec 7.963
+group 74 t 13 count 612 raw 306 live 306 unresolved 0 sec 7.96324
+group 75 t 16 count 1056 raw 1056 live 1056 unresolved 0 sec 7.96355
+group 76 t 13 count 342 raw 342 live 342 unresolved 0 sec 7.96382
+group 77 t 16 count 612 raw 612 live 612 unresolved 0 sec 7.96423
+group 78 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.96444
+group 79 t 13 count 342 raw 342 live 342 unresolved 0 sec 7.96484
+group 80 t 13 count 342 raw 342 live 342 unresolved 0 sec 7.96519
+group 81 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.96541
+group 82 t 12 count 2 raw 2 live 2 unresolved 0 sec 7.96585
+group 83 t 13 count 180 raw 180 live 180 unresolved 0 sec 7.96595
+group 84 t 13 count 342 raw 342 live 342 unresolved 0 sec 7.96627
+group 85 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.96656
+group 86 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.96726
+group 87 t 16 count 1596 raw 1596 live 1596 unresolved 0 sec 7.96781
+group 88 t 13 count 168 raw 168 live 168 unresolved 0 sec 7.96793
+group 89 t 15 count 2 raw 2 live 2 unresolved 0 sec 7.96801
+group 90 t 15 count 6 raw 6 live 6 unresolved 0 sec 7.9681
+group 91 t 13 count 180 raw 180 live 180 unresolved 0 sec 7.96837
+group 92 t 13 count 306 raw 306 live 306 unresolved 0 sec 7.96854
+group 93 t 16 count 448 raw 448 live 448 unresolved 0 sec 7.96901
+group 94 t 12 count 2 raw 2 live 2 unresolved 0 sec 7.96912
+group 95 t 13 count 272 raw 272 live 272 unresolved 0 sec 7.96987
+group 96 t 15 count 6 raw 6 live 6 unresolved 0 sec 7.97004
+group 97 t 6 count 432 raw 0 live 0 unresolved 0 sec 7.97071
+group 98 t 12 count 12 raw 4 live 4 unresolved 0 sec 7.97109
+group 99 t 12 count 2 raw 2 live 2 unresolved 0 sec 7.9714
+group 100 t 15 count 6 raw 6 live 6 unresolved 0 sec 7.97175
+group 101 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.9719
+group 102 t 13 count 342 raw 342 live 342 unresolved 0 sec 7.97216
+group 103 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.97242
+group 104 t 16 count 612 raw 612 live 612 unresolved 0 sec 7.97271
+group 105 t 16 count 612 raw 612 live 612 unresolved 0 sec 7.97295
+group 106 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.97316
+group 107 t 13 count 306 raw 306 live 306 unresolved 0 sec 7.97333
+group 108 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.97361
+group 109 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.9739
+group 110 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.9742
+group 111 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.97437
+group 112 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.97464
+group 113 t 13 count 342 raw 342 live 342 unresolved 0 sec 7.97482
+group 114 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.9751
+group 115 t 13 count 272 raw 272 live 272 unresolved 0 sec 7.97525
+group 116 t 12 count 3 raw 2 live 2 unresolved 0 sec 7.97533
+group 117 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.9756
+group 118 t 16 count 1056 raw 1056 live 1056 unresolved 0 sec 7.97601
+group 119 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.97628
+group 120 t 16 count 544 raw 544 live 544 unresolved 0 sec 7.97649
+group 121 t 13 count 306 raw 306 live 306 unresolved 0 sec 7.97669
+group 122 t 16 count 612 raw 612 live 612 unresolved 0 sec 7.97696
+group 123 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.97714
+group 124 t 15 count 2 raw 2 live 2 unresolved 0 sec 7.97723
+group 125 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.97757
+group 126 t 13 count 306 raw 306 live 306 unresolved 0 sec 7.97774
+group 127 t 16 count 544 raw 544 live 544 unresolved 0 sec 7.97801
+group 128 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.9781
+group 129 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.97828
+group 130 t 13 count 342 raw 342 live 342 unresolved 0 sec 7.9784
+group 131 t 12 count 4 raw 2 live 2 unresolved 0 sec 7.97861
+group 132 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.97869
+group 133 t 12 count 6 raw 4 live 4 unresolved 0 sec 7.97894
+group 134 t 12 count 2 raw 2 live 2 unresolved 0 sec 7.9791
+group 135 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.9792
+group 136 t 12 count 2 raw 2 live 2 unresolved 0 sec 7.97939
+group 137 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.97967
+group 138 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.97992
+group 139 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.98049
+group 140 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.98068
+group 141 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.98104
+group 142 t 15 count 2 raw 2 live 2 unresolved 0 sec 7.98121
+group 143 t 12 count 3 raw 2 live 2 unresolved 0 sec 7.98131
+group 144 t 15 count 2 raw 2 live 2 unresolved 0 sec 7.98157
+group 145 t 12 count 4 raw 2 live 2 unresolved 0 sec 7.9817
+group 146 t 12 count 2 raw 2 live 2 unresolved 0 sec 7.98215
+group 147 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.98247
+group 148 t 12 count 3 raw 2 live 2 unresolved 0 sec 7.98275
+group 149 t 16 count 1596 raw 1596 live 1596 unresolved 0 sec 7.98326
+group 150 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.98343
+group 151 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.98371
+group 152 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.98382
+group 153 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.98404
+group 154 t 12 count 4 raw 4 live 4 unresolved 0 sec 7.98418
+group 155 t 16 count 812 raw 812 live 812 unresolved 0 sec 7.9845
+group 156 t 16 count 360 raw 360 live 360 unresolved 0 sec 7.98468
+group 157 t 16 count 812 raw 812 live 812 unresolved 0 sec 7.98501
+group 158 t 13 count 180 raw 180 live 180 unresolved 0 sec 7.98514
+group 159 t 15 count 6 raw 6 live 6 unresolved 0 sec 7.98547
+group 160 t 13 count 496 raw 496 live 496 unresolved 0 sec 7.98635
+group 161 t 12 count 4 raw 2 live 2 unresolved 0 sec 7.98717
+group 162 t 12 count 4 raw 4 live 4 unresolved 0 sec 7.98736
+group 163 t 12 count 6 raw 3 live 3 unresolved 0 sec 7.98741
+group 164 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.98794
+group 165 t 13 count 272 raw 272 live 272 unresolved 0 sec 7.98811
+group 166 t 15 count 4 raw 4 live 4 unresolved 0 sec 7.98829
+group 167 t 13 count 272 raw 272 live 272 unresolved 0 sec 7.98844
+group 168 t 12 count 2 raw 2 live 2 unresolved 0 sec 7.98862
+group 169 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.98871
+group 170 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.98887
+group 171 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.98917
+group 172 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.98931
+group 173 t 15 count 2 raw 2 live 2 unresolved 0 sec 7.98941
+group 174 t 15 count 2 raw 2 live 2 unresolved 0 sec 7.98948
+group 175 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.98964
+group 176 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.99003
+group 177 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.99021
+group 178 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.99054
+group 179 t 15 count 2 raw 2 live 2 unresolved 0 sec 7.99067
+group 180 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.99087
+group 181 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.99102
+group 182 t 12 count 2 raw 1 live 1 unresolved 0 sec 7.99135
+group 183 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.99144
+group 184 t 12 count 3 raw 2 live 2 unresolved 0 sec 7.99147
+group 185 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.99167
+group 186 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.99171
+group 187 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.99184
+group 188 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.992
+group 189 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.99319
+group 190 t 15 count 2 raw 2 live 2 unresolved 0 sec 7.99322
+group 191 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.9935
+group 192 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.99375
+group 193 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.99387
+group 194 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.99395
+group 195 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.99421
+group 196 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.99428
+group 197 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.99443
+group 198 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.99457
+group 199 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.99478
+group 200 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.99487
+group 201 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.99595
+group 202 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.99622
+group 203 t 15 count 2 raw 2 live 2 unresolved 0 sec 7.99719
+group 204 t 15 count 3 raw 3 live 3 unresolved 0 sec 7.99742
+group 205 t 12 count 1 raw 1 live 1 unresolved 0 sec 7.99934
+group 206 t 12 count 2 raw 2 live 2 unresolved 0 sec 7.99997
+group 207 t 12 count 4 raw 4 live 4 unresolved 0 sec 8.00152
+group 208 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.00331
+group 209 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.00348
+group 210 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.00399
+group 211 t 15 count 18 raw 18 live 18 unresolved 0 sec 8.00408
+group 212 t 12 count 8 raw 8 live 8 unresolved 0 sec 8.00538
+group 213 t 12 count 4 raw 4 live 4 unresolved 0 sec 8.00566
+group 214 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.00598
+group 215 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.0061
+group 216 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.00721
+group 217 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.00753
+group 218 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.00774
+group 219 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.00798
+group 220 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.00809
+group 221 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.00921
+group 222 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.00965
+group 223 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.01
+group 224 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.01014
+group 225 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.01129
+group 226 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.01199
+group 227 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.01209
+group 228 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.01228
+group 229 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.01295
+group 230 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.01323
+group 231 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.01402
+group 232 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.01421
+group 233 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.01473
+group 234 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.01541
+group 235 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.01601
+group 236 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.01626
+group 237 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.01706
+group 238 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.01723
+group 239 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.01838
+group 240 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.01926
+group 241 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.01986
+group 242 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02106
+group 243 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02127
+group 244 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.02205
+group 245 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02222
+group 246 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.02307
+group 247 t 12 count 8 raw 2 live 2 unresolved 0 sec 8.0236
+group 248 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.02434
+group 249 t 12 count 4 raw 2 live 2 unresolved 0 sec 8.02464
+group 250 t 15 count 6 raw 6 live 6 unresolved 0 sec 8.02487
+group 251 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02491
+group 252 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.02498
+group 253 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.02507
+group 254 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.02538
+group 255 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02563
+group 256 t 12 count 3 raw 2 live 2 unresolved 0 sec 8.02587
+group 257 t 12 count 3 raw 2 live 2 unresolved 0 sec 8.026
+group 258 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02618
+group 259 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02633
+group 260 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.02648
+group 261 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02681
+group 262 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02717
+group 263 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02725
+group 264 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02734
+group 265 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02772
+group 266 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02784
+group 267 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02796
+group 268 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02811
+group 269 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02829
+group 270 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.02852
+group 271 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.02872
+group 272 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.0289
+group 273 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.02903
+group 274 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.02928
+group 275 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.02968
+group 276 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.0299
+group 277 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.03003
+group 278 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03023
+group 279 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03067
+group 280 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.03101
+group 281 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03129
+group 282 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03134
+group 283 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03201
+group 284 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.03213
+group 285 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.03239
+group 286 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.0327
+group 287 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.03291
+group 288 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03316
+group 289 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.03328
+group 290 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.03336
+group 291 t 12 count 6 raw 2 live 2 unresolved 0 sec 8.03352
+group 292 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.03374
+group 293 t 15 count 36 raw 36 live 36 unresolved 0 sec 8.03421
+group 294 t 15 count 6 raw 6 live 6 unresolved 0 sec 8.03425
+group 295 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.03448
+group 296 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03461
+group 297 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03484
+group 298 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.03496
+group 299 t 15 count 6 raw 6 live 6 unresolved 0 sec 8.03506
+group 300 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.0353
+group 301 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.03551
+group 302 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.0357
+group 303 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03587
+group 304 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03589
+group 305 t 12 count 2 raw 1 live 1 unresolved 0 sec 8.03729
+group 306 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03749
+group 307 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.03785
+group 308 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.0381
+group 309 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03829
+group 310 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03846
+group 311 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.0386
+group 312 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.03876
+group 313 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.03895
+group 314 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.03963
+group 315 t 15 count 3 raw 3 live 3 unresolved 0 sec 8.03987
+group 316 t 12 count 4 raw 4 live 4 unresolved 0 sec 8.04001
+group 317 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.04012
+group 318 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.04119
+group 319 t 15 count 2 raw 2 live 2 unresolved 0 sec 8.04141
+group 320 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.04158
+group 321 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.04207
+group 322 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.04222
+group 323 t 12 count 1 raw 1 live 1 unresolved 0 sec 8.04241
+group 324 t 15 count 4 raw 4 live 4 unresolved 0 sec 8.04252
+group 325 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.04289
+group 326 t 12 count 4 raw 2 live 2 unresolved 0 sec 8.04315
+group 327 t 12 count 2 raw 2 live 2 unresolved 0 sec 8.04335
+total 37091254 raw 9064950 live 9064950 unresolved 0 sec 8.04336

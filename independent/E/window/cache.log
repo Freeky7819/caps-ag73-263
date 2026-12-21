@@ -1,0 +1,4 @@
+read sec 6.16991
+2 PP 16 16 15 15 raw 85122258 fit 79105587 cut 78618955 inspected 972 accepted 0 timeout 0 sec 103.499 total 109.67
+3 PP 16 16 16 15 raw 116799053 fit 27621609 cut 27605020 inspected 6934 accepted 0 timeout 0 sec 35.9003 total 145.57
+4 PP 17 15 14 16 raw 192392776 fit 189036498 cut 188532791 inspected 430 accepted 0 timeout 0 sec 399.455 total 545.025

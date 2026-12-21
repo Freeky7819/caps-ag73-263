@@ -1,0 +1,9 @@
+read sec 0.977971
+5 PP 16 15 15 17 raw 80752108 fit 70840691 cut 70722798 inspected 3126 accepted 0 timeout 0 sec 20.8053 total 21.7834
+6 PP 16 17 17 12 raw 25930075 fit 11240406 cut 11238754 inspected 0 accepted 0 timeout 0 sec 2.35402 total 24.1376
+7 PP 16 17 17 13 raw 25930075 fit 2780465 cut 2780388 inspected 0 accepted 0 timeout 0 sec 0.428458 total 24.5663
+8 PP 16 17 15 14 raw 37904370 fit 30012232 cut 29571467 inspected 0 accepted 0 timeout 0 sec 5.70487 total 30.2713
+9 PP 16 14 16 17 raw 36117652 fit 32434343 cut 32012160 inspected 0 accepted 0 timeout 0 sec 12.6455 total 42.917
+10 PP 16 17 15 15 raw 37904370 fit 11583737 cut 11471336 inspected 0 accepted 0 timeout 0 sec 2.49908 total 45.4163
+11 PP 16 17 13 16 raw 14888442 fit 9845671 cut 9792131 inspected 0 accepted 0 timeout 0 sec 1.33276 total 46.7492
+12 PP 16 17 14 16 raw 12560605 fit 10229950 cut 10161610 inspected 0 accepted 0 timeout 0 sec 3.23747 total 49.9868

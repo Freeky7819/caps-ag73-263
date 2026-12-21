@@ -1,58 +1,303 @@
 \documentclass[11pt]{article}
-\usepackage[margin=2.5cm]{geometry}
-\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
-\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}
-\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,enumitem,array}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
 \newcommand{\F}{\mathbb{F}_3}
+\newcommand{\repo}{\url{https://github.com/Freeky7819/caps-ag73-263}}
 \title{Caps in $\mathrm{AG}(7,3)$ have at most 263 points:\\ a computer-assisted proof with independent verification}
 \author{Damjan \v{Z}akelj\\ \small independent researcher, Ljubljana, Slovenia}
-\date{December 2026 \quad (draft)}
+\date{December 2026 \quad (preprint, version 1)}
 \begin{document}\maketitle
+
 \begin{abstract}
-A cap in $\F^n$ is a set with no three distinct points summing to zero. Let $a(n)$ be the largest size of a cap. The values $a(n)$ are known for $n\le 6$, the last one being $a(6)=112$ with a unique extremal cap. For $n=7$ the best published bounds are $236\le a(7)\le 288$. We prove $a(7)\le 263$. The proof combines structural statements about caps in $\F^6$ that are close to or far from the $112$-cap with moment identities over the $1093$ directions of $\F^7$. All six-dimensional statements are derived from published inputs only (Potechin; Thackeray's theorem that every $110$-cap lies in a $112$-cap) and were re-derived from scratch by independent computational windows that did not see the main argument; all computations were repeated on two platforms. The work was carried out with substantial AI assistance; we describe the verification protocol in detail.
+A cap in $\F^n$ is a set with no three distinct points summing to zero. Let $a(n)$ be the largest size of a cap. The values $a(n)$ are known for $n\le 6$, the last being $a(6)=112$ with a unique extremal cap, and for $n=7$ the published bounds are $236\le a(7)\le 288$. We prove $a(7)\le 263$. The argument has two layers. The first is a set of structural statements about caps in $\F^6$ of size $98$ to $104$, measuring how far such a cap can be from the $112$-cap; for instance, every $102$-cap shares at least $84$ points with some $112$-cap. The second fixes a hypothetical $264$-cap in $\F^7$, chooses a direction singled out by two exact moment identities over the $1093$ directions, and excludes every possible profile of that direction by integer certificates over the $364$ pencils inside its hyperplanes. All certificates are checked by short verifiers that use exact integer arithmetic and no solver. The key six-dimensional statements were re-proved from scratch by separate computational ``windows'' that never saw the main argument; the closing step was audited by a separate referee window; and the whole computation was reproduced from a clean copy of the public package on a second platform. The work was done with substantial AI assistance, which we describe.
 \end{abstract}
 
+\tableofcontents
+
 \section{Introduction}
-% history: Edel--Ferret--Landjev--Storme 2002; Potechin 2008 (a(6)=112, uniqueness); Thackeray 2022 (a(7) <= 288).
-% recent unreviewed preprints/repositories: Hashimoto (286), Correia (284), Shao (268).
-% our result and its structure; timestamps: Zenodo 10.5281/zenodo.25454226 (263), 10.5281/zenodo.25463147 (261).
 
-\section{Notation}
-\begin{definition} A \emph{direction} in $\F^n$ is a nonzero linear functional up to sign; its three level sets are the \emph{layers}. The \emph{profile} of a set $X$ in a direction is the non-increasing triple of layer sizes $(r,s,t)$.\end{definition}
-\begin{definition} A cap $X\subset\F^6$ is \emph{distant} if $|X\cap M|\le 83$ for every $112$-cap $M$, and \emph{near} otherwise.\end{definition}
+A \emph{cap} in the affine space $\mathrm{AG}(n,3)=\F^n$ is a set of points no three of which are collinear; equivalently, no three distinct points $x,y,z$ satisfy $x+y+z=0$. The maximum size $a(n)$ is known for $n\le 6$:
+\[a(1),\dots,a(6)=2,4,9,20,45,112.\]
+The values $a(5)=45$ and $a(6)=112$ are due to Edel, Ferret, Landjev and Storme~\cite{EFLS} and Potechin~\cite{Pot}; the $112$-cap is unique up to affine equivalence (the \emph{Hill cap}). For $n=7$ the lower bound $a(7)\ge 236$ comes from the construction of Calderbank and Fishburn~\cite{CF}, and Thackeray~\cite{Th7} proved $a(7)\le 288$ while extending the classification of large caps in dimensions $5$ and $6$~\cite{Th5,Th7}. Several unreviewed preprints and repositories report further improvements; we note them in \S\ref{sec:related}.
 
-\section{Six-dimensional inputs}
-\begin{theorem}[Thackeray] Every $110$-cap in $\F^6$ is contained in a $112$-cap.\end{theorem}
-\begin{proposition}[ladder] For $104\le n\le 109$ every $n$-cap in $\F^6$ extends by one point; hence it is contained in a $112$-cap.\end{proposition}
-\begin{proposition} Every $103$-cap $X\subset\F^6$ satisfies $|X\cap M|\ge 102$ for some $112$-cap $M$.\end{proposition}
-\begin{proposition} There is no distant $102$-cap in $\F^6$.\end{proposition}
-\begin{proposition}\label{ozki} Let $X$ be a $101$-cap with two non-parallel sections of size $\ge 41$ meeting in $\ge 10$ points. Then $|X\cap M|\ge 100$ for some $112$-cap $M$. Consequently a distant $101$-cap has at most three hyperplanes with $\ge 41$ points.\end{proposition}
-% plus H3, H4 (distant 101 and 98), PRESEK (near caps of size >= 99 have at most one point outside a 112-cap).
+\begin{theorem}\label{thm:main}
+$a(7)\le 263$.
+\end{theorem}
 
-\section{Two-direction grids}
-% 3x3 grids, the 64 grids, reduction (D1).
+Since every cap of size larger than $264$ contains a $264$-cap, it suffices to show that $\F^7$ contains no cap with exactly $264$ points. This is what we prove.
 
-\section{Moments in $\F^7$ and the closing step}
-For a profile $(a,b,c)$ with $N=a+b+c$ put $V=a^2+b^2+c^2-ab-bc-ca$, $H=(3a-N)(3b-N)(3c-N)$. Summing over the 1093 directions of $\F^7$,
-\[\sum V=\tfrac{N(2187-N)}{2},\qquad \sum H=N(2187-N^2).\]
-% critical directions; first critical direction; SIDRO, KOREN; profiles E,F,G,H; certificates.
-\begin{theorem} $a(7)\le 263$.\end{theorem}
+\paragraph{Priority record.} The statement, the full chain and its hash manifest were time-stamped on Zenodo before this write-up: \href{https://doi.org/10.5281/zenodo.25454226}{10.5281/zenodo.25454226} (263). A separate record for a not yet independently verified chain towards $261$ is \href{https://doi.org/10.5281/zenodo.25463147}{10.5281/zenodo.25463147}; this paper does not rely on it.
 
-\section{Computations and verification}
-\begin{tabular}{lll}\toprule Step & Method & Independent check\\\midrule
-ladder 109--104 & extension search & window F4, Linux rerun\\
-103, 102 & pair search, certificates & windows F, E; 6.4$\cdot10^9$ positions\\
-Prop.~\ref{ozki} & pair search & window F5\\
-64 grids & integer certificates & window D1\\
-closing step & cost certificates & referee window R\\\bottomrule\end{tabular}
+\subsection{Proof at a glance}\label{sec:glance}
+Call a cap $X\subset\F^6$ \emph{distant} if $|X\cap M|\le 83$ for every $112$-cap $M$, and \emph{near} otherwise.
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2em]
+\item \textbf{Six dimensions.} Starting only from published results ($a(4),a(5),a(6)$, uniqueness of the $112$-cap, and Thackeray's theorem that every $110$-cap lies in a $112$-cap) we establish: every $104$-cap lies in a $112$-cap; every $103$-cap shares $\ge 102$ points with a $112$-cap; there is \emph{no distant $102$-cap}; a near cap of size $\ge 99$ has at most one point outside its $112$-cap; and three finer statements about distant caps of size $101$ and $\ge 98$ (Section~\ref{sec:six}).
+\item \textbf{Two exact moments in seven dimensions.} For a $264$-cap $K\subset\F^7$ the sums over all $1093$ directions of a quadratic and a cubic function of the profile are known exactly (Lemma~\ref{lem:moments}). Hence some direction is \emph{critical}: its profile cannot be balanced in a precise sense. We work with the lexicographically largest critical profile (Section~\ref{sec:moments}).
+\item \textbf{Pencils and certificates.} Fix that direction, with layers $X,Y,Z$ in three parallel hyperplanes. Every one of the $364$ directions inside the hyperplane cuts each layer into three cells, giving a $3\times 3$ \emph{grid}. Linear statistics of grids have known (or sign-known) averages over the $364$ pencils. An integer weight vector that is strictly negative on every admissible grid, but has nonnegative average for a real cap, excludes the profile (Lemma~\ref{lem:cert}). Six-dimensional facts enter as restrictions on which grids are admissible.
+\item \textbf{Closing.} Profiles with a layer of size $\ge 103$, and those with top layer $102$, are excluded by certificates together with ``no distant $102$-cap''. The four remaining profiles $(101,101,62)$, $(101,100,63)$, $(101,99,64)$, $(100,100,64)$ are excluded one by one (Section~\ref{sec:closing}). No critical direction remains, contradicting step~2.
+\end{enumerate}
 
-\section{AI assistance and limitations}
-% summary of AI_DISCLOSURE.md
+\subsection{How the proof was checked}
+The proof is computer-assisted. Every exhaustive search ends in an explicit object (a list of representatives, a witness, or an integer certificate) that a short verifier re-checks with exact integer arithmetic, without a solver. Beyond reproduction we used a stricter protocol (Section~\ref{sec:verification}): each key six-dimensional statement was given to a fresh computational window together with only a ``prove \emph{or} disprove'' prompt and a list of permitted published inputs; that window wrote its own argument and code without seeing ours. The closing step was given to a separate referee window with the instruction to look for errors; it found one genuine gap (an input that was not on the permitted list), which was then closed by another blind window. The full package reproduces from a clean copy on Linux (Appendix~\ref{app:repro}).
+
+\section{Notation and two elementary tools}\label{sec:notation}
+
+\begin{definition}
+A \emph{direction} in $\F^n$ is a nonzero linear functional $u$ up to sign; there are $(3^n-1)/2$ of them ($1093$ for $n=7$, $364$ for $n=6$, $121$ for $n=5$). Its \emph{layers} are the three parallel hyperplanes $u=0,1,2$. The \emph{profile} of a set $X$ in direction $u$ is the non-increasing triple $(r,s,t)$ of the sizes of the three sections.
+\end{definition}
+
+For a profile $p=(a,b,c)$ with $N=a+b+c$ put
+\[V(p)=a^2+b^2+c^2-ab-bc-ca,\qquad H(p)=(3a-N)(3b-N)(3c-N).\]
+Both are symmetric, $V\ge 0$, and $V=0$ only at $a=b=c$.
+
+\begin{lemma}[two moments]\label{lem:moments}
+Let $X\subset\F^n$ be a cap with $N$ points and write $q=3^n$. Summing over all $(q-1)/2$ directions,
+\[\sum_u V(p_u)=\frac{N(q-N)}{2},\qquad \sum_u H(p_u)=N(q-N^2).\]
+\end{lemma}
+\begin{proof}
+Let $\omega=e^{2\pi i/3}$ and $f(u)=\sum_{x\in X}\omega^{u\cdot x}$ for $u\in\F^n$. If $n_0,n_1,n_2$ are the layer sizes of $u$, then $3n_j=\sum_{t=0}^{2}\omega^{-tj}f(tu)$, so $3n_j-N=\omega^{-j}f(u)+\omega^{j}\overline{f(u)}$. Hence $\sum_j(3n_j-N)^2=6|f(u)|^2$ and $\sum_j(3n_j-N)^3=6\,\mathrm{Re}\,f(u)^3$. Since $\sum_j(3n_j-N)=0$ we have $V=\tfrac16\sum_j(3n_j-N)^2=|f(u)|^2$ and $H=\tfrac13\sum_j(3n_j-N)^3=2\,\mathrm{Re}f(u)^3$. Since $f(-u)=\overline{f(u)}$, a direction $\pm u$ contributes $|f(u)|^2+|f(-u)|^2=2V$ and $f(u)^3+f(-u)^3=2\,\mathrm{Re}f(u)^3=H$. By orthogonality, $\sum_{u\in\F^n}|f(u)|^2=qN$ and $\sum_{u\in\F^n}f(u)^3=q\cdot\#\{(x,y,z)\in X^3:x+y+z=0\}$. For a cap the only such triples are $x=y=z$ (if two of the points are equal the third equals them too, and three distinct points are excluded), so the count is $N$. Removing the term $u=0$, which is $N^2$ resp.\ $N^3$, gives $2\sum_uV=qN-N^2$ and $\sum_uH=qN-N^3$.
+\end{proof}
+
+For $n=7$, $N=264$: $\sum V=253{,}836$ and $\sum H=264(2187-264^2)$.
+
+\paragraph{Pencils and grids.} Fix a direction $u$ of $\F^7$ and identify each layer with $\F^6$. A direction $w$ of $\F^6$ determines a pencil of directions of $\F^7$ containing $u$ (the $3$ further directions $w+tu$, $t\in\F$, up to sign; see Lemma~\ref{lem:pencil}). Cutting the three layers $X,Y,Z$ by the three levels of $w$ gives a $3\times 3$ array of cell sizes, the \emph{grid} of $w$: its rows are the layers of $u$, and its other ``diagonals'' $(x_i,y_{i+r},z_{i-r})$ list the layers of the three further directions of the pencil, after an affine normalisation. The same construction one dimension lower gives grids for two directions of $\F^6$.
+
+\begin{lemma}\label{lem:pencil}
+Let $Q$ be any function of a profile. Summing the profiles of $X\cap L$ ($L$ a layer of $u$) over the $364$ directions $w$ of the layer, and summing $Q$ of the three further profiles of each pencil over all pencils, each recover the corresponding sums over directions of $\F^6$ and $\F^7\setminus\{u\}$ respectively.
+\end{lemma}
+\begin{proof}
+The directions of $\F^7$ other than $u$ are partitioned by the pencils through $u$ into $364$ triples, one for each direction of $\F^7/\langle u\rangle\cong\F^6$; restricted to a layer, the members of a triple induce the same direction $w$.
+\end{proof}
+
+\begin{lemma}[cost certificates]\label{lem:cert}
+Let $\phi_1,\dots,\phi_m$ be integer-valued functions of a grid such that, for the configuration under study, $\sum_w\phi_j(\text{grid}_w)$ is $0$ for $j\le m_0$ and $\ge 0$ for $j>m_0$. Let $\mathcal G$ be a set of grids that contains every grid occurring in the configuration. If there are integers $\lambda_j$, with $\lambda_j\ge0$ for $j>m_0$, such that $\sum_j\lambda_j\phi_j(g)<0$ for all $g\in\mathcal G$, the configuration does not exist.
+\end{lemma}
+\begin{proof}
+Summing $\sum_j\lambda_j\phi_j$ over the $364$ grids gives a negative number, but by the hypotheses on the sums it is $\ge0$.
+\end{proof}
+
+Every exclusion in Sections~\ref{sec:moments}--\ref{sec:closing}, and the $64$-grid reduction of Section~\ref{sec:six}, is an instance of Lemma~\ref{lem:cert}. The \emph{statistics} $\phi_j$ are moments of rows (from Lemma~\ref{lem:moments} applied inside a layer: $364V(q)-n(729-n)/2$ and $364H(q)-n(729-n^2)$ have average zero for a row $q$ of size $n$), counts of triples on transversal lines of the grid (average zero because a cap has no line), and indicators whose averages are fixed or bounded by six-dimensional geometry (for example ``this cell has at least $41$ points'', ``the centroid of this layer lies in this cell''). The set $\mathcal G$ is cut down by the six-dimensional statements of Section~\ref{sec:six}, by the restriction that no strictly larger profile is critical (when we treat the first critical direction), and by transversal sums never exceeding $112$. A certificate records $\mathcal G$ implicitly (by the branch data and filters) and $\lambda$ explicitly; the verifier enumerates $\mathcal G$ up to symmetry and checks the strict inequality for each grid.
+
+\section{Six-dimensional inputs}\label{sec:six}
+
+Let $M$ always denote a $112$-cap in $\F^6$. By uniqueness all such caps are affine images of one standard Hill cap; its symmetry group has order $80{,}640$ and, in suitable coordinates, $M$ is the set of zeros of a quadratic form. In the standard Hill cap, $56$ directions have profile $(45,45,22)$ (the \emph{special} directions) and $308$ have $(40,36,36)$; through each point outside $M$ other than the centroid pass exactly $10$ secants of $M$, through the centroid $56$.
+
+\subsection{Published inputs}
+\begin{enumerate}[label=(P\arabic*)]
+\item $a(4)=20$, $a(5)=45$, $a(6)=112$, and the $112$-cap is unique up to affine equivalence~\cite{EFLS,Pot}.
+\item \textbf{Thackeray}~\cite[Thm.~3.9]{Th7}: every $110$-cap in $\F^6$ is contained in a $112$-cap.
+\end{enumerate}
+Parts of the main chain also use the classification of caps of size $\ge 41$ in $\F^5$~\cite{Th5,EFLS}. The independent windows were either permitted these classifications or built their own catalogues; this is recorded per statement in Table~\ref{tab:status}.
+
+\subsection{Statements proved here}
+
+\begin{proposition}[extension ladder]\label{prop:ladder}
+For $104\le n\le 109$, every $n$-cap in $\F^6$ extends to an $(n+1)$-cap. Consequently every cap in $\F^6$ with at least $104$ points is contained in a $112$-cap.
+\end{proposition}
+\emph{Method.} Downward induction from (P2). For each $n$ the search fixes a cap and looks for an extending point; an $n$-cap with no extension would be written to an output file, and all output files are empty. Window F4 proved $109\to104$ from (P2) alone (leaf counts per level from $109$ down to $104$: $210$; $4{,}807$; $103{,}639$; $218{,}840$; $3{,}131{,}419$; $16{,}216{,}370$, all with zero failures); the earlier window F had proved the case $104$ from the premise ``$\ge105$ is contained'', which F4 replaced by (P2).
+
+\begin{proposition}\label{prop:103}
+Every $103$-cap $X\subset\F^6$ satisfies $|X\cap M|\ge 102$ for some $112$-cap $M$. In particular there is no distant $103$-cap.
+\end{proposition}
+\emph{Method.} For each $103$-cap the search finds two points whose addition (after one deletion) yields a $104$-cap; Proposition~\ref{prop:ladder} then places all but at most one point in a $112$-cap. The search visited $2{,}822{,}663{,}994$ nodes and $37{,}890{,}108$ leaves; its list of unresolved leaves is empty.
+
+\begin{proposition}[P102]\label{prop:102}
+There is no distant $102$-cap in $\F^6$.
+\end{proposition}
+\emph{Method (window F).} Hyperplane sections of size $41$ to $45$ in a distant $102$-cap are excluded by moment certificates (two exceptional profiles, $(41,38,23)$ and $(42,39,21)$, need one further certificate); in the remaining case the configurations are enumerated exhaustively as pairs of sections. The final part, $6{,}426{,}093{,}440$ positions, was run on a $52$-core server and left $0$ unresolved. A second route, the one used in the main chain, combines the $64$-grid reduction below with an exhaustive exclusion of those grids in distant $102$-caps.
+
+\begin{proposition}[near caps, PRESEK]\label{prop:presek}
+Let $A\subset\F^6$ be a cap with $|A|\ge 99$ and $|A\cap M|\ge 84$ for some $112$-cap $M$. Then $|A\setminus M|\le1$, and $A\subseteq M$ when $|A|\ge104$. Moreover the $112$-cap $M$ is then unique.
+\end{proposition}
+\emph{Proof sketch.} Put $d=|M\setminus A|$ and $k=|A\setminus M|$. Each outside point $y\neq$ centroid lies on $10$ disjoint secants of $M$, and $A$ must delete at least one endpoint of each; let $T_y$ be a choice of one deleted endpoint per secant. Two blocks of secant endpoints meet in at most $5$ points. Double counting the $10k$ chosen endpoints over the $d$ deleted points gives $\sum_i\binom{r_i}{2}\ge d\binom{s}{2}+st$ ($10k=ds+t$), while the pairwise intersections are bounded by the structure of the graph of ``$5$-overlaps''. For $d\le18$ this leaves only $k=1$; for $19\le d\le 28$ an exhaustive search over the $18$ representatives of $(x,T_x)$ and the forced deletions shows that no configuration with $k\ge2$ reaches the required number of zero-weight additions. Two distinct $112$-caps share at most $83$ points, which gives uniqueness. The verifier recomputes everything from the standard model.
+
+\begin{proposition}[distant $101$-caps]\label{prop:h3}
+Let $X\subset\F^6$ be a distant $101$-cap.
+\begin{enumerate}[label=(\alph*)]
+\item\label{h3} If $X$ has profile $(r,s,t)$ with $r\ge43$ in some direction, then $s\le39$ in that direction.
+\item\label{ozki} (OZKI101) If two non-parallel hyperplanes $H_1,H_2$ satisfy $|X\cap H_i|\ge41$, then $|X\cap H_1\cap H_2|\le 9$. Consequently $X$ has at most three affine hyperplanes with at least $41$ points.
+\end{enumerate}
+\end{proposition}
+\emph{Method.} For (a), a section of size $\ge43$ lies in a $45$-cap. A search shows that every $4$-flat of a neighbouring section then has at most $16$ points: a $4$-flat with $17$ points either forces too many ``holes'' in the third layer or yields a witness $112$-cap meeting $X$ in $\ge84$ points. A lemma on $40$-caps in $\F^5$ turns this into $s\le39$. For (b), window F5 proved the stronger statement that two non-parallel $\ge41$ sections meeting in $\ge10$ points force $|X\cap M|\ge100$ for some $M$, using its own catalogue of $5$-dimensional caps. The consequence follows by counting: four pairwise non-parallel such hyperplanes would cover at least $4\cdot41-6\cdot9=110>101$ points, and parallel ones are disjoint.
+
+\begin{proposition}[distant caps of size $\ge98$]\label{prop:h4}
+A distant cap in $\F^6$ with at least $98$ points has, over all $364$ directions together, at most one affine hyperplane with at least $42$ points.
+\end{proposition}
+\emph{Method.} Two parallel sections of size $\ge42$ lie in $45$-caps (or one is the exceptional $42$-cap $\Delta$ of~\cite{Th5}); the negative of the third section must avoid the sumset of the first two, which leaves too little room unless the three sections complete to a $112$-cap. Non-parallel pairs are reduced to parallel ones by deleting points outside their union.
+
+\paragraph{Local lemmas used inside certificates.} The certificates also use a few local facts about the Hill cap that are re-derived by their verifiers: three distinct translates of $M$ share at most $5$ points; a $45$-cap meets a central $40$-section and a side $36$-section of $M$ in at most $25$ and $33$ points; after two near layers with total deletion budget $d\le 20$ the complement of their sumset has at most $27$ ($d\le16$) or $40,45,50,56$ ($d=17,\dots,20$) points (RAZMIK, checked over $27{,}314{,}496$ positions).
+
+\subsection{The $64$-grid reduction}
+
+Let $X$ be a $102$-cap in $\F^6$ in which every hyperplane has at most $42$ points and at most one hyperplane in total has $\ge41$ points. Write $P=(40,40,22)$ and $Q=(40,39,23)$.
+
+\begin{proposition}[D1]\label{prop:64}
+Such an $X$ contains one of $64$ explicit two-direction grids: $38$ of type $PP$, $21$ of type $PQ$ and $5$ of type $QQ$, with a $40/40$ cell of size $16$ to $19$ (Table~\ref{tab:64}).
+\end{proposition}
+\emph{Method.} The two moments of Lemma~\ref{lem:moments} in $\F^6$ force at least $12$ directions of type $P$ or $Q$. Counting all views of $P$ and $Q$ in one pencil, a single integer certificate excludes the $80{,}123$ of the $80{,}334$ admissible pencil configurations that avoid the list (maximum cost $-9{,}461{,}436$). The independent window D proved the same reduction with its own $12$ certificates.
+
+\begin{table}[h]\centering\small
+\begin{tabular}{lrrrrr}\toprule
+type & $a=16$ & $a=17$ & $a=18$ & $a=19$ & total\\\midrule
+$PP$ & 3 & 14 & 16 & 5 & 38\\
+$PQ$ & 0 & 6 & 10 & 5 & 21\\
+$QQ$ & 0 & 1 & 2 & 2 & 5\\\bottomrule
+\end{tabular}
+\caption{The $64$ grids by type and size $a$ of the common $40/40$ cell.}\label{tab:64}
+\end{table}
+
+The exclusion of all $64$ grids in a \emph{distant} $102$-cap is a geometric search ($5{,}819$ blocks, $3{,}134{,}809{,}451$ position pairs, $15{,}646{,}695$ re-checks with a witness, none open). The restriction to distant caps is essential: grids such as $(16,15,15,16)$ do occur in $102$-caps contained in a $112$-cap, so whenever the search finds a completion near some $112$-cap it re-searches the same pair, requiring at least $19$ points outside that witness. Together with the six-dimensional facts ``a distant $102$-cap has all sections $\le42$ and at most one section $\ge41$'' this gives the second route to Proposition~\ref{prop:102}.
+
+\section{Moments in seven dimensions and critical directions}\label{sec:moments}
+
+Let $K\subset\F^7$ be a $264$-cap. Its $1093$ profiles have $N=264$; there are $469$ non-increasing profiles with largest entry at most $112$. Put $v=V$ and $h=H$ (for $N=264$ the balanced profile $(88,88,88)$ has $V=H=0$).
+
+\begin{definition}
+A profile $p$ is \emph{critical} if $v(p)>0$ and $h(p)\sum_uv\le v(p)\sum_uh$, with the exact sums of Lemma~\ref{lem:moments}.
+\end{definition}
+
+\begin{lemma}
+$K$ has a critical direction.
+\end{lemma}
+\begin{proof}
+If not, every direction with $v>0$ has $h\sum v>v\sum h$, and directions with $v=0$ have $h=0$. Summing over directions with $v>0$ gives $\sum h\cdot\sum v>\sum v\cdot\sum h$, a contradiction since $\sum v>0$.
+\end{proof}
+
+Of the $469$ profiles, $119$ are critical. We order profiles lexicographically and call the largest critical profile that occurs in $K$ the \emph{first critical direction}. When we examine a candidate for the first critical direction we may forbid every lexicographically larger critical profile in all other directions; smaller ones and all non-critical ones stay allowed.
+
+\begin{lemma}\label{lem:big}
+No critical profile of $K$ has second entry $\ge103$.
+\end{lemma}
+\begin{proof}
+If $b\ge103$, the two large layers are not distant (Proposition~\ref{prop:103}), so by Propositions~\ref{prop:ladder} and~\ref{prop:presek} each lies in a $112$-cap up to at most one point at size $103$. The negative of the third layer must lie in the complement of the sumset of the two large layers, and the bound of RAZMIK on that complement is smaller than $c$ for each of the $55$ critical profiles in question.
+\end{proof}
+
+\section{The closing step}\label{sec:closing}
+
+Throughout, $K$ is a $264$-cap in $\F^7$, $u$ its first critical direction, $(a,b,c)$ the profile and $X,Y,Z$ the layers of sizes $a,b,c$. For a layer $L$ we say $L$ is \emph{contained} ($L\subseteq M$ for a $112$-cap $M$), has \emph{one exception} ($|L\setminus M|=1$) or is \emph{distant}. By Propositions~\ref{prop:103}, \ref{prop:102} and \ref{prop:presek}, a layer of size $\ge99$ is of one of these three kinds, and of size $\ge102$ it is not distant.
+
+\begin{proposition}[first step]\label{prop:first}
+If $a\ge103$, then $(a,b,c)=(104,98,62)$, $X$ is contained in a $112$-cap and $Y$ is not. If $a=102$, then $99\le b\le102$ and every layer of size $102$ in direction $u$ is distant.
+\end{proposition}
+\emph{Certificate} \texttt{prva264}: $59$ branches, $50{,}960{,}911$ grids, maximal cost $-352{,}385$. The statistics are the row moments, transversal triple counts, the position of the centroid $O$ of the $112$-cap containing $X$ (a point not in $M$, through which $56$ secants pass), and the forced structure of deletions: if $X$ has one exception, then each of the ten secants through the exceptional point must lose an endpoint.
+
+\begin{proposition}[SIDRO and KOREN]\label{prop:sidro}
+No critical profile of $K$ has a layer of size $>102$. Hence the first critical profile is one of
+\begin{gather*}(102,102,60),\ (102,101,61),\ (102,100,62),\ (102,99,63),\\ (101,101,62),\ (101,100,63),\ (101,99,64),\ (100,100,64),\end{gather*}
+and if its top entry is $102$ then every layer of size $102$ in it is distant.
+\end{proposition}
+\emph{Idea and certificates.} By Proposition~\ref{prop:first} only $(104,98,62)$ remains above $102$. SIDRO introduces $27$ test points
+\[p=g\,S_X+l\,S_Y+f\,S_Z+(1-ag-bl-cf)\,O\qquad(g,l,f\in\F),\]
+where $S_X,S_Y,S_Z$ are the vector sums of the layers; the coefficients sum to $1$, so $p$ is an affine combination. In each pencil $w$ the point $p$ falls in a computable cell, and three statistics (whether $p$ lies in the row, the number of secants of the row through $p$, and the number of ordered pairs from the other two rows summing to $-p$) have averages equal to $243$ times quantities with known sign and range. Together with the vectors $U=S_X-aO$ and $V=cS_Y+bS_Z-2bcO$, whose zero sets over the $364$ normals distinguish six dependency cases, this leaves for $(104,98,62)$ only two cases with $\sum K\neq0$ (certificate \texttt{sidro}: $23$ branches, $26{,}760{,}160$ grids, maximum $-16{,}866$). KOREN closes them with the quadratic forms
+\[Q_A(w)=xy+xz+yz\qquad(x,y,z\text{ the cell sizes of }A\text{ in direction }w),\]
+whose number of projective zeros lies in $\{40,94,112,121,130,148,202,364\}$; for $A=Y,Z$ either $Q_A\equiv0$ or the zero count lies in $[40,202]$ (certificate \texttt{koren}: $8$ branches, $4{,}194{,}500$ grids, maximum $-1{,}902{,}162$).
+
+\begin{corollary}\label{cor:no102}
+No critical direction of $K$ has top entry $\ge102$.
+\end{corollary}
+\begin{proof}
+If one had, the first critical direction would have top entry $\ge102$; by Proposition~\ref{prop:sidro} its top entry is $102$ and its $102$-layers are distant, contradicting Proposition~\ref{prop:102}.
+\end{proof}
+
+So every critical direction of $K$ has profile
+\[E=(101,101,62),\quad F=(101,100,63),\quad G=(101,99,64),\quad H=(100,100,64).\]
+Note that Corollary~\ref{cor:no102} forbids the profiles $(102,102,60)$, $(102,101,61)$, $(102,100,62)$, $(102,99,63)$ \emph{as critical directions} in every direction, not only for the first one; transversal conditions in later certificates that refer to these profiles are therefore vacuous.
+
+\begin{proposition}[E]\label{prop:E}
+$E$ does not occur as a critical direction.
+\end{proposition}
+\emph{Certificates.} First, \texttt{dve101} shows that in every occurrence of $E$ both $101$-layers are distant ($10{,}039{,}294$ grids, maximum $-782{,}417$). Then \texttt{e264} counts hyperplanes with $\ge41$ points inside $X$ and $Y$, summed and averaged over all occurrences of $E$. Proposition~\ref{prop:h3}\ref{ozki} bounds this count by $3$ per layer, while the certificate proves a strict lower bound $>11$ when $\sum K=0$ and $>16$ when $\sum K\ne0$ unless one of $(102,102,60)$, $(102,101,61)$, $(102,100,62)$ is critical ($538{,}254$ and $1{,}582{,}431$ grids; smallest margins $9{,}320{,}450{,}058$ and $7{,}653{,}322{,}902$). Those are excluded by Corollary~\ref{cor:no102}.
+
+\begin{proposition}[F and G]\label{prop:FG}
+Neither $F$ nor $G$ is the first critical direction.
+\end{proposition}
+\emph{Certificates.} \texttt{naslednji} shows that $X$ (size $101$) is distant in every occurrence of $F$, and when $G$ is first ($11{,}607{,}764$ and $11{,}712{,}591$ grids; maxima $-696{,}488$ and $-1{,}574{,}429$). \texttt{zadnjiFG} then excludes both cases with $X$ distant for all three types of $Y$ ($15{,}713{,}452$ grids, maximum $-10{,}366$). For $F$ it uses the additional statistic $3-364\cdot\#\{\text{cells of }X\text{ with }\ge41\text{ points}\}$, whose sum over the $364$ directions is nonnegative by Proposition~\ref{prop:h3}\ref{ozki}. Without this statistic the certificate fails (for instance the grid with rows $(42,41,18)$, $(41,30,29)$, $(17,30,16)$ gets cost $+1{,}333{,}845{,}399$), which is how the referee located the missing input.
+
+\begin{proposition}[H]\label{prop:H}
+$H$ cannot be the only critical profile of $K$.
+\end{proposition}
+\emph{Certificates.} \texttt{h264}, by the type of the two $100$-layers (both distant, one near, both near). A distant layer has at most one hyperplane with $\ge42$ points (Proposition~\ref{prop:h4}). A near $100$-layer contains $99$ points of some $M$ (Proposition~\ref{prop:presek}), so after $13$ deletions and one addition the minimum cell in each special direction is at most $23$ reduced by the deletions in the small level; this gives the statistics $364[m\le23]-56$ and $364\max(0,23-m)-143$. In the both-near case each layer is observed from its centroid. The three certificates have $3{,}314{,}316$, $2{,}913{,}441$ and $2{,}616{,}662$ grids, with maximum $-25{,}941{,}220{,}296$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Let $K$ be a $264$-cap. It has a critical direction. By Corollary~\ref{cor:no102} all critical directions are of type $E,F,G,H$; by Proposition~\ref{prop:E} none is $E$; by Proposition~\ref{prop:FG} the first critical direction is neither $F$ nor $G$, so it is $H$, and then $H$ is the only critical profile, which Proposition~\ref{prop:H} excludes. Hence no $264$-cap exists, and every larger cap would contain one.
+\end{proof}
+
+\section{Computations}\label{sec:comp}
+
+\begin{table}[h]\centering\small
+\begin{tabular}{p{4.3cm}p{5.2cm}p{5.2cm}}\toprule
+Step & Size of the check & Result\\\midrule
+Ladder $109\to104$ & $\le 3.8\cdot10^7$ leaves per level & no non-extendable cap\\
+Prop.~\ref{prop:103} & $2.8\cdot10^9$ nodes, $3.8\cdot10^7$ leaves & no unresolved leaf\\
+Prop.~\ref{prop:102} (window F) & $6{,}426{,}093{,}440$ final positions & 0 unresolved\\
+Prop.~\ref{prop:h3}\ref{ozki} (window F5) & $3.0\cdot10^8$ pairs, $1.3\cdot10^8$ leaves & 0 bad leaves\\
+$64$-grid reduction & $80{,}334$ configurations & max cost $-9{,}461{,}436$\\
+$64$-grid exclusion & $3.1\cdot10^9$ position pairs & 0 open\\
+\texttt{prva264}, \texttt{sidro}, \texttt{koren} & $5.1\cdot10^7$, $2.7\cdot10^7$, $4.2\cdot10^6$ grids & max $-352{,}385$, $-16{,}866$, $-1{,}902{,}162$\\
+\texttt{dve101}, \texttt{e264} & $1.0\cdot10^7$; $5.4\cdot10^5+1.6\cdot10^6$ & max $-782{,}417$; margins $>7.6\cdot10^9$\\
+\texttt{naslednji}, \texttt{zadnjiFG} & $2.3\cdot10^7$; $1.6\cdot10^7$ & max $-696{,}488$; $-10{,}366$\\
+\texttt{h264} & $8.8\cdot10^6$ grids & max $-2.6\cdot10^{10}$\\\bottomrule
+\end{tabular}
+\caption{Main computations. Counts of grids are counts of representatives up to the symmetries used by each verifier; sets for different branches may overlap.}\label{tab:comp}
+\end{table}
+
+Certificates were found with NumPy, SciPy/HiGHS (linear programming with constraint generation) and C++ kernels, but none of these is needed to check them: the verifiers use the Python standard library, integer arithmetic and, for the geometric searches, C++ enumeration with Python drivers. A successful run therefore establishes that the stated finite checks pass; that the checks cover all cases is part of the mathematical argument, which is why we used independent re-derivations rather than reruns alone.
+
+\section{Verification protocol}\label{sec:verification}
+
+\paragraph{Blind windows.} A \emph{window} is a fresh AI session with code execution that receives only a prompt (a ``seed'') and no access to the repository of the main argument. Seeds are written as ``prove \emph{or} disprove'', list fixed conventions (definitions, what is \emph{not} assumed), name the permitted published inputs, and give no hint about the method. Each seed was committed before the run (``preregistration''). The windows wrote their own code; long runs were executed for them on rented servers and the raw outputs returned. All seeds are in the repository (\texttt{independent/seeds}).
+
+\begin{table}[h]\centering\small
+\begin{tabular}{p{5.6cm}p{3.6cm}p{5.4cm}}\toprule
+Statement & Main chain & Independent check\\\midrule
+Ladder $\ge104$ contained (Prop.~\ref{prop:ladder}) & yes & window F4, from (P2) only; Linux rerun identical\\
+Prop.~\ref{prop:103} & yes & window F (F2); Linux rerun identical\\
+P102 (Prop.~\ref{prop:102}) & via $64$ grids & window F (F3, direct route); server rerun; second route: windows D (reduction) and E (exclusion), given the chain's lemmas on sections of distant $102$-caps\\
+PRESEK (Prop.~\ref{prop:presek}) & yes & re-derived by the referee window for the instances used\\
+Prop.~\ref{prop:h3}\ref{h3} & yes & window E (E2), own catalogues; server rerun\\
+Prop.~\ref{prop:h3}\ref{ozki} & yes & window F5, own $\F^5$ catalogue\\
+Prop.~\ref{prop:h4} & yes & window E (E3), own catalogues; server rerun\\
+Local lemmas (RAZMIK, $45$-cuts) & yes & referee window\\
+Closing step (Section~\ref{sec:closing}) & yes & referee window R: all six audit items confirmed once Prop.~\ref{prop:h3}\ref{ozki} was added\\\bottomrule
+\end{tabular}
+\caption{Status of every input. Window F was permitted the published classification of caps of size $\ge41$ in $\F^5$; windows E and F5 were not given or did not use it (E computed its own classifications in dimensions $4$ and $5$ and did not use uniqueness of the Hill cap; F5 used F's catalogue).}\label{tab:status}
+\end{table}
+
+\paragraph{The referee window.} The closing step was given to a fresh window together with the frozen package and a list of permitted inputs, with the task of finding an error and of naming, for each of $33$ control profiles left open by an independent partial attempt, the step that excludes it. It re-ran the full verifier (identical output), confirmed four of six audit items, and reported a gap: profiles $E$ and $F$ use Proposition~\ref{prop:h3}\ref{ozki}, which was not on the permitted list and which in the main chain rested on a classification and a C++ search. That statement was then given to window F5 as a new blind seed and proved. No error was found in the certificates themselves.
+
+\paragraph{Reproduction.} The public package contains the frozen snapshots of the main chain, the outputs and code of all windows, and a script \texttt{reproduce.sh} that reruns everything. It was run from a clean extraction on a $52$-core Linux server: all $59$ steps of the main chain pass (ending with \texttt{a(7) <= 263}), as do the window reruns (Appendix~\ref{app:repro}). The original computations were done on Windows.
+
+\section{Related work}\label{sec:related}
+Thackeray~\cite{Th7} gives $a(7)\le288$ and the classification inputs we use. We are aware of unreviewed preprints and repositories that claim $a(7)\le286$, $\le284$ and $\le268$; we have not used them. The six-dimensional statements near $102$--$104$ points (Propositions~\ref{prop:103} and~\ref{prop:102}) are the main new ingredient that makes $263$ reachable here.
+
+\section{AI assistance and limitations}\label{sec:ai}
+The author is not a professional mathematician. The argument, the code and the certificates were developed in collaboration with several AI models (Claude by Anthropic, and models by OpenAI and Google), coordinated through a version-controlled research log; the author chose directions, set the verification rules and made all decisions. Because of this we have tried to make every step checkable without trusting any model: exact verifiers, blind re-derivations, a referee pass, preregistered seeds, and a clean-room reproduction. The details are in \texttt{AI\_DISCLOSURE.md}.
+
+The main limitations are: (i) correctness of the exhaustive searches depends on the completeness of their case splits and symmetry reductions, which we checked by independent re-derivation rather than by formal verification; (ii) Proposition~\ref{prop:presek} and the local lemmas were checked by the referee window only for the instances used; (iii) much of the code and commentary is still in Slovenian (a glossary is provided). We would be grateful for any report of an error.
+
+\appendix
+\section{Reproduction}\label{app:repro}
+Repository: \repo.
+\begin{verbatim}
+git clone https://github.com/Freeky7819/caps-ag73-263
+cd caps-ag73-263 && bash reproduce.sh
+\end{verbatim}
+Requirements: Linux, Python $\ge3.10$, \texttt{g++}. On a $52$-core server the main chain took about $2$h$50$m; the remaining window checks a few hours more. The record of the run of 20--21 December 2026, with logs and their SHA-256, is in \texttt{reproduction/}.
 
 \begin{thebibliography}{9}
-\bibitem{EFLS} Y.~Edel, S.~Ferret, I.~Landjev, L.~Storme, The classification of the largest caps in AG(5,3), J.~Combin.\ Theory Ser.~A 99 (2002).
-\bibitem{Pot} A.~Potechin, Maximal caps in AG(6,3), Des.\ Codes Cryptogr.\ 46 (2008).
+\bibitem{CF} A.~R.~Calderbank, P.~C.~Fishburn, Maximal three-independent subsets of $\{0,1,2\}^n$, \emph{Des.\ Codes Cryptogr.}\ 4 (1994), 203--211.
+\bibitem{EFLS} Y.~Edel, S.~Ferret, I.~Landjev, L.~Storme, The classification of the largest caps in AG(5,3), \emph{J.~Combin.\ Theory Ser.~A} 99 (2002), 95--110.
+\bibitem{Pot} A.~Potechin, Maximal caps in AG(6,3), \emph{Des.\ Codes Cryptogr.}\ 46 (2008), 243--259.
+\bibitem{Th5} J.~Thackeray, Caps in AG(5,3) of size at least 41, arXiv:2206.09719.
 \bibitem{Th7} J.~Thackeray, Caps in AG(n,3) up to dimension 7, arXiv:2206.09804.
-\bibitem{CF} A.~R.~Calderbank, P.~C.~Fishburn, Maximal three-independent subsets of $\{0,1,2\}^n$, Des.\ Codes Cryptogr.\ 4 (1994).
 \end{thebibliography}
 \end{document}

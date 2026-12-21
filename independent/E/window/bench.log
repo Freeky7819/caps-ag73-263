@@ -1,0 +1,171 @@
+read sec 10.3743
+0 10.3775
+counts 3 2 5 inspected 0 timeout 0
+2500 10.3787
+counts 1187 1167 239 inspected 0 timeout 0
+5000 10.4212
+counts 1187 1166 124 inspected 0 timeout 0
+7500 10.4534
+counts 1182 1180 3 inspected 0 timeout 0
+10000 10.4906
+counts 1182 1177 102 inspected 0 timeout 0
+12500 10.5229
+counts 357 357 3 inspected 0 timeout 0
+15000 10.5352
+counts 357 353 2 inspected 0 timeout 0
+17500 10.5509
+counts 504 475 21 inspected 0 timeout 0
+20000 10.5582
+counts 135 128 81 inspected 24 timeout 0
+22500 10.5675
+counts 520 494 11 inspected 0 timeout 0
+25000 10.5723
+counts 28 1 2 inspected 0 timeout 0
+27500 10.5724
+counts 515 496 39 inspected 107 timeout 0
+30000 10.604
+counts 553 508 10 inspected 69 timeout 0
+32500 10.6193
+counts 150 145 74 inspected 0 timeout 0
+35000 10.622
+counts 150 145 119 inspected 0 timeout 0
+37500 10.6262
+counts 150 144 147 inspected 0 timeout 0
+40000 10.6308
+counts 450 442 3 inspected 0 timeout 0
+42500 10.6433
+counts 450 445 4 inspected 0 timeout 0
+45000 10.655
+counts 20 18 47 inspected 0 timeout 0
+47500 10.6563
+counts 13 8 42 inspected 0 timeout 0
+50000 10.6564
+counts 2283 2280 2 inspected 0 timeout 0
+52500 10.7234
+counts 2283 2271 127 inspected 0 timeout 0
+55000 10.7879
+counts 991 989 80 inspected 245 timeout 0
+57500 10.8369
+counts 1128 1116 194 inspected 0 timeout 0
+60000 10.872
+counts 1128 1119 3 inspected 0 timeout 0
+62500 10.9062
+counts 967 941 76 inspected 235 timeout 0
+65000 10.9474
+counts 470 449 72 inspected 86 timeout 0
+67500 10.9635
+counts 502 498 74 inspected 96 timeout 0
+70000 10.9819
+counts 1120 1117 13 inspected 0 timeout 0
+72500 11.0149
+counts 1120 1115 281 inspected 0 timeout 0
+75000 11.0472
+counts 912 907 3 inspected 177 timeout 0
+77500 11.0858
+counts 90 89 186 inspected 0 timeout 0
+80000 11.0896
+counts 90 89 254 inspected 0 timeout 0
+82500 11.0911
+counts 950 919 86 inspected 279 timeout 0
+85000 11.1438
+counts 490 482 11 inspected 104 timeout 0
+87500 11.164
+counts 1833 1809 94 inspected 628 timeout 0
+90000 11.2672
+counts 1800 1795 12 inspected 658 timeout 0
+92500 11.373
+counts 911 905 79 inspected 238 timeout 0
+95000 11.4158
+counts 501 490 10 inspected 0 timeout 0
+97500 11.4225
+counts 10 4 36 inspected 0 timeout 0
+100000 11.4225
+counts 1039 968 6 inspected 0 timeout 0
+102500 11.43
+counts 1832 1826 16 inspected 560 timeout 0
+1 PP 16 15 15 16 raw 31543 fit 31068 cut 31029 inspected 3506 accepted 0 timeout 0 sec 1.16615 total 11.5415
+0 11.549
+counts 45 2 2 inspected 0 timeout 0
+2500 11.549
+counts 506 501 185 inspected 0 timeout 0
+5000 11.5719
+counts 506 500 142 inspected 0 timeout 0
+7500 11.589
+counts 516 513 97 inspected 0 timeout 0
+10000 11.6143
+counts 516 513 222 inspected 0 timeout 0
+12500 11.6295
+counts 184 174 122 inspected 0 timeout 0
+15000 11.6379
+counts 184 167 214 inspected 0 timeout 0
+17500 11.6456
+counts 779 436 4 inspected 0 timeout 0
+20000 11.6505
+counts 203 195 33 inspected 0 timeout 0
+22500 11.654
+counts 779 531 9 inspected 0 timeout 0
+25000 11.659
+counts 33 0 0 inspected 0 timeout 0
+27500 11.6591
+counts 765 728 4 inspected 0 timeout 0
+30000 11.6681
+counts 794 751 10 inspected 0 timeout 0
+32500 11.6823
+counts 160 97 310 inspected 0 timeout 0
+35000 11.6852
+counts 160 127 2 inspected 0 timeout 0
+37500 11.6868
+counts 160 80 110 inspected 0 timeout 0
+40000 11.6893
+counts 205 200 3 inspected 0 timeout 0
+42500 11.6954
+counts 205 193 205 inspected 0 timeout 0
+45000 11.7001
+counts 1 0 0 inspected 0 timeout 0
+47500 11.7001
+counts 25 2 13 inspected 0 timeout 0
+50000 11.7002
+counts 967 963 94 inspected 0 timeout 0
+52500 11.7303
+counts 967 962 82 inspected 0 timeout 0
+55000 11.7614
+counts 1514 1452 66 inspected 0 timeout 0
+57500 11.7796
+counts 472 470 132 inspected 0 timeout 0
+60000 11.7943
+counts 472 470 228 inspected 0 timeout 0
+62500 11.8109
+counts 1517 1429 16 inspected 0 timeout 0
+65000 11.8309
+counts 741 703 7 inspected 0 timeout 0
+67500 11.8403
+counts 764 726 4 inspected 0 timeout 0
+70000 11.8502
+counts 486 483 219 inspected 0 timeout 0
+72500 11.8641
+counts 486 483 100 inspected 0 timeout 0
+75000 11.8782
+counts 1518 1424 16 inspected 0 timeout 0
+77500 11.8967
+counts 50 48 114 inspected 0 timeout 0
+80000 11.8978
+counts 50 48 186 inspected 0 timeout 0
+82500 11.9001
+counts 1489 1452 10 inspected 0 timeout 0
+85000 11.9147
+counts 764 735 16 inspected 0 timeout 0
+87500 11.9229
+counts 2968 2879 9 inspected 0 timeout 0
+90000 11.9514
+counts 2970 1488 13 inspected 0 timeout 0
+92500 11.9708
+counts 1508 1443 9 inspected 0 timeout 0
+95000 11.9902
+counts 802 783 16 inspected 0 timeout 0
+97500 12.0002
+counts 108 87 11 inspected 0 timeout 0
+100000 12.0019
+counts 1554 1496 14 inspected 0 timeout 0
+102500 12.0204
+counts 2989 2605 10 inspected 0 timeout 0
+2 PP 16 16 15 15 raw 31882 fit 28704 cut 28339 inspected 0 accepted 0 timeout 0 sec 0.507911 total 12.0495

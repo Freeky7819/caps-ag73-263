@@ -1,0 +1,19 @@
+read sec 5.37848
+13 PP 17 17 15 14 raw 83363307 fit 17787483 cut 17683783 inspected 0 accepted 0 timeout 0 sec 18.9832 total 24.3626
+14 PP 17 17 16 12 raw 65494119 fit 27766871 cut 27753617 inspected 0 accepted 0 timeout 0 sec 47.7126 total 72.0753
+15 PP 17 17 16 13 raw 65494119 fit 7500931 cut 7500140 inspected 0 accepted 0 timeout 0 sec 12.6683 total 84.7437
+16 PP 17 17 17 12 raw 19952964 fit 1703713 cut 1703679 inspected 0 accepted 0 timeout 0 sec 2.9361 total 87.6799
+17 PP 17 17 17 13 raw 19952964 fit 1421090 cut 1421090 inspected 0 accepted 0 timeout 0 sec 2.34139 total 90.0214
+18 PP 18 16 10 18 raw 21598898 fit 3014799 cut 2986527 inspected 0 accepted 0 timeout 0 sec 4.92096 total 94.9423
+19 PP 18 16 11 17 raw 23068788 fit 11080370 cut 10978873 inspected 0 accepted 0 timeout 0 sec 16.4797 total 111.422
+20 PP 18 16 12 17 raw 21598898 fit 16013682 cut 15371082 inspected 0 accepted 0 timeout 0 sec 33.1143 total 144.537
+21 PP 18 16 16 13 raw 91637062 fit 14214471 cut 14213909 inspected 0 accepted 0 timeout 0 sec 30.6803 total 175.217
+22 PP 18 16 16 14 raw 91637062 fit 6552051 cut 6551843 inspected 0 accepted 0 timeout 0 sec 12.643 total 187.86
+23 PP 18 17 11 17 raw 8820420 fit 1635213 cut 1609944 inspected 0 accepted 0 timeout 0 sec 3.1736 total 191.034
+24 PP 18 17 11 18 raw 8820420 fit 3676551 cut 3631809 inspected 0 accepted 0 timeout 0 sec 6.67834 total 197.713
+25 PP 18 17 12 16 raw 7973602 fit 3794820 cut 3739482 inspected 0 accepted 0 timeout 0 sec 7.25402 total 204.967
+26 PP 18 17 13 15 raw 17298010 fit 9300585 cut 8994942 inspected 0 accepted 0 timeout 0 sec 18.764 total 223.731
+27 PP 18 17 13 16 raw 17298010 fit 7886337 cut 7477245 inspected 0 accepted 0 timeout 0 sec 12.3722 total 236.103
+28 PP 18 17 14 15 raw 37720464 fit 6842500 cut 6794040 inspected 0 accepted 0 timeout 0 sec 10.1806 total 246.284
+29 PP 18 17 15 13 raw 40491884 fit 6781022 cut 6767325 inspected 0 accepted 0 timeout 0 sec 12.68 total 258.964
+30 PP 18 17 16 13 raw 21752400 fit 1335633 cut 1335617 inspected 0 accepted 0 timeout 0 sec 2.05444 total 261.019

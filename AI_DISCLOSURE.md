@@ -8,7 +8,7 @@ This work was carried out by one independent researcher (Damjan Žakelj) togethe
 |---|---|
 | OpenAI models in long-running coding windows ("Astra", "Sence", Codex windows) | main chain: lemmas, cost certificates, geometric searches (`chain/`) |
 | Anthropic Claude | coordination, review of every branch, reruns on independent platforms, preparation of blind seeds and of this repository |
-| Fresh "blind" windows (OpenAI Codex / GPT) | independent re-derivations from scratch (`independent/F`, `independent/D`, E-checks) with no access to the main repository |
+| Fresh "blind" windows (OpenAI models) | independent re-derivations from scratch (`independent/F`, `independent/E`, `independent/D`) with no access to the main repository; a separate referee window for the closing step |
 | Google Gemini ("Carbon") | one blind attempt (D), result: undecided; not used further for code-heavy checks |
 
 ## How outputs were checked
@@ -17,6 +17,6 @@ This work was carried out by one independent researcher (Damjan Žakelj) togethe
 2. **Blind seeds.** Independent windows received only a "prove OR disprove" statement with fixed conventions and an explicit list of allowed published inputs; they did not see the main chain.
 3. **Reruns on a second platform.** Windows-MSVC results were rerun on Linux-g++ (cloud and rented 52-core servers); all counts and certificate outcomes were compared line by line.
 4. **Independent review.** The closing step was reviewed by a separate window acting as a referee; it found a missing input (OZKI101), which was then proved independently (F5).
-5. **Published inputs only.** The final chain rests on a(4), a(5), a(6), uniqueness of the 112-cap (Potechin) and Thackeray's theorem that every 110-cap in AG(6,3) lies in a 112-cap; all other steps are proved and verified here.
+5. **Published inputs.** The final chain rests on a(4), a(5), a(6), uniqueness of the 112-cap (Potechin), Thackeray's theorem that every 110-cap in AG(6,3) lies in a 112-cap, and, in parts of the main chain, the classification of caps of size ≥ 41 in AG(5,3) (Thackeray arXiv:2206.09719; Edel et al. 2002). The blind windows E and F5 did not use the published classifications but computed their own; which inputs each check used is listed in Table 3 of the paper.
 
 No result is claimed beyond what these checks support. Errors found along the way (naming collisions, worker limits, a missing allowed input) are recorded in the logs.

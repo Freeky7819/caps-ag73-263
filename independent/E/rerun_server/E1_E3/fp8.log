@@ -1,0 +1,23 @@
+aut 720 720 pairs 125 orbit 0 0 2 14 64 640 
+pair 12 reps 3312 pass 0 hist 3310 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.314377
+pair 10 reps 7776 pass 0 hist 7769 7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.436718
+pair 13 reps 8748 pass 0 hist 8735 8 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.586386
+pair 9 reps 20088 pass 0 hist 20084 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.647769
+pair 23 reps 451 pass 0 hist 439 10 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.790441
+pair 27 reps 64 pass 0 hist 59 0 0 4 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.872676
+pair 28 reps 19 pass 0 hist 9 8 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.905133
+pair 29 reps 6 pass 0 hist 5 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.923282
+pair 30 reps 7 pass 0 hist 7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.933758
+pair 31 reps 1 pass 0 hist 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.937156
+pair 39 reps 1 pass 0 hist 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.944163
+pair 42 reps 1 pass 0 hist 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.945925
+pair 75 reps 72 pass 3 hist 35 0 34 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.960786
+pair 22 reps 12344 pass 0 hist 12294 45 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 1.18021
+pair 90 reps 1 pass 1 hist 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 sec 1.18044
+pair 7 reps 61488 pass 0 hist 61438 50 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 1.63099
+pair 3 reps 123880 pass 0 hist 123809 71 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 2.94506
+pair 84 reps 1 pass 0 hist 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 4.36065
+pair 2 reps 231264 pass 0 hist 231106 158 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 5.05601
+pair 1 reps 454896 pass 0 hist 454609 286 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 9.64871
+pair 21 reps 1084752 pass 0 hist 1083252 1297 57 144 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 23.6592
+total 2009172 passed 4 done 125 sec 23.6593

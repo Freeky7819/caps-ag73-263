@@ -1,0 +1,29 @@
+zacetek 2026-12-20T13:04:30+00:00 niti=48
+prevajanje OK
+four     rc=0      1s | enako ref | 20 types 1 complete 1 labelled(>=13) 682344 sec 1.53164
+check45  rc=0      0s | enako ref | total 1 sec 0.197237
+out42    rc=0     13s | RAZLIKA 2 vrstic | total 30 sec 13.1026
+out43    rc=0      1s | enako ref | total 4 sec 0.71444
+out40    rc=0    567s | RAZLIKA 2044 vrstic | total 6323 sec 567.02
+extra    rc=0      2s | enako ref | types 26 raw 8424 7580 sec 2.2022
+arms     rc=0     22s | RAZLIKA 216 vrstic | total 442441 sec 21.7179
+opt      rc=0    188s | RAZLIKA 2 vrstic | 1 PP 16 15 15 16 raw 80752108 fit 78537932 cut 78347861 inspected 15714947 accepted 0 timeout 0 sec 
+cache    rc=0    316s | enako ref | 4 PP 17 15 14 16 raw 192392776 fit 189036498 cut 188532791 inspected 430 accepted 0 timeout 0 sec 23
+switch   rc=0     50s | enako ref | 12 PP 16 17 14 16 raw 12560605 fit 10229950 cut 10161610 inspected 0 accepted 0 timeout 0 sec 3.2374
+mid      rc=0    131s | enako ref | 30 PP 18 17 16 13 raw 21752400 fit 1335633 cut 1335617 inspected 0 accepted 0 timeout 0 sec 1.12568 
+last     rc=0     33s | enako ref | 59 PQ 19 19 14 12 raw 411840 fit 49664 cut 48040 inspected 0 accepted 0 timeout 0 sec 0.0745149 tota
+qq       rc=0      4s | enako ref | 64 QQ 19 18 14 13 raw 2920320 fit 84874 cut 84864 complete 0 accepted 0 timeout 0 sec 0.103633 total
+audit    rc=0      2s | enako ref | Counter({'PP': 1628295147, 'PQ': 470169331, 'QQ': 135403216}) 2233867694 grid seconds 716.5280281999
+fp8      rc=0     24s | enako ref | total 2009172 passed 4 done 125 sec 23.6593
+fm11     rc=0      4s | enako ref | total 2761465 passed 0 done 674 sec 4.48153
+ff       rc=0      8s | enako ref | total 7218331 passed 1 done 674 sec 8.25212
+fp11     rc=0     37s | enako ref | total 2009172 passed 1 done 125 sec 36.4823
+verify   rc=0      2s | enako ref | size 98 forbidden [576, 580, 584]
+refine   rc=0      2s | enako ref | states 16901 observed maxima [2, 0, 3, 4, 5, 6, 8]
+cross    rc=0      0s | RAZLIKA 324 vrstic | total 37091254 sec 0.238807
+clique   rc=0     33s | RAZLIKA 296 vrstic | total 37091254 raw 9064950 live 2092825 unresolved 2092825 sec 33.0183
+final3   rc=0    139s | RAZLIKA 43 vrstic | lines 2092825 tested 2092825 open 0 witnesses 1279148 visits 83477611549 sec 139.278
+sweep    rc=0      6s | RAZLIKA 2 vrstic | range 0 1 shards_seen 19578 bases 34992 tests 159703488 passed 1150 risks 0 excluded_orientations 96
+konec 2026-12-20T13:31:26+00:00
+Napake:
+  nobene

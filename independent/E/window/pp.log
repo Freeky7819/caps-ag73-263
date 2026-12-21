@@ -1,0 +1,5 @@
+aut 720 720 pairs 125 orbit 0 0 16 32 32 640 
+pair 7 reps 412 pass 0 hist 410 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 0.697627
+pair 5 reps 118456 pass 0 hist 118436 20 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 4.04477
+pair 4 reps 1395816 pass 0 hist 1394644 1052 40 80 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 33.7995
+pair 2 reps 4744168 pass 0 hist 4741010 3108 49 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 sec 113.376

@@ -1,0 +1,6 @@
+read sec 3.62816
+60 QQ 17 17 17 11 raw 19952964 fit 1421090 cut 1421090 complete 0 accepted 0 timeout 0 sec 0.987354 total 4.61598
+61 QQ 18 17 16 12 raw 21752400 fit 170341 cut 170341 complete 0 accepted 0 timeout 0 sec 0.314316 total 4.93034
+62 QQ 18 18 15 12 raw 85835452 fit 518461 cut 518157 complete 0 accepted 0 timeout 0 sec 1.48845 total 6.41889
+63 QQ 19 18 13 13 raw 4942080 fit 323811 cut 310399 complete 0 accepted 0 timeout 0 sec 0.305566 total 6.72463
+64 QQ 19 18 14 13 raw 2920320 fit 84874 cut 84864 complete 0 accepted 0 timeout 0 sec 0.0947593 total 6.81949

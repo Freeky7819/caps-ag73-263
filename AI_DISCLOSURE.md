@@ -19,4 +19,8 @@ This work was carried out by one independent researcher (Damjan Žakelj) togethe
 4. **Independent review.** The closing step was reviewed by a separate window acting as a referee; it found a missing input (OZKI101), which was then proved independently (F5).
 5. **Published inputs.** The final chain rests on a(4), a(5), a(6), uniqueness of the 112-cap (Potechin), Thackeray's theorem that every 110-cap in AG(6,3) lies in a 112-cap, and, in parts of the main chain, the classification of caps of size ≥ 41 in AG(5,3) (Thackeray arXiv:2206.09719; Edel et al. 2002). The blind windows E and F5 did not use the published classifications but computed their own; which inputs each check used is listed in Table 3 of the paper.
 
+## Use of other unreviewed work
+
+The window that wrote most of the main chain read unreviewed work by others (iis:2612.01418, iis:2612.01419, an ExactMargin entry on isitsolved.com, and the repository of H. Shao). It reproduced the bound 272 with its own certificates and took over ideas and some auxiliary data, which it re-checked. Details are in "Related work" in the paper. Versions 1 and 2 of the paper did not say this correctly; the omission arose when the paper was drafted by an AI system without carrying over the source list in the working report (`chain/ros/testi/X-20261219-kape-kompas/astra/POROCILO.md`, section "Kaj je prevzeto").
+
 No result is claimed beyond what these checks support. Errors found along the way (naming collisions, worker limits, a missing allowed input) are recorded in the logs.

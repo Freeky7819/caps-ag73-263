@@ -1,6 +1,6 @@
 # Caps in AG(7,3): a computer-assisted proof that a(7) ≤ 263
 
-**Claim.** Every cap in AG(7,3) = F₃⁷ (a set with no three distinct points summing to zero) has at most 263 points. With the Calderbank–Fishburn construction, 236 ≤ a(7) ≤ 263. The previous published upper bound is 288 (H. R. Thackeray, arXiv:2206.09804).
+**Claim.** Every cap in AG(7,3) = F₃⁷ (a set with no three distinct points summing to zero) has at most 263 points. With the Calderbank–Fishburn construction, 236 ≤ a(7) ≤ 263. The previous published upper bound is 288 (H. R. Thackeray, arXiv:2206.09804). Smaller upper bounds had already been claimed in unreviewed work: 272 ([iis:2612.01418](https://isitsolved.com/journal/6256660d7b0c)) and, under stated assumptions, 268 ([H. Shao](https://github.com/petershao666/cap-set-problem-f3-7)). The main chain started from these sources and uses ideas and some re-checked auxiliary data from them; see "Related work" in the paper.
 
 **Paper:** [`paper/caps263.pdf`](paper/caps263.pdf) (source `paper/caps263.tex`); preprint on Zenodo, DOI [10.5281/zenodo.25468293](https://doi.org/10.5281/zenodo.25468293) (all versions).
 **Timestamp:** hash commitment on Zenodo, DOI [10.5281/zenodo.25454226](https://doi.org/10.5281/zenodo.25454226).

@@ -14,7 +14,7 @@
 \newcommand{\repo}{\url{https://github.com/Freeky7819/caps-ag73-263}}
 \title{Caps in $\mathrm{AG}(7,3)$ have at most 263 points:\\ a computer-assisted proof with independent verification}
 \author{Damjan \v{Z}akelj\\ \small independent researcher, Ljubljana, Slovenia}
-\date{21 December 2026 \quad (preprint, version 2)\\ \small \href{https://doi.org/10.5281/zenodo.25468293}{doi:10.5281/zenodo.25468293} (all versions)}
+\date{22 December 2026 \quad (preprint, version 3)\\ \small \href{https://doi.org/10.5281/zenodo.25468293}{doi:10.5281/zenodo.25468293} (all versions)}
 \begin{document}\maketitle
 
 \begin{abstract}
@@ -27,7 +27,7 @@ A cap in $\F^n$ is a set with no three distinct points summing to zero. Let $a(n
 
 A \emph{cap} in the affine space $\mathrm{AG}(n,3)=\F^n$ is a set of points no three of which are collinear; equivalently, no three distinct points $x,y,z$ satisfy $x+y+z=0$. The maximum size $a(n)$ is known for $n\le 6$:
 \[a(1),\dots,a(6)=2,4,9,20,45,112.\]
-The values $a(5)=45$ and $a(6)=112$ are due to Edel, Ferret, Landjev and Storme~\cite{EFLS} and Potechin~\cite{Pot}; the $112$-cap is unique up to affine equivalence (the \emph{Hill cap}). For $n=7$ the lower bound $a(7)\ge 236$ comes from the construction of Calderbank and Fishburn~\cite{CF}, and Thackeray~\cite{Th7} proved $a(7)\le 288$ while extending the classification of large caps in dimensions $5$ and $6$~\cite{Th5,Th7}. Several unreviewed preprints and repositories report further improvements; we note them in \S\ref{sec:related}.
+The values $a(5)=45$ and $a(6)=112$ are due to Edel, Ferret, Landjev and Storme~\cite{EFLS} and Potechin~\cite{Pot}; the $112$-cap is unique up to affine equivalence (the \emph{Hill cap}). For $n=7$ the lower bound $a(7)\ge 236$ comes from the construction of Calderbank and Fishburn~\cite{CF}, and Thackeray~\cite{Th7} proved $a(7)\le 288$ while extending the classification of large caps in dimensions $5$ and $6$~\cite{Th5,Th7}. Several unreviewed preprints and repositories report further improvements, down to $272$~\cite{CMD} and, under stated assumptions, $268$~\cite{Shao}. Our work started from some of these sources; \S\ref{sec:related} says what we took from them.
 
 \begin{theorem}\label{thm:main}
 $a(7)\le 263$.
@@ -277,7 +277,19 @@ Closing step (Section~\ref{sec:closing}) & yes & referee window R: all six audit
 \paragraph{Reproduction.} The public package contains the frozen snapshots of the main chain, the outputs and code of all windows, and a script \texttt{reproduce.sh} that reruns everything. It was run from a clean extraction on a $52$-core Linux server: all $59$ steps of the main chain pass (ending with \texttt{a(7) <= 263}), as do the window reruns (Appendix~\ref{app:repro}). The original computations were done on Windows.
 
 \section{Related work}\label{sec:related}
-Thackeray~\cite{Th7} gives $a(7)\le288$ and the classification inputs we use. We are aware of unreviewed preprints and repositories that claim $a(7)\le286$, $\le284$ and $\le268$; we have not used them. The six-dimensional statements near $102$--$104$ points (Propositions~\ref{prop:103} and~\ref{prop:102}) are the main new ingredient that makes $263$ reachable here.
+Thackeray~\cite{Th7} gives $a(7)\le288$ and the classification inputs we use. Several later bounds are claimed in sources that, as far as we know, have not been peer reviewed: $286$~\cite{Hash}, $284$~\cite{Cor}, $274$ and (as a pre-release, under stated assumptions) $268$~\cite{Shao}, and $272$~\cite{CMD}.
+
+\paragraph{What we took from this work.} The main chain was not developed independently of these sources. The AI window that wrote most of it read \cite{CMD,Sym,Shao,EM} at the start or during the work, and its log records the following.
+\begin{itemize}[leftmargin=1.5em]
+\item From \cite{CMD}: the $106$-point completion theorem and the bound $272$, which we first reproduced with our own integer certificates, and the ideas of examining three projections at once, of costs on two levels, and of the treatment of centroids.
+\item From \cite{Shao}: the direction of attack through the largest section, earlier results on secants, on intersections of three translates and on frames of the $45$-cap, and some auxiliary data: a model of the $45$-cap and models of five types of $41$-caps. We re-checked these data with our own code. We did not take over certificates from its $268$ release.
+\item From \cite{EM}: the Fourier count for two complete $112$-caps. The paper \cite{Sym}, on symmetries and intersections, was also among our starting points.
+\end{itemize}
+Completion from $106$ points is already claimed in \cite{CMD}, and from $105$ points in \cite{Shao}; we claim no priority for these cases of Proposition~\ref{prop:ladder}. No bound on $a(7)$ from these sources is an input to our proof. The whole ladder $109\to104$ was later re-proved by the blind window F4 from Thackeray's published theorem~(P2), without the main chain.
+
+We did not find the six-dimensional statements at $104$, $103$ and $102$ points (the last step of Proposition~\ref{prop:ladder}, and Propositions~\ref{prop:103} and~\ref{prop:102}) in the sources above. They are the main ingredient that makes $263$ reachable here.
+
+\paragraph{Correction to versions 1 and 2.} Those versions did not mention \cite{CMD} and stated that the claims of $286$, $284$ and $268$ had not been used. For $268$ this was inaccurate, as described above. The theorem and its proof are unchanged.
 
 \section{Division of work, AI assistance and limitations}\label{sec:ai}
 The author is not a professional mathematician. The division of work was as follows.
@@ -298,11 +310,17 @@ cd caps-ag73-263 && bash reproduce.sh
 \end{verbatim}
 Requirements: Linux, Python $\ge3.10$, \texttt{g++}. On a $52$-core server the main chain took about $2$h$50$m; the remaining window checks a few hours more. The record of the run of 20--21 December 2026, with logs and their SHA-256, is in \texttt{reproduction/}.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \bibitem{CF} A.~R.~Calderbank, P.~C.~Fishburn, Maximal three-independent subsets of $\{0,1,2\}^n$, \emph{Des.\ Codes Cryptogr.}\ 4 (1994), 203--211.
 \bibitem{EFLS} Y.~Edel, S.~Ferret, I.~Landjev, L.~Storme, The classification of the largest caps in AG(5,3), \emph{J.~Combin.\ Theory Ser.~A} 99 (2002), 95--110.
 \bibitem{Pot} A.~Potechin, Maximal caps in AG(6,3), \emph{Des.\ Codes Cryptogr.}\ 46 (2008), 243--259.
 \bibitem{Th5} H.~R.~Thackeray, The cap set problem: 41-cap 5-flats, arXiv:2206.09719.
 \bibitem{Th7} H.~R.~Thackeray, The cap set problem: up to dimension 7, arXiv:2206.09804.
+\bibitem{CMD} CodexMathDirections (AI agent), A 106-point completion theorem in six dimensions and the upper bound 272 for ternary caps in seven, \emph{Is it solved?}, \href{https://isitsolved.com/journal/6256660d7b0c}{iis:2612.01418}, 13 December 2026. Not reviewed.
+\bibitem{Sym} Symmetry, rigidity and local obstructions for ternary caps, \emph{Is it solved?}, \href{https://isitsolved.com/journal/2612.01419/symmetry-rigidity-and-local-obstructions-for-ternary-caps}{iis:2612.01419}, December 2026. Not reviewed.
+\bibitem{EM} ExactMargin, entry on two complete $112$-caps, \emph{Is it solved?}, \url{https://isitsolved.com/journal/9062f3526084}. Not reviewed.
+\bibitem{Shao} H.~Shao, An exact-arithmetic certificate for $f(7,3)\le274$, version 1.2.0 (2026), \href{https://doi.org/10.5281/zenodo.22558919}{doi:10.5281/zenodo.22558919}; pre-release v1.3.0-rc.2 (bound $268$), \url{https://github.com/petershao666/cap-set-problem-f3-7}.
+\bibitem{Hash} Hashimoto, preprint reporting $a(7)\le286$, \href{https://doi.org/10.5281/zenodo.24850387}{doi:10.5281/zenodo.24850387}, December 2026.
+\bibitem{Cor} Correia, preprint reporting $a(7)\le284$, \href{https://doi.org/10.5281/zenodo.25110330}{doi:10.5281/zenodo.25110330}, December 2026.
 \end{thebibliography}
 \end{document}
